@@ -28,7 +28,7 @@
 
 <example><statement><p>Which of the triangles shown below appear to be similar?</p>
 
-    <image source="simtri.png" width="90%"><description> giraffes</description>six triangles</image></statement>
+    <image source="simtri.png" width="90%"><description> giraffes</description>six triangles, (a) and (e) are similar</image></statement>
 
 <solution><p>Only (a) and (e) appear to have the same shape. They could be similar. What do you notice about the angles in those two triangles?</p>
 </solution></example>
@@ -50,7 +50,7 @@
 <p>You should find that the <term>corresponding angles</term> are equal, namely that  
     <md><mrow>\angle A = \angle D, ~~~~ \angle B = \angle E, ~~~~ \text{and} ~~~~ \angle C = \angle F</mrow></md></p></li>
 
-<li><p>Now consider the sides of the two triangles. Measure the sides in centimeters and record your findings. Then compute the quotients of corresponding lengths, as shown below. What do you notice about the quotients?</p>
+<li><p>Now consider the sides of the two triangles. Measure the sides in centimeters and record your findings. Then compute the ratios of corresponding lengths, as shown below. What do you notice about the ratios?</p>
 
     <sidebyside widths="30% 60%" valigns="middle middle">
     <p><md><mrow>a = <fillin></fillin></mrow>
@@ -67,15 +67,16 @@
            <mrow>\hphantom{000}</mrow>
            <mrow>\dfrac{c}{f} = <fillin></fillin>, ~ \text{so} ~ c = <fillin></fillin> \times f</mrow></md></p></sidebyside>
   </li>
-  <li><p>Did you find that the length each side of the large triangle is 1.5 times the length of the <term>corresponding side</term> of the small triangle? (It is difficult to measure exactly, but your quotients should all be close to 1.5.)</p></li>
+  <li><p>Did you find that the length each side of the large triangle is 1.5 times the length of the <term>corresponding side</term> of the small triangle? (It is difficult to measure exactly, but your ratios should all be close to 1.5.)</p></li>
 </ol></p></activity>
 
 <p>In Activity 6.4.1, we learned two things about similar triangles:</p>
 
 <assemblage><title>Similar Triangles</title>
+<p>If two triangles are similar, then </p>
 <p><ul>
   <li><p>The corresponding angles are equal.</p></li>
-  <li><p>We can multiply each side of the small triangle by the same factor to get the corresponding side of the large triangle. (A <term>factor</term> is something you multiply by.)</p></li>
+  <li><p>The ratios of corresponding sides are equal.</p></li>
 </ul></p></assemblage>
 
 <exercise><statement><p>Could these two triangles be similar?  Why or why not?</p>
@@ -87,9 +88,11 @@
 
 <subsection><title>Scale Factors</title>
 
-<p>The factor of 1.5 that you found in Activity 6.4.1 is called a <term>scale factor</term>. If we want to enlarge a figure to a similar shape (or "scale it up"), we need to increase the length of each part of the figure by the same factor.  Of course, we need to preserve the angles between sides as well.</p>
+<p>In Activity 6.4.1 we also saw that we can multiply each side of the small triangle by 1.5 to get the corresponding side of the large triangle. The factor of 1.5 is called the <term>scale factor</term>. (Recall that a <term>factor</term> is something you multiply by.) The scale factor is just the ratio of the corresponding sides.</p>
 
-<sidebyside widths="60% 30%" valigns="middle middle"><p>The picture at right illustrates one method for enlarging a figure. The principle behind this technique is the same one that enables us to project images from a filmstrip onto a movie screen. You can try it yourself in the next Activity.</p>       
+<p> If we want to enlarge a figure to a similar shape (or "scale it up"), we need to increase the length of each part of the figure by the same factor. Of course, we need to preserve the angles between sides as well.</p>
+
+<sidebyside widths="60% 30%" valigns="middle middle"><p>The picture at right illustrates one method for enlarging a figure. The principle behind this technique is the same one that enables us to project images from a filmstrip onto a movie screen. You can try it yourself in the next Activity. (If possible, you may want to print out the figure on a larger sheet of paper.)</p>       
 <image source="scaling.png"><description>scale a triangle</description></image></sidebyside>
 
 <activity><title>Scaling Up</title>
@@ -115,36 +118,12 @@
 
 <subsection><title>Ratio and Proportion</title>
 
-<p>Before we continue, let's review some tools you will need.</p>
-
-<assemblage><title>A Quick Refresher</title>
-<p><ol>
-  <li><p>Look up any conversion factors you don't remember.</p><p><ol marker="a." cols="2">
-    <li><p>1 foot = <fillin  characters="4"></fillin> inches</p></li>
-    <li><p>1 pound = <fillin  characters="4"></fillin> ounces</p></li>
-    <li><p>1 meter = <fillin  characters="4"></fillin> centimeters</p></li>
-    <li><p>1 quart = <fillin  characters="4"></fillin> pints</p></li>
-    <li><p>1 hour = <fillin  characters="4"></fillin> minutes</p></li>
-    <li><p>1 kilogram = <fillin  characters="4"></fillin> grams</p></li></ol>
-  </p></li>
-  <li><p>Write each decimal number as a common fraction.</p><p><ol marker="a." cols="2">
-    <li><p>0.75</p></li>
-    <li><p>0.60</p></li>
-    <li><p>0.30</p></li>
-    <li><p>0.125</p></li>
-    <li><p>1.25</p></li>
-    <li><p>2.4</p></li>
-    <li><p>3.5</p></li>
-    <li><p>2.75</p></li></ol>
-  </p></li>
-</ol></p></assemblage>
-
-<p>The scale factor between two similar figures is also the ratio of their side lengths. In Activity 6.4.1, the ratio of the side lengths of the two triangles is 1.5. When the corresponding dimensions of two figures have the same ratio, we say that the figures are <term>proportional</term>.</p>
+<p>You may recall that in Section 6.2 we learned that two variables are called proportional if the ratio of their values is constant. In Activity 6.4.1, we found that the ratio of each corresponding pair of side lengths of the two triangles is 1.5, or <m>\frac{3}{2}</m>, so we may say that the sides of similar triangles are proportional. More generally, when the corresponding dimensions of two figures have the same ratio, we say that the figures are <term>proportional</term>.</p>
 
 <assemblage><title>Definition</title>
 <p>Two figures are called <term>proportional</term> if the ratios of corresponding distances are equal.</p></assemblage>
 
-<note><p>Recall that we often express ratios as fractions, so, for example, we write 1.5 as <m>\frac{3}{2}</m>,  or  3 to 2. You can check that the ratios of the corresponding sides of the triangles in Activity 6.4.1 are all equal to <m>\frac{3}{2}</m>. </p></note>   
+<p>So proportional figures are similar figures; the two words mean the same thing. </p>
 
 <example><statement><p>Which pair of triangles is proportional?</p>
   <p><ol marker="a." cols="2">
@@ -192,8 +171,8 @@ We cannot add or subtract the same number to get an equivalent fraction.  For ex
       </ol></p></li>
   </ol></p></answer></exercise>
 
-<assemblage><title><m>\blert{\text{Summary}}</m></title>
-<p>Here is what we know about using scale factors.<ul>
+<assemblage><title>Proportional Figures</title>
+<p>How does the notion of being proportional relate to the notion of scale factor?<ul>
 
   <li><p>In similar figures, the ratios of all corresponding lengths are equal.  We say that similar figures are proportional.</p></li>
 
@@ -228,20 +207,20 @@ You can verify that both of these ratios reduce to <m>\dfrac{4}{3}</m>, the scal
 </ol></p></statement>
 
 <answer><p><ol marker="a."> 
-  <li><p>The scale factor is <m>\dfrac{7}{3}.</m></p></li>
-  <li><p><m>a = 28,~ h = 35</m></p></li>
-  <li><p><m>\dfrac{7}{3} \times 12 = 28; ~ \dfrac{7}{3} \times 15 = 35</m></p></li>
+  <li><p>The scale factor is <m>\dfrac{21}{9}</m>, or <m>\dfrac{7}{3}.</m></p></li>
+  <li><p><m>a = \dfrac{7}{3} \times 12 = 28,~ h = \dfrac{7}{3} \times 15 = 35</m></p></li>
+  <li><p><m>\dfrac{28}{12} =\dfrac{35}{15} = \dfrac{7}{3}</m></p></li>
 </ol></p></answer></exercise>
 </subsection>
 
 <subsection><title>Conditions for Similarity</title>
 
-<p>We now have enough information to formulate a test for similarity. Remember that two figures are similar if they have precisely the same shape but perhaps different sizes.</p>
+<p>Remember that two figures are similar if they have precisely the same shape but perhaps different sizes. We have discovered that if two two triangles are similar, their corresponding angles are equal, and their corresponding sides are proportional. It turns out that these two conditions guarantee that any two figures are similar.</p>
 
 <assemblage><title>Similar Figures</title>
 <p>Two figures are <term>similar</term> if, and only if <ul>
-  <li><p>Their corresponding angles are equal, and</p></li>
-  <li><p>Their corresponding sides are proportional.</p></li>
+    <li><p>Their corresponding angles are equal, and</p></li>
+    <li><p>Their corresponding sides are proportional.</p></li>
 </ul></p></assemblage>
 
 <p>Both conditions must be true if the figures are similar.</p>
@@ -254,7 +233,7 @@ You can verify that both of these ratios reduce to <m>\dfrac{4}{3}</m>, the scal
 
 <answer><m>a = 120 \degree, ~ b = 60 \degree, ~ c = 9</m></answer></exercise>
 
-<p>There are two ways to use ratios to find <m>c</m> in Checkpoint 6.4.9.</p>
+<p>There are two ways to use ratios to find <m>c</m> in Checkpoint 6.4.11.</p>
 
 <assemblage>
 <p><m>\blert{\text{Method 1}}</m></p>
@@ -269,8 +248,8 @@ You can verify that both of these ratios reduce to <m>\dfrac{4}{3}</m>, the scal
     <md><mrow> \hphantom{long sides} ~~~~~~~~ \text{small} ~~~ \text{large}</mrow>
         <mrow> \dfrac{\text{long sides}}{\text{short sides}} = \dfrac{3}{2} = \dfrac{c}{6}</mrow></md></p>
 
-<p>With these ratios, we can see that the building factor is <m>\alert{3}</m>.
-    <md>\dfrac{3}{2} \times \dfrac{\alert{3}}{\alert{3}} = \dfrac{9}{6}</md>
+<p>With these ratios, we can see that the building factor is <m>\blert{3}</m>.
+    <md>\dfrac{3}{2} \times \dfrac{\blert{3}}{\blert{3}} = \dfrac{9}{6}</md>
   Again we find that <m>c</m> must be 9.</p></assemblage>
 
   <p>Method 2 uses the following fact about similar figures.</p>
@@ -278,7 +257,7 @@ You can verify that both of these ratios reduce to <m>\dfrac{4}{3}</m>, the scal
   <assemblage><title>Ratios in Similar Figures</title>
   <p>In similar figures, the ratios of lengths in one figure are equal to the ratios of the corresponding lengths in the other figure.</p></assemblage>
 
-<example><statement><p>Heather wants to know the height of a street lamp. She discovers one night that when she is 12 feet from the lamp, her shadow is 6 feet long. How tall is the lamp?</p></statement>
+<example><statement><p>Heather wants to know the height of a street lamp. She discovers one night that when she is 12 feet from the lamp, her shadow is 6 feet long. Heather is 5 feet tall. How tall is the lamp?</p></statement>
 
 <solution><p>In the picture, there are two similar right triangles, which we can separate as shown below. The larger triangle has a base of <m>12 + 6 = 18</m> feet, and the smaller triangle shows Heather and her shadow.</p>
     <image source="streetlamp.png" width="90%"><description>three triangles</description></image>
@@ -290,7 +269,7 @@ The building factor is 3, so <m>h</m> must be <m>5 \times 3 = 15</m>.  The lamp 
 <exercise><statement><p>Find <m>H</m>.</p>
     <image source="unknownH.png" width="40%"><description>two triangles overlapping</description></image></statement>
 
-<answer><p>18</p></answer></exercise>
+<answer><p><m>\dfrac{12}{30} = \dfrac{H}{45}</m>, so the building factor is 1.5, and <m>H=18</m>.</p></answer></exercise>
 
 </subsection>
 
@@ -321,7 +300,9 @@ and the missing angle in the second triangle must be 42°. Thus, the two triangl
   <li><image source="whichsimd.png" width="100%"><description>two triangles</description></image></li>
 </ol></p></statement>
 
-<answer><p>The triangles in (c) and (d) are similar.</p></answer></exercise>
+<answer><p>The triangles in (c) and (d) are similar. In (c), the corresponding angles are equal, and in (d), <m>\dfrac{4}{6} = \dfrac{6}{9} = \dfrac{8}{12}.</m></p></answer></exercise>
+
+
  
 </subsection>
 

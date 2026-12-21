@@ -90,7 +90,7 @@ $12.00. Find the following percents of the price of the boots.</p>
 <example><statement><p>Change 12% to a decimal fraction.</p></statement>
 
 <solution><p>12% means twelve hundredths, so we divide 12 by 100. We move the decimal point 2 places to the left.</p>
-      <image source="twelvepercent.png" width = "80%"><description>percent to decimal</description></image>
+      <image source="twelvepercent.png" width = "80%"><description>12 percent to 0.12</description></image>
 <p>We see that 12% is equal to 0.12. </p></solution></example>
 
 <assemblage><title>To change a percent to a decimal fraction:</title>
@@ -295,7 +295,7 @@ As a decimal fraction, Cheerios provides 0.04, or 4 hundredths of the MDR for po
 <activity><title>Using Percents</title>
 <p><ol>
   <li><p>The Gonzalez family's monthly income is $5200. They budget their money according to the circle graph below. Complete the table showing the amount they spend in each category.</p>
-    <image source="circlegraph.png" width = "35%"><description>circle graoh</description></image>
+    <image source="circlegraph.png" width = "35%"><description>circle graoh as described in table</description></image>
 
 <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
                 <col halign="center"/>
@@ -424,7 +424,7 @@ As a decimal fraction, Cheerios provides 0.04, or 4 hundredths of the MDR for po
 Two ounces is <m>\dfrac{1}{8}</m> lb, or one-eighth of a pound.</p></solution></example>
 
 <note><p>Recall that <m>\dfrac{1}{4}</m> is one-half of <m>\dfrac{1}{2}</m>.  Now we see that <m>\dfrac{1}{8}</m> is one-half of <m>\dfrac{1}{4}</m>. You know that the decimal form of <m>\dfrac{1}{4}</m> is 0.25 (or 0.250). What is the decimal form of <m>\dfrac{1}{8}</m>?</p>
-    <image source="eighth.png" width = "50%"><description>one quarter</description></image></note>
+    <image source="eighth.png" width = "50%"><description>one quarter = 2/8</description></image></note>
 
 <exercise><statement><p>Find the decimal and percent equivalents for each eighth. Then shade the corresponding fraction of the figure.</p>
   <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -731,16 +731,16 @@ We get the same answer, and we can do the calculations mentally!</p></solution><
 <subsection><title>Decimal Form of One-Third</title>
 
 <p>What about the decimal form of <m>\dfrac{1}{3}</m>? Remember that some fractions do not "come out evenly" in their decimal form. One-third is one of those fractions. Use your calculator to verify that
-      <image source="decthird1.png" width = "50%"><description>one third</description></image>
+      <image source="decthird1.png" width = "50%"><description>decimal form of one third</description></image>
 
 where the  …  symbol indicates that the 3's go on forever. (Recall that we encountered repeating decimals in <xref ref="fractodec"/>. We can represent <m>\dfrac{1}{3}</m> with a repeater bar as <m>0.\overline{3}.~</m>) This is the exact value of <m>\dfrac{1}{3}</m> as a decimal fraction.  We often round the decimal form to hundredths and say that
-    <image source="decthird2.png" width = "60%"><description>one third</description></image>
+    <image source="decthird2.png" width = "60%"><description>approximation to one third</description></image>
 
 Similarly, you can verify that the exact value of <m>\dfrac{2}{3}</m> is
-    <image source="decthird3.png" width = "50%"><description>two thirds</description></image>
+    <image source="decthird3.png" width = "50%"><description>decimal form of two thirds</description></image>
 
 or <m>0.\overline{6},~~</m> and by rounding to hundredths we see that
-    <image source="decthird4.png" width = "60%"><description>two thirds</description></image>
+    <image source="decthird4.png" width = "60%"><description>approximation to two thirds</description></image>
 
 From here we can say that
     <image source="decthird5.png" width = "60%"><description>thirds</description></image></p> 

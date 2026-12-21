@@ -19,7 +19,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 
 <exercise number="6"><statement><p>Five eighths of the employees at Softek have college degrees, and <m>\dfrac{2}{3}</m> of those with college degrees have advanced degrees. What fraction of all the employees have advanced degrees?</p></statement></exercise>
 
-<exercisegroup cols="4"><introduction><p>For Problems 7-10, illustrate the multiplication with a rectangle.</p></introduction>
+<exercisegroup cols="4"><title>Illustrate Multiplication</title><introduction><p>For Problems 7-10, illustrate the multiplication with a rectangle.</p></introduction>
 
 <exercise number="7"><statement><p><m>\dfrac{1}{4} \times \dfrac{5}{6}</m></p></statement>
 <answer><image source="ans-4-2-7.png" width="40%"></image></answer></exercise>
@@ -32,7 +32,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 <exercise number="10"><statement><p><m>\dfrac{2}{4} \times \dfrac{4}{6}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4"><introduction><p>For Problems 11-14, multiply. Reduce your answers if possible.</p></introduction>
+<exercisegroup cols="4"><title>Mulltiply Fractions</title><introduction><p>For Problems 11-14, multiply. Reduce your answers if possible.</p></introduction>
 
 <exercise number="11"><statement><p><m>\dfrac{1}{3} \times \dfrac{2}{9}</m></p></statement>
 <answer><m>\dfrac{2}{27}</m></answer></exercise>
@@ -45,7 +45,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 <exercise number="14"><statement><p><m>\dfrac{1}{4} \times \dfrac{4}{7}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>Problems 15-18 show windows with sides of equal length. Find the length of weather stripping needed to frame the window.</p></introduction>
+<exercisegroup cols="2"><title>Perimeter</title><introduction><p>Problems 15-18 show windows with sides of equal length. Find the length of weather stripping needed to frame the window.</p></introduction>
 
 <exercise number="15"><statement><p>side: <m>8\dfrac{7}{8} </m> inches</p>
     <image source="hp-4-2-15.png" width="45%"><description>square</description></image></statement>
@@ -125,7 +125,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 
 <exercise number="24"><statement><p>Explain why dividing a number by <m>\dfrac{3}{4}</m> is the same as multiplying the number by <m>\dfrac{4}{3}</m>. Illustrate with a picture of <m>3 \div \dfrac{3}{4}</m>.</p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 25-28, show your work.</p></introduction>
+<exercisegroup><title>Applications</title><introduction><p>For Problems 25-28, show your work.</p></introduction>
 
 <exercise number="25"><statement><p>Angela has a 3-pound bag of peppermint candies. She uses it make party favors of <m>\dfrac{1}{8}</m> pound each. How many party favors can she make?</p></statement>
 <answer><p>24</p></answer></exercise>
@@ -138,7 +138,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 <exercise number="28"><statement><p>The county road crew can paint the lines on a stretch of new road at a rate of <m>\dfrac{7}{10}</m> miles per hour. How long will it take them to paint an <m>8\dfrac{3}{4}</m> mile section of newly repaired county road?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4"><introduction><p>For Problems 29-36, divide.  Reduce your answers if possible.</p></introduction>
+<exercisegroup cols="4"><title>Divide Fractions</title><introduction><p>For Problems 29-36, divide.  Reduce your answers if possible.</p></introduction>
 
 <exercise number="29"><statement><p><m>\dfrac{16}{9} \div \dfrac{4}{3}</m></p></statement>
 <answer><m>\dfrac{4}{3}</m></answer></exercise>
@@ -161,7 +161,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 <exercise number="36"><statement><p><m>\dfrac{9}{2} \div \dfrac{3}{8}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>The statements in Problems 37-40 are all <m>\alert{\text{false}}</m>. Write a corrected statement for each.</p></introduction>
+<exercisegroup><title>False to True</title><introduction><p>The statements in Problems 37-40 are all <m>\blert{\text{false}}</m>. Write a corrected statement for each.</p></introduction>
 
 <exercise number="37"><statement><p>We can only multiply two fractions if they have the same denominator.</p></statement>
 <answer><p>We can only add two fractions if they have the same denominator.</p></answer></exercise>
@@ -174,7 +174,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 <exercise number="40"><statement><p>To subtract unlike fractions, we subtract their numerators and their denominators.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 41-44, show your work.</p></introduction>
+<exercisegroup><title>More Applications</title><introduction><p>For Problems 41-44, show your work.</p></introduction>
 
 <exercise number="41"><statement><p>I must cut my calorie intake by <m>\dfrac{1}{6}</m>. If I now consume 1800 calories per day, what should my new intake be? What fraction of my old intake is that?</p></statement>
 <answer><m>1500, ~\dfrac{5}{6}</m></answer></exercise>
@@ -187,8 +187,6 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 <exercise number="44"><statement><p>Callie used to run <m>4\dfrac{1}{2}</m> miles every morning, but now she only runs <m>\dfrac{2}{3}</m> of that distance. How far does she run now?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 45-46, answer the questions.</p></introduction>
-
 <exercise number="45"><statement><p>Is  <m>\dfrac{3}{4} \times \dfrac{5}{6}</m>  more or less than <m>\dfrac{1}{42}</m> ?  By how much?</p></statement>
 <answer><p>More, <m>\dfrac{1}{8}</m></p></answer></exercise>
 
@@ -199,9 +197,8 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
   <li><p><m>\dfrac{3}{8}</m></p></li>
   <li><p><m>\dfrac{0.75}{0.5}</m></p></li>
 </ol></p></statement></exercise>
-</exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 47-50, find the area and perimeter of each rectangle.  Use the formulas
+<exercisegroup><title>Area and Perimeter</title><introduction><p>For Problems 47-50, find the area and perimeter of each rectangle.  Use the formulas
       <md><mrow>\blert{\text{area } = \text{ length } \times \text{ width}}~~~~~~~~\blert{\text{perimeter } = (2 \times \text{ length} + 2 \times \text{ width})}</mrow></md></p></introduction>
 
  <exercise number="47"><statement><p>A computer chip is <m>2\dfrac{1}{4}</m> centimeters long and <m>\dfrac{7}{8}</m> centimeters wide.</p></statement>
@@ -217,7 +214,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 <exercise number="50"><statement><p>An executive desktop is <m>2\dfrac{1}{8}</m> yards long and <m>1\dfrac{1}{3}</m> yards wide.</p></statement></exercise>
 </exercisegroup> 
 
-<exercisegroup><introduction><p>For Problems 51-54, fill in the box with the correct number.</p></introduction>
+<exercisegroup><title>Find the Factor</title><introduction><p>For Problems 51-54, fill in the box with the correct number.</p></introduction>
 
 <exercise number="51"><statement>
 <p><ol marker="a." cols="2">
@@ -252,7 +249,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4"><introduction><p>For Problems 55-58, write the improper fraction as a mixed number.</p></introduction>
+<exercisegroup cols="4"><title>Improper Fractions</title><introduction><p>For Problems 55-58, write the improper fraction as a mixed number.</p></introduction>
 
 <exercise number="55"><statement><p><m>\dfrac{13}{5}</m></p></statement>
 <answer><m>2\frac{3}{5}</m></answer></exercise>
@@ -293,7 +290,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
 
 <exercise number="64"><statement><p>Use the method in Problem 63 to compute a 15% tip on $84 without using a calculator.</p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>For Problems 65-68, find the width, <m>w</m>, of the rectangle when you know its area, <m>A</m>, and its length, <m>L</m>.</p></introduction>
+<exercisegroup cols="2"><title>Area</title><introduction><p>For Problems 65-68, find the width, <m>w</m>, of the rectangle when you know its area, <m>A</m>, and its length, <m>L</m>.</p></introduction>
 
 <exercise number="65"><statement><p><image source="hp-4-2-65.png" width="60%"><description>rectangle</description></image></p>
   <p><m>A = 15 </m> square inches</p>
@@ -314,7 +311,7 @@ by 4.  Illustrate with a picture of <m>\dfrac{1}{4} \times 8</m>.</p></statement
   <p><m>L = 4\dfrac{1}{4} </m> yards</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 69-72, find the width, <m>w</m>, of the rectangle when you know its perimeter, <m>P</m>, and its length, <m>L</m>.</p></introduction>
+<exercisegroup cols="2"><title>Perimeter</title><introduction><p>For Problems 69-72, find the width, <m>w</m>, of the rectangle when you know its perimeter, <m>P</m>, and its length, <m>L</m>.</p></introduction>
 
 <exercise number="69"><statement><p><image source="hp-4-2-69.png" width="60%"><description>rectangle</description></image></p>
   <p><m>P = 9\dfrac{1}{2} </m> centimeters</p>

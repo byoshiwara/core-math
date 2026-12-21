@@ -1,8 +1,6 @@
 <exercises xml:id="prac-5-1" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 5.1</title>
 
-<exercisegroup><introduction><p>For Problems 1-6, answer with a sentence.</p></introduction>
-
 <exercise number="1"><statement><p>Explain what like terms are.  Give an example of like terms, and an example of unlike terms.</p></statement>
 <answer><p>Terms in which the variable parts are the same. <m>2x,~ 3x; ~~ 2x,~ 3y</m></p></answer></exercise>
 
@@ -17,9 +15,8 @@
 <answer><p>It does not change the result.</p></answer></exercise>
 
 <exercise number="6"><statement><p>What is the difference between factors and terms?</p></statement></exercise>
-</exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 7-12, decide whether the statement is true or false.</p></introduction>
+<exercisegroup><title>True or False</title><introduction><p>For Problems 7-12, decide whether the statement is true or false.</p></introduction>
 
 <exercise number="7"><statement><p>Like terms must have the same coefficient.</p></statement>
 <answer><p>False</p></answer></exercise>
@@ -37,7 +34,7 @@
 <exercise number="12"><statement><p>Expressions with the same base but different exponents cannot be multiplied together.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 13-16, choose three values for the variable and show that the two expressions are the same for those values. (Do not choose 0 or 1.)</p></introduction>
+<exercisegroup cols="2"><title>Equivalent Expressions</title><introduction><p>For Problems 13-16, choose three values for the variable and show that the two expressions are the same for those values. (Do not choose 0 or 1.)</p></introduction>
 
 <exercise number="13"><statement><p><m>9g + 2g;  ~11g</m></p></statement>
 <answer><p>Many answers are possible.</p></answer></exercise>
@@ -72,7 +69,7 @@
   <li><p>Evaluate both of the expressions in part (a) for <m>a=4</m></p></li>
 </ol></p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 21-28, add or subtract like terms.</p></introduction>
+<exercisegroup><title>Add or Subtract</title><introduction><p>For Problems 21-28, add or subtract like terms.</p></introduction>
 
 <exercise number="21"><statement><p>
 <ol marker="a." cols="2">
@@ -143,7 +140,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 29-34, combine like terms.</p></introduction>
+<exercisegroup cols="2"><title>Like Terms</title><introduction><p>For Problems 29-34, combine like terms.</p></introduction>
 
 <exercise number="29"><statement><m>6t+3-4t</m></statement>
 <answer><m>2t+3</m></answer></exercise>
@@ -161,7 +158,7 @@
 <exercise number="34"><statement><m>9u+6uv+8uv-2u</m></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 35-40, simplify.</p></introduction>
+<exercisegroup cols="2"><title>Multiply</title><introduction><p>For Problems 35-40, simplify.</p></introduction>
 
 <exercise number="35"><statement><m>6(5d)</m></statement>
 <answer><m>30d</m></answer></exercise>
@@ -179,7 +176,7 @@
 <exercise number="40"><statement><m>100(0.75n)</m></statement></exercise>
 </exercisegroup> 
 
-<exercisegroup cols="2"><introduction><p>For Problems 41-46, simplify by combining like terms.</p></introduction>
+<exercisegroup cols="2"><title>Combine Like Terms</title><introduction><p>For Problems 41-46, simplify by combining like terms.</p></introduction>
 
 <exercise number="41"><statement><m>6w^3 - 3w^3</m></statement>
 <answer><m>3w^3</m></answer></exercise>
@@ -197,7 +194,7 @@
 <exercise number="46"><statement><m>3u^3v - 3u^3v</m></statement></exercise>
 </exercisegroup> 
 
-<exercisegroup><introduction><p>For Problems 47-56, simplify the expression if possible. If the expression cannot be simplified, write "cannot be simplified."</p></introduction>
+<exercisegroup><title>Simplify if Possible</title><introduction><p>For Problems 47-56, simplify the expression if possible. If the expression cannot be simplified, write "cannot be simplified."</p></introduction>
 
 <exercise number="47"><statement><p>
 <ol marker="a." cols="2">
@@ -291,7 +288,7 @@
 
 <exercise number="58"><statement><p>Explain the difference between  <m>(3+h)^3</m>  and  <m>3+h^3</m>.  Illustrate with a numerical example.</p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 59-64,  evaluate the expressions for the given value. Which pair of expressions in each group are equivalent?</p></introduction>
+<exercisegroup><title>Evaluate</title><introduction><p>For Problems 59-64, evaluate the expressions for the given value. Which pair of expressions in each group are equivalent?</p></introduction>
 
 <exercise number="59"><statement><p>Evaluate for <m>a=3</m>:
 <ol marker="a." cols="3">
@@ -357,7 +354,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 65-68,  evaluate the expressions for the given value.</p></introduction>
+<exercisegroup><title>Evaluate</title><introduction><p>For Problems 65-68, evaluate the expressions for the given value.</p></introduction>
 
 <exercise number="65"><statement><p>Evaluate for <m>x=3</m>:
 <ol marker="a." cols="2">

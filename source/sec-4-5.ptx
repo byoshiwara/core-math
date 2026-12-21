@@ -57,13 +57,13 @@ Should we add  <m>5 + 2</m>  first, and then multiply by 4, or should we multipl
 
 <assemblage><sidebyside><stack>
   <p><m>\blert{\text{Option 1}}</m></p>
-  <p><md><mrow>\alert{5~} \amp \alert{~+ 2} \cdot 4 \hphantom{000} \text{Add first.}</mrow>
-      <mrow>\amp = \alert{7} \cdot 4 \hphantom{000} \text{Then multiply.}</mrow>
+  <p><md><mrow>\blert{5~} \amp \blert{~+ 2} \cdot 4 \hphantom{000} \text{Add first.}</mrow>
+      <mrow>\amp = \blert{7} \cdot 4 \hphantom{000} \text{Then multiply.}</mrow>
       <mrow>\amp = 28</mrow></md></p></stack>
   <stack>
   <p><m>\blert{\text{Option 2}}</m></p>
-  <p><md><mrow>5 \amp + \alert{2 \cdot 4} \amp \amp \text{Multiply first.}</mrow>
-      <mrow>\amp = 5 + \alert{8} \amp \amp \text{Then add.}</mrow>
+  <p><md><mrow>5 \amp + \blert{2 \cdot 4} \amp \amp \text{Multiply first.}</mrow>
+      <mrow>\amp = 5 + \blert{8} \amp \amp \text{Then add.}</mrow>
       <mrow>\amp = 13</mrow></md></p></stack></sidebyside></assemblage>
 
 <p>The two options give us different answers, so they cannot both be right.</p>
@@ -113,7 +113,6 @@ Should we add  <m>5 + 2</m>  first, and then multiply by 4, or should we multipl
   <li><p>Next, perform all additions and subtractions in order from left to right.</p></li>
 </ul></p></assemblage>
 
-
 <example><statement><p>Use the guidelines above to simplify each expression.</p>
 <p><ol marker="a." cols="2">
   <li><p><m>18 + 3(12) - 24</m></p></li>
@@ -155,13 +154,13 @@ Should we add  <m>5 + 2</m>  first, and then multiply by 4, or should we multipl
 
 <assemblage><sidebyside><stack>
   <p><m>\blert{\text{Option 1}}</m></p>
-  <p><md><mrow>2 \amp + \alert{5 \cdot 3} \amp \amp \text{Multiply first.}</mrow>
-      <mrow>\amp = 2 + \alert{15} \amp \amp \text{Then add.}</mrow>
+  <p><md><mrow>2 \amp + \blert{5 \cdot 3} \amp \amp \text{Multiply first.}</mrow>
+      <mrow>\amp = 2 + \blert{15} \amp \amp \text{Then add.}</mrow>
       <mrow>\amp = 17</mrow></md></p></stack>
   <stack>
   <p><m>\blert{\text{Option 2}}</m></p>
-  <p><md><mrow>\alert{3}  \amp \cdot \alert{2} + 5 \amp \amp \text{Multiply first.}</mrow>
-      <mrow>\amp = \alert{6} + 5 \amp \amp \text{Then add.}</mrow>
+  <p><md><mrow>\blert{3}  \amp \cdot \blert{2} + 5 \amp \amp \text{Multiply first.}</mrow>
+      <mrow>\amp = \blert{6} + 5 \amp \amp \text{Then add.}</mrow>
       <mrow>\amp = 11</mrow></md></p></stack></sidebyside></assemblage>
 
   <p>According to our guidelines, multiplication comes before addition. We need an override mechanism to use when we really want addition to come first. For this purpose, we use parentheses :

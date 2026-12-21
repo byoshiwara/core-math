@@ -1,7 +1,7 @@
 <exercises xml:id="prac-4-4" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 4.4</title>
 
-<exercisegroup><introduction><p>For Problems 1-10, use a positive or negative number to describe each of the following situations with a sentence.</p></introduction>
+<exercisegroup><title>Signed Numbers</title><introduction><p>For Problems 1-10, use a positive or negative number to describe each of the following situations with a sentence.</p></introduction>
 
 <exercise number="1"><statement><p>Your checking account is overdrawn by $100.</p></statement>
 <answer><m>-100</m></answer></exercise>
@@ -29,7 +29,7 @@
 <exercise number="10"><statement><p>Barney lost 15 pounds.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4"><introduction><p>Fill in the thermometers in Problems 11-18 to show the temperature.</p></introduction>
+<exercisegroup cols="4"><title>Thermometers</title><introduction><p>Fill in the thermometers in Problems 11-18 to show the temperature.</p></introduction>
 
 <exercise number="11"><statement><p><m>-3 \degree</m>
   <image source="thermom.png" width="80%"><description>thermometer</description></image></p></statement>
@@ -60,7 +60,7 @@
   <image source="thermom.png" width="80%"><description>thermometer</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 19-26, simplify the expression by writing a signed number.</p></introduction>
+<exercisegroup cols="2"><title>Opposites</title><introduction><p>For Problems 19-26, simplify the expression by writing a signed number.</p></introduction>
 
 <exercise number="19"><statement><p>the opposite of  4</p></statement>
 <answer><m>-4</m></answer></exercise>
@@ -83,7 +83,7 @@
 <exercise number="26"><statement><p><m>-[-(-25)]</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 27-30,</p>
+<exercisegroup cols="2"><title>Change in Temperature</title><introduction><p>For Problems 27-30,</p>
 <p><ol marker="a.">
   <li><p>Use the thermometers to find the new temperature.</p></li>
   <li><p>Express the change in temperature with a signed number.</p></li>
@@ -111,7 +111,7 @@
 </exercisegroup>
 
 <exercise number="31"><statement><p>The bar graph below shows normal low temperatures each month in Milwaukee, Wisconsin.</p>
-    <image source="milwaukee.png" width="70%"><description>bar graph</description></image>
+    <image source="milwaukee.png" width="70%"><description>bar graph of temperatures in Milwaukee</description></image>
 <p><ol marker="a.">
   <li><p>What is normally the low temperature in March?</p></li>   
   <li><p>Which months have the coldest and warmest low temperatures, and what are those temperatures?</p></li>   
@@ -124,7 +124,7 @@
 </ol></p></answer></exercise>
 
 <exercise number="32"><statement><p>The bar graph below shows the overnight low temperatures in four towns.</p>
-    <image source="fourtowns.png" width="70%"><description>bar graph</description></image>
+    <image source="fourtowns.png" width="70%"><description>bar graph of overnight temperatures</description></image>
 <p><ol marker="a.">
   <li><p>What was the overnight low in Derby?</p></li> 
   <li><p>Which town had the coldest temperature, and what was that temperature?</p></li>  
@@ -182,7 +182,7 @@
     </tabular>
         <image source="omaha.png" width="70%"><description>bar graph</description></image></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 35-38, graph the numbers on the number line provided.</p></introduction>
+<exercisegroup><title>Graph Integers</title><introduction><p>For Problems 35-38, graph the numbers on the number line provided.</p></introduction>
 
 <exercise number="35"><statement><p><m>-3, ~~~, 5, ~~~ 1\dfrac{1}{2}, ~~~ -2\dfrac{3}{4}, ~~~ 3.5</m></p>
       <image source="hp-4-4-35.png" width="60%"><description>number line</description></image></statement>
@@ -199,7 +199,7 @@
      <image source="hp-4-4-38.png" width="60%"><description>number line</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 39-44, use inequality symbols to write the phrase in two different ways.</p></introduction>
+<exercisegroup cols="2"><title>Inequality Symbols</title><introduction><p>For Problems 39-44, use inequality symbols to write the phrase in two different ways.</p></introduction>
 
 <exercise number="39"><statement><p>6.5  is greater than  6.07</p></statement>
 <answer><m>6.5 \gt 6.07, 6.07 \lt 6.5</m></answer></exercise>
@@ -217,7 +217,7 @@
 <exercise number="44"><statement><p><m>-2\dfrac{1}{3}</m>  is greater than  <m>-2\dfrac{2}{3}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 45-54, use a number line to help you decide whether the statement is true or false.  </p>
+<exercisegroup cols="2"><title>True or False</title><introduction><p>For Problems 45-54, use a number line to help you decide whether the statement is true or false.  </p>
     <image source="neg11to11.png" width="80%"><description>number line</description></image></introduction>
 
 <exercise number="45"><statement><p><m>-3 \gt -5</m></p></statement>
@@ -247,7 +247,7 @@
 </exercisegroup>
 
 <exercise number="55"><statement><p>The bar graph shows the number of miles of railroad in several countries in 1900 and in 2000.</p> 
-    <image source="railroads.png" width="80%"><description>bar graph</description></image>
+    <image source="railroads.png" width="80%"><description>bar graph of railroad miles</description></image>
 <p><ol marker="a.">
   <li><p>Fill in the first two columns of the table for the number of miles of railroad. (Notice that the bar graph is given in thousands of miles.)</p></li>
   <li><p>Use signed numbers to show the change in miles of railroad for each country over the last century.</p>
@@ -328,7 +328,7 @@
 </ol></p></answer></exercise>
 
 <exercise number="56"><statement><p>The bar graph shows the average airfare to various destinations from each city in 1998 and in 1999.</p>
-    <image source="airfare.png" width="75%"><description>bar graph</description></image>
+    <image source="airfare.png" width="75%"><description>bar graph of airfares</description></image>
 <p><ol marker="a.">
   <li><p>Fill in the first two columns of the table.</p></li>
   <li><p>Use signed numbers to show the change in average airfare for each city from 1998 to 1999.</p>

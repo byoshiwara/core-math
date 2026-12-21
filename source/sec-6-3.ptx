@@ -20,19 +20,24 @@
 <assemblage><title>Proportional Variables, Version 1</title>
 <p>The variables <m>y</m> and <m>x</m> are <term>proportional</term> if <m>~\dfrac{y}{x} = k~</m>,  where <m>k</m> is a constant.</p></assemblage>
 
-<p>Notice how the algebraic equation captures the English description: "the ratio of the values" is <m>~\dfrac{y}{x}~</m>, and "is constant" is denoted by <m>~ = k~</m>,  where <m>k</m> is a constant.</p>
+<p>Notice how the algebraic equation captures the English description:</p>
+<p><ul>
+    <li><p>"the ratio of their values" is denoted by <m>~~~\blert{\dfrac{y}{x}}~</m>,</p></li>
+    <li><p> and "is constant" is denoted by <m>~~~ \blert{= k}~~</m>,  where <m>k</m> is a constant.</p></li>
+</ul></p>
 <p>There is nothing special about the letters <m>x</m> and <m>y</m> used for the variables. In the next Example we use <m>p</m> and <m>q</m>.</p>
 
 <example><statement><p>Here are some values of the two variables <m>p</m> and <m>q</m>. Is <m>q</m> proportional to <m>p</m>?</p>
   <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
+    <col right = "major"/>
         <row bottom="minor" >
-            <cell><m>~~\vphantom{\dfrac{1}{2}} p~~</m></cell>
-            <cell>8</cell>
-            <cell>20</cell>
-            <cell>28</cell>
-            <cell>52</cell></row>
+            <cell><m>~~\vphantom{\dfrac{1}{2}} p ~~</m></cell>
+            <cell><m>~~\vphantom{\dfrac{1}{2}}~~</m>8<m>~~\vphantom{\dfrac{1}{2}}~~</m></cell>
+            <cell><m>~~\vphantom{\dfrac{1}{2}}~~</m>20<m>~~\vphantom{\dfrac{1}{2}}~~</m></cell>
+            <cell><m>~~\vphantom{\dfrac{1}{2}}~~</m>28<m>~~\vphantom{\dfrac{1}{2}}~~</m></cell>
+            <cell><m>~~\vphantom{\dfrac{1}{2}}~~</m>52<m>~~\vphantom{\dfrac{1}{2}}~~</m></cell></row>
         <row bottom="minor">
-            <cell><m>\vphantom{\dfrac{1}{2}} q</m></cell>
+            <cell><m>\vphantom{\dfrac{1}{2}} q ~~</m></cell>
             <cell>2</cell>
             <cell>5</cell>
             <cell>7</cell>
@@ -42,6 +47,7 @@
 <solution><p>We will check to see whether the ratio <m>\dfrac{q}{p}</m> is constant.</p>
 
     <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
+        <col right = "major"/>
         <row bottom="minor" >
             <cell><m>~~\vphantom{\dfrac{1}{2}} p~~</m></cell>
             <cell>8</cell>
@@ -68,6 +74,7 @@
   <exercise><statement><p>Is <m>z</m> proportional to <m>w</m>?</p>
 
     <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
+        <col right = "major"/>
         <row bottom="minor" >
             <cell><m>~~\vphantom{\dfrac{1}{2}} w~~</m></cell>
             <cell>2</cell>
@@ -120,8 +127,8 @@ where <m>k</m> is the constant of proportionality.  We find the value of <m>k</m
         <md><mrow>\dfrac{d}{g} = \dfrac{159~ \text{miles}}{6~ \text{gallons}} = 26.5 ~\text{miles per gallon}</mrow></md>
 So <m>k = 26.5</m>,  and an equation relating the two variables is 
         <md><mrow>d = 26.5g</mrow></md> </p></li>
-  <li><p>If we now substitute <m>\alert{22}</m> for <m>g</m>,  we can compute the related value of <m>d</m>.
-        <md><mrow>d = 26.5g = 26.5 \times \alert{22} = 583</mrow></md>
+  <li><p>If we now substitute <m>\blert{22}</m> for <m>g</m>,  we can compute the related value of <m>d</m>.
+        <md><mrow>d = 26.5g = 26.5 \times \blert{22} = 583</mrow></md>
 Myrna can drive 583 miles on 22 gallons of gas.</p></li>
 </ol></p></solution></example>
 
@@ -179,13 +186,13 @@ Myrna can drive 583 miles on 22 gallons of gas.</p></li>
             <cell>156</cell>
             <cell>192</cell></row>
         </tabular></p></stack>
-      <image source="copyfeegraph.png"><description> graph of y=6x and y=8x</description></image></sidebyside>
+      <image source="copyfeegraph.png"><description> "graph of y=6x and y=8x, 0 to 40 pages by 0 to 288 cents"</description></image></sidebyside>
 
 <p>We can write an equation for each of the variables, <m>D</m>, Delbert's copying fees, and <m>F</m>, Francine's copying fees, in terms of the number of pages copied, <m>p</m>. We'll calculate the unit cost in each case.</p>
 
 <p>Delbert's unit cost for copying is
     <md><mrow>\dfrac{112 ~\text{cents}}{14 ~\text{pages}} = 8 ~\text{cents per page}</mrow></md>
-and this is the constant of proportionality, <m>k</m>, for his equation:
+and 8 is the constant of proportionality, <m>k</m>, for his equation:
     <md><mrow>D = 8p</mrow></md></p>.
 
 <p>Francine's unit cost for copying is
@@ -261,7 +268,7 @@ so <m>k = 6</m>, for her equation:
 <p><sidebyside widths="55% 42%" valigns="middle middle"><stack><p>To see exactly how fast the vines grow, we compute their rate of growth. The variables <m>t</m> and <m>h</m> are not proportional, so we cannot use a constant of proportionality to measure their growth.</p>
 <p> But we can see from the table that during the first two weeks, the Spring Giant vines grew 8 inches (from 2 inches to 10 inches), so their growth rate was
         <md><mrow>\dfrac{\text{8 inches}}{\text{2 weeks}} = \text{4 inches/week}</mrow></md></p></stack> 
-        <image source="tomatoes.png"><description>graphs of y=4x+2 and y=16+2.5x</description></image></sidebyside></p>
+        <image source="tomatoes.png"><description>graphs of y=4x+2 and y=16+2.5x on t=0 to 8 by h=0 to 36</description></image></sidebyside></p>
 <p>Similarly, the Jubilee vines grew 5 inches (from 16 inches to 21 inches), so their growth rate was
         <md><mrow>\dfrac{\text{5 inches}}{\text{2 weeks}}  = \text{2.5 inches/week}</mrow></md>
 So the Spring Giant vines grew faster than the Jubilee vines, as we saw from the graph.</p></solution></example>
@@ -310,7 +317,7 @@ to find each growth rate.</p>
         <mrow> \amp = \dfrac{(26-10)~\text{inches}}{(6-2)~\text{weeks}}</mrow>
         <mrow> \amp = \dfrac{\text{16 inches}}{\text{4 weeks}}</mrow> 
         <mrow> \amp = \text{4 inches/week}</mrow></md></p>
-    <image source="tomatoslope.png"><description>graph of y=4x+2 with slope illustrated</description></image></sidebyside></p>
+    <image source="tomatoslope.png"><description>graph of y=4x+2 with delta t=4 and delta h=16 from (2,10) to (6,26)</description></image></sidebyside></p>
 </statement></example>
 
 <p>What does this ratio, 4 inches/week, tell us about the graph?  Place your pencil tip at any point on the graph, then move one unit to the right along the grid lines. To get back to the graph, you must now move up by four units (two grid lines on this graph). The graph increases by climbing four units vertically for each unit we move horizontally.</p>
@@ -320,11 +327,11 @@ to find each growth rate.</p>
     <li><p>Start at any point on the graph. If you move four units horizontally, how many units does the graph climb vertically? If you move one unit horizontally, how many units does the graph climb vertically?</p></li>
     <li><p>On the graph, draw and label line segments to illustrate the growth rate of the Jubilee tomato vines from the fourth week to the eighth week. Then calculate the growth rate.
         <md><mrow>\dfrac{\Delta h}{\Delta t} = \hphantom{0000000000}</mrow></md></p></li>
-</ol></p><image source="jubileeslope.png"><description>graph of y=16+2.5x</description></image></sidebyside></statement>
+</ol></p><image source="jubileeslope.png"><description>graph of y=16+2.5x on t=0 to 8 by h=0 to 36</description></image></sidebyside></statement>
 
 <answer><p><ol marker="a.">
     <li><p>10 units, 2.5 units</p></li>
-    <li><p><image source="ansjubilee.png" width="55%"><description>graph of y=16+2.5x with slope illustrated</description></image></p>
+    <li><p><image source="ansjubilee.png" width="55%"><description>graph of y=16+2.5x on t=0 to 8 by h=0 to 36 with delta t=4 and delt h=10 from (4,26) t0 (8,36)</description></image></p>
         <p><m>\dfrac{\Delta h}{\Delta t} = 2.5~</m> inches/week</p></li>
 </ol></p></answer></exercise>
 
@@ -343,7 +350,7 @@ as we move from any point on the line to another point on the line.</p></assembl
     <li><p>Use the points <m>P</m> and <m>Q</m> shown to calculate the slope of the line.</p></li>
     <li><p>What does the slope tell you about renting a bicycle?</p></li>
 </ol></p>
-    <image source="bicyclerental.png"><description>graph of C=5+3t</description></image></sidebyside></statement>
+    <image source="bicyclerental.png"><description>graph of C=5+3t on t=0 to 5 and C=0 to 20, with delta t = 3 and delta C = 9</description></image></sidebyside></statement>
 
 <solution><p><ol marker="a."> 
     <li><p>At point <m>P, ~t=1</m> and <m>C = 8</m>,  which tells us that it costs $8 to rent a bicycle for 1 hour. Point <m>Q</m> tells us that it costs $17 to rent a bicycle for 4 hours. The slope of the line is given by
@@ -352,21 +359,21 @@ as we move from any point on the line to another point on the line.</p></assembl
     <li><p>The slope tells us the rate at which the cost of renting a bicycle increases. It costs $3 per hour to rent a bike.</p></li>
 </ol></p></solution></example>
 
-<note><p>In Example 6.3.10, note that <m>C</m> is not proportional to <m>t</m>; the graph does not pass through the point <m>(0,0)</m>. In fact, at <m>t = 0</m>, we have <m> ~C = 5</m>. (Perhaps there is a $5 deposit on the bike.) Nonetheless, we can compute the slope of the line by calculating the <em>change</em> in its variables as we move from one point to another.</p></note>
+<note><p>In Example 6.3.11, note that <m>C</m> is not proportional to <m>t</m>; the graph does not pass through the point <m>(0,0)</m>. In fact, at <m>t = 0</m>, we have <m> ~C = 5</m>. (Perhaps there is a $5 deposit on the bike.) Nonetheless, we can compute the slope of the line by calculating the <em>change</em> in its variables as we move from one point to another.</p></note>
 
 <assemblage><title>Caution</title>
-<p>Be careful when computing a slope: it is important that the numerator (top) of the slope ratio gives the <em>vertical</em> change as we move along the graph. This is because the slope is a unit rate;  it tells us how many units the graph climbs per unit of horizontal increase. So it would be <m>\alert{\text{incorrect}}</m> to compute <m>\dfrac{\Delta t}{\Delta C}</m> for the slope in the last Example.</p></assemblage>
+<p>Be careful when computing a slope: it is important that the numerator (top) of the slope ratio gives the <em>vertical</em> change as we move along the graph. This is because the slope is a unit rate;  it tells us how many units the graph climbs per unit of horizontal increase. So it would be <m>\blert{\text{incorrect}}</m> to compute <m>\dfrac{\Delta t}{\Delta C}</m> for the slope in the last Example.</p></assemblage>
 
 <exercise><statement><sidebyside widths="50% 40%" valigns="middle middle"><p>The graph shows the altitude <m>a</m> (in feet) of a skier <m>t</m> minutes after she boards a ski lift.<ol marker="a.">
     <li><p>Use the points shown to compute the slope of the graph. Include units in your answer.</p>
         <p><m> ~~~~~~ \dfrac{\Delta a}{\Delta t} = </m></p></li>
     <li><p>What does the slope tell you about the ski lift?</p></li>
 </ol></p>
-    <image source="skilift.png"><description>graph of a = 100+150t</description></image></sidebyside></statement>
+    <image source="skilift.png"><description>graph of a = 100+150t on t=0 to 10, C=0 to 900</description></image></sidebyside></statement>
 
 <answer><p><ol marker="a.">
     <li><p>150 feet/minute</p></li>
-    <li><p>The rate at which the ski lift rises.</p></li>
+    <li><p>The slope tells us the rate at which the ski lift rises.</p></li>
 </ol></p></answer></exercise>
 </subsection>
 
@@ -374,7 +381,7 @@ as we move from any point on the line to another point on the line.</p></assembl
 
 <p>When a variable decreases in value, we say that its change is negative. So, if the output-values of points on a line decrease as we move from left to right, we say that the slope of the line is negative.</p>
 
-<example><statement><p>At noon the temperature was 18<m>\degree</m>F, and it has been getting colder by 2<m>\degree</m> every hour.<ol marker="a.">
+<example><statement><p>At noon the temperature was 20<m>\degree</m>F, and it has been getting colder by 2<m>\degree</m> every hour.<ol marker="a.">
     <li><p>Graph the temperature from noon to midnight.</p></li>
     <li><p>Find the slope of the graph. </p></li>
     <li><p>What does the slope tell us about the temperature?</p></li>
@@ -392,14 +399,14 @@ as we move from any point on the line to another point on the line.</p></assembl
             <cell>12</cell></row>
         <row bottom="minor">
             <cell><m> T</m></cell>
-            <cell>18</cell>
-            <cell>14</cell>
-            <cell>8</cell>
-            <cell>0</cell>
-            <cell>-6</cell></row>
+            <cell>20</cell>
+            <cell>16</cell>
+            <cell>10</cell>
+            <cell>2</cell>
+            <cell>-4</cell></row>
         </tabular></p>
     <p>Then we plot the points from the table on a grid, as shown at right. Finally, we connect the points with a straight line.</p></stack>
-    <image source="Example-6-3-6.svg"><description>graph of T=18-2h</description></image></sidebyside></p></li>
+    <image source="Example-6-3-6.svg"><description>graph of T=20-2h on h=0 to 12 and T=-6 to 20, delta h=5 and delta T=-10 from (4,12) to (9,2)</description></image></sidebyside></p></li>
     <li><p>To compute the slope of the line, we choose two points on the graph, say <m>(4,12)</m> and <m>(9,2)</m>. Now the the output variable, <m>T</m>, decreases by 10 degrees (from 12 degrees to 2 degrees), so we say that <m>\Delta T = -10</m>. The input variable, <m>h</m>, increases from 4 to 9, so <m>\Delta h = 5</m>. Next we calculate the slope ratio.
         <md><mrow>\dfrac{\Delta T}{\Delta h} = \dfrac{-10 ~\text{degrees}}{5 ~\text{hours}} = -2 ~\text{degrees/hour}</mrow></md></p></li>
     <li><p>The slope is <m>-2</m>.  It represents the rate at which the temperature is decreasing, 2 degrees per hour.</p></li>

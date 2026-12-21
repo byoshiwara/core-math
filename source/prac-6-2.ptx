@@ -11,7 +11,7 @@
 
 <exercise number="4"><statement><p>If two variables are proportional, what does their graph look like?</p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 5-8, <ol marker="a.">  
+<exercisegroup><title> Proportional Variables</title><introduction><p>For Problems 5-8, <ol marker="a.">  
     <li><p>Complete the table of values.</p></li> 
     <li><p>Decide whether the two variables are proportional.</p></li>
   </ol></p></introduction>
@@ -103,7 +103,7 @@
         </tabular></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>Use the build-up method to solve Problems 9-12.</p></introduction>
+<exercisegroup><title>Build-Up Method</title><introduction><p>Use the build-up method to solve Problems 9-12.</p></introduction>
 
 <exercise number="9"><statement><p>A recipe for one dozen chocolate chip cookies calls for 8 ounces of chocolate chips.  How many ounces of chocolate chips will you need to make 30 cookies?</p></statement>
   <answer><p>20 oz</p></answer></exercise>
@@ -117,7 +117,7 @@
 <exercise number="12"><statement><p>A general purpose bird seed contains 2 cups of sunflower seed for every 5 cups of millet. How much millet should be mixed with 5 quarts of sunflower seed? (Hint:  How many cups are in a quart?)</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>Use the unit rate method to solve Problems 13-16.</p></introduction>
+<exercisegroup><title>Unit Rate Method</title><introduction><p>Use the unit rate method to solve Problems 13-16.</p></introduction>
 
 <exercise number="13"><statement><p>The road to the camp grounds at Pine Lake State Park is 1.5 miles long. On the map, the road measures <m>\frac{3}{4}</m> inch. If Pine Lake is <m>3\frac{1}{4}</m> inches long on the map, how long is the lake actually?</p></statement>
   <answer><p>6.5 mi</p></answer></exercise>
@@ -130,7 +130,7 @@
 <exercise number="16"><statement><p>In a survey of 800 voters, 625 favored a gun control ballot measure. If there are 15,000 voters in Senator Fogbank's district, how many can be expected to favor gun control?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 17-20, <ol>  
+<exercisegroup><title>Which Method?</title><introduction><p>For Problems 17-20, <ol marker="a.">  
     <li><p>Which method, build-up or unit rate, do you think would be best-suited to solve the problem?</p></li>
     <li><p>Use your method to solve the problem.</p></li>
   </ol></p></introduction>
@@ -146,13 +146,13 @@
 <exercise number="20"><statement><p>An 8-ounce cafe mocha contains 150 calories.  How many calories are in a 20-ounce cafe mocha?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 21-24, explain why using a proportion would not give an accurate answer to the question.</p></introduction>
+<exercisegroup><title>Not Proportional</title><introduction><p>For Problems 21-24, explain why using a proportion would not give an accurate answer to the question.</p></introduction>
 
 <exercise number="21"><statement><p>Andre ran 100 meters in 10 seconds. How far can he run in one hour?</p></statement>
   <answer><p>He will not run at the same rate for the whole hour.</p></answer></exercise>
 
 <exercise number="22"><statement><p>It took 18 musicians 20 minutes to play a serenade by Mozart. How long would it take 36 musicians to play the same piece of music?</p>
-    <image source="haffner.png" width="70%"><description>music score</description></image></statement></exercise>
+    <image source="haffner.png" width="70%"><description>music score of Haffner Serenade</description></image></statement></exercise>
 
 <exercise number="23"><statement><p>Jacquelyn grew from 18 inches long at birth to 48 inches tall at age 7. How tall will she be at age 21?</p></statement>
   <answer><p>Her rate of growth will decrease.</p></answer></exercise>
@@ -160,7 +160,7 @@
 <exercise number="24"><statement><p>The temperature rose from 40° at 6 am to 70° at noon. What will the temperature be at 6 pm?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 25-28, <ol>  
+<exercisegroup><title>Proportional Variables</title><introduction><p>For Problems 25-28, <ol marker="a.">  
     <li><p>Make a table of values for the variables.</p></li>
     <li><p>Plot the data points and connect them with a straight line.</p></li>
     <li><p>Use a suitable strategy to answer the question.</p></li>
@@ -180,8 +180,8 @@
             <cell><m>\vphantom{\dfrac{1}{2}} \hphantom{00000}</m></cell>
             <cell><m>\hphantom{00000}</m></cell></row>
         </tabular></sidebyside>
-      <image source="hp-6-2-25.png" width="60%"><description>grid</description></image></statement>
-<answer><image source="ans-6-2-25.png" width="60%"><description>graph</description></image><p>20 hrs</p></answer></exercise>
+      <image source="hp-6-2-25.png" width="60%"><description>grid t=0 to 24 by d=0 to 500</description></image></statement>
+<answer><image source="ans-6-2-25.png" width="60%"><description>graph on previous grid of d=15t</description></image><p>20 hrs</p></answer></exercise>
 
 <exercise number="26"><statement><sidebyside widths="50% 45%"><p>Megan's wages are proportional to the time she works.  Megan made $60 for 8 hours work as a lab assistant. How long will it take her to make $500?</p>
 
@@ -196,7 +196,7 @@
             <cell><m>\vphantom{\dfrac{1}{2}} \hphantom{00000}</m></cell>
             <cell><m>\hphantom{00000}</m></cell></row>
         </tabular></sidebyside>
-      <image source="hp-6-2-26.png" width="60%"><description>grid</description></image></statement></exercise>
+      <image source="hp-6-2-26.png" width="60%"><description>grid h=0 to 100 by w=0 to 600</description></image></statement></exercise>
 
 <exercise number="27"><statement><sidebyside widths="50% 45%"><p>The cost of a turkey is proportional to its weight.  A 16-pound turkey costs $12.80.  How much does a 22-pound turkey cost?</p>
 
@@ -211,8 +211,8 @@
             <cell><m>\vphantom{\dfrac{1}{2}} \hphantom{00000}</m></cell>
             <cell><m>\hphantom{00000}</m></cell></row>
         </tabular></sidebyside>
-    <sidebyside widths="30% 60%" valigns="middle middle"><image source="turkey.png"><description>turkey</description></image><image source="hp-6-2-27.png"><description>grid</description></image></sidebyside></statement>
-<answer><image source="ans-6-2-27.png" width="60%"><description>graph</description></image><p>$17.60</p></answer></exercise>
+    <sidebyside widths="30% 60%" valigns="middle middle"><image source="turkey.png"><description>turkey</description></image><image source="hp-6-2-27.png"><description>grid w=0 to 24 by C=0 to 20</description></image></sidebyside></statement>
+<answer><image source="ans-6-2-27.png" width="60%"><description>graph on previous grid of C = 0.8w </description></image><p>$17.60</p></answer></exercise>
 
 <exercise number="28"><statement><sidebyside widths="50% 45%"><p>The amount of pure copper produced by Copperfield Mine is proportional to the amount of ore extracted. A new lode produced 24 grams of copper from 800 grams of ore. How many grams of copper will one kilogram of ore yield??</p>
 
@@ -227,10 +227,10 @@
             <cell><m>\vphantom{\dfrac{1}{2}} \hphantom{00000}</m></cell>
             <cell><m>\hphantom{00000}</m></cell></row>
         </tabular></sidebyside>
-      <image source="hp-6-2-28.png" width="60%"><description>grid</description></image></statement></exercise>
+      <image source="hp-6-2-28.png" width="60%"><description>grid g=0 to 1200 by c=0 t0 50</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>Problems 29-32 consider some formulas from geometry.</p>
+<exercisegroup><title>Geometric Formaulas</title><introduction><p>Problems 29-32 consider some formulas from geometry.</p>
     <image source="formulas.png" width="90%"><description>geometry formulas</description></image></introduction>
  
 <exercise number="29"><statement><p><ol marker="a.">
@@ -252,7 +252,8 @@
   <li><p>Graph your equation, using the values in your table.</p></li>
   <li><p>Is the perimeter of a square proportional to the length of its side?</p></li>
 </ol></p>
-    <image source="hp-6-2-29.png" width="60%"><description>grid</description></image></statement>
+    <image source="hp-6-2-29.png" width="60%"><description>grid s=0 to 12 P=0 to 50</description></image></statement>
+
 <answer><p><ol marker="a.">
   <li><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
         <row bottom="minor" >
@@ -268,7 +269,7 @@
             <cell>32</cell>
             <cell>44</cell></row>
         </tabular></li>
-    <li><image source="ans-6-2-29.png" width="60%"><description>graph</description></image></li>
+    <li><image source="ans-6-2-29.png" width="60%"><description>graph on previous grid of P=4s</description></image></li>
     <li><p>Yes</p></li>
   </ol></p></answer></exercise>
 
@@ -291,10 +292,10 @@
   <li><p>Plot the data points on the grid below, using the values in your table, and connect them with a smooth curve.</p></li>
   <li><p>Is the circumference of a circle proportional to its radius?</p></li>
 </ol></p>
-    <image source="hp-6-2-30.png" width="60%"><description>grid</description></image></statement></exercise>
+    <image source="hp-6-2-30.png" width="60%"><description>grid r=0 to 10 C=0 t0 60</description></image></statement></exercise>
 
 <exercise number="31"><statement><p><ol marker="a.">
-  <li><p>The area of a square is the square of the length of its side. (Recall that to "square" a number means to multiply the number by itself. Complete the table.</p>
+  <li><p>The area of a square is the square of the length of its side. (Recall that to "square" a number means to multiply the number by itself.) Complete the table.</p>
       <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
         <row bottom="minor" >
             <cell><m>\vphantom{\dfrac{1}{2}}</m>Side length (m)</cell>
@@ -312,7 +313,7 @@
   <li><p>Plot the data points on the grid below, using the values in your table, and connect them with a smooth curve.</p></li>
   <li><p>Is the area of a square proportional to the length of its side?</p></li>
 </ol></p>
-    <image source="hp-6-2-31.png" width="60%"><description>grid</description></image></statement>
+    <image source="hp-6-2-31.png" width="60%"><description>grid r=0 to 10 C=0 to 60</description></image></statement>
 <answer><p><ol marker="a.">
   <li><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
         <row bottom="minor" >
@@ -328,7 +329,7 @@
             <cell>36</cell>
             <cell>64</cell></row>
         </tabular></li>
-    <li><image source="ans-6-2-31.png" width="60%"><description>graph</description></image></li>
+    <li><image source="ans-6-2-31.png" width="60%"><description>graph on previous grid of <m>C=2\pi r</m></description></image></li>
     <li><p>No</p></li>
   </ol></p></answer></exercise>
 
@@ -351,7 +352,7 @@
   <li><p>Plot the data points on the grid below, using the values in your table, and connect them with a smooth curve.</p></li>
   <li><p>Is the area of a circle proportional to its radius?</p></li>
 </ol></p>
-    <image source="hp-6-2-30.png" width="60%"><description>grid</description></image></statement></exercise>
+    <image source="hp-6-2-30.png" width="60%"><description>grid r=0 to 10 C=0 to 60</description></image></statement></exercise>
  </exercisegroup> 
 
 

@@ -1,7 +1,7 @@
 <exercises xml:id="prac-6-4" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 6-4</title>
 
-<exercisegroup><introduction><p>For Problems 1-6, answer the questions in complete sentences.</p></introduction> 
+<exercisegroup><title>Terminology</title><introduction><p>For Problems 1-6, answer the questions in complete sentences.</p></introduction> 
 
 <exercise number="1"><statement><p>What is a factor?</p></statement>
   <answer><p>Something to multiply by.</p></answer></exercise>
@@ -19,30 +19,30 @@
 <exercise number="6"><statement><p>What does the 2 mean in the expression <m>k^2</m>?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 7-14, decide whether the figures are similar. If they are similar, give the scale factor from the first figure to the second figure. If the figures are not similar, explain why not.</p></introduction>
+<exercisegroup cols="2"><title>Similar Figures</title><introduction><p>For Problems 7-14, decide whether the figures are similar. If they are similar, give the scale factor from the first figure to the second figure. If the figures are not similar, explain why not.</p></introduction>
 
-<exercise number="7"><statement><image source="hp-6-4-7.png" width="75%"><description>rectangles</description></image></statement>
+<exercise number="7"><statement><image source="hp-6-4-7.png" width="75%"><description>2 rectangles 4 by 8 and 2.5 by 5</description></image></statement>
   <answer><m>\dfrac{5}{8}</m></answer></exercise>
 
-<exercise number="8"><statement><image source="hp-6-4-8.png" width="80%"><description>circles</description></image></statement></exercise>
+<exercise number="8"><statement><image source="hp-6-4-8.png" width="80%"><description>2 circles, radii 5 and 6</description></image></statement></exercise>
 
-<exercise number="9"><statement><image source="hp-6-4-9.png"><description>pentagons</description></image></statement>
+<exercise number="9"><statement><image source="hp-6-4-9.png"><description>2 pentagons, one regular with side 7, one with sides 8 and 12</description></image></statement>
   <answer>The sides are not proportional.</answer></exercise>
 
-<exercise number="10"><statement><image source="hp-6-4-10.png"><description>rhombi</description></image></statement></exercise>
+<exercise number="10"><statement><image source="hp-6-4-10.png"><description>on square of side 8, one rhombus with angle 80 degrees</description></image></statement></exercise>
 
-<exercise number="11"><statement><image source="hp-6-4-11.png"><description>triangles</description></image></statement>
+<exercise number="11"><statement><image source="hp-6-4-11.png"><description>2 triangles with equal angles, longest sides 4 and 5</description></image></statement>
   <answer><m>\dfrac{5}{4}</m></answer></exercise>
 
-<exercise number="12"><statement><image source="hp-6-4-12.png" width="80%"><description>pentagons</description></image></statement></exercise>
+<exercise number="12"><statement><image source="hp-6-4-12.png" width="80%"><description>2 pentagons, one with sides 3 and 5, the other with sides 2.6 and 4</description></image></statement></exercise>
 
-<exercise number="13"><statement><image source="hp-6-4-13.png" width="100%"><description>triangles</description></image></statement>
+<exercise number="13"><statement><image source="hp-6-4-13.png" width="100%"><description>2 triangles, one with sides 6, 7, and 11, the other with sides 9, 10, and 17</description></image></statement>
   <answer><m>\dfrac{17}{11} \not= <m>\dfrac{9}{6}</m></m></answer></exercise>
 
-<exercise number="14"><statement><image source="hp-6-4-14.png" width="75%"><description>rectangles</description></image></statement></exercise>
+<exercise number="14"><statement><image source="hp-6-4-14.png" width="75%"><description>2 rectangles, 20 by 30 and 15 by 24</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 15-18, each statement is false. Correct it to make a true statement.</p>
+<exercisegroup><title>False to True</title><introduction><p>For Problems 15-18, each statement is false. Correct it to make a true statement.</p>
 </introduction>
 
 <exercise number="15"><statement><p>Two figures are similar if their sides are proportional.</p></statement>
@@ -57,28 +57,28 @@
 </exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>In Problems 19-26, the figures are similar. Find the unknown angles and sides. </p>
+<exercisegroup cols="2"><title>Angles and Sides</title><introduction><p>In Problems 19-26, the figures are similar. Find the unknown angles or sides. </p>
 </introduction>
 
-<exercise number="19"><statement><image source="hp-6-4-19.png" width="90%"><description>triangles</description></image></statement>
+<exercise number="19"><statement><image source="hp-6-4-19.png" width="90%"><description>2 right triangles with angle 53 degrees</description></image></statement>
   <answer><m>\angle A = \angle B = 37 \degree</m></answer></exercise>
 
-<exercise number="20"><statement><image source="hp-6-4-20.png" width="70%"><description>triangles</description></image></statement></exercise>
+<exercise number="20"><statement><image source="hp-6-4-20.png" width="70%"><description>2 triangles, angle D corresponds to 80 degrees</description></image></statement></exercise>
 
-<exercise number="21"><statement><image source="hp-6-4-21.png" width="75%"><description>triangles</description></image></statement>
+<exercise number="21"><statement><image source="hp-6-4-21.png" width="75%"><description>2 right triangles, one with angle 45 degrees and sides 3, the other with side 5</description></image></statement>
   <answer><m>\angle A = \angle B = \angle C = 45 \degree, ~ d=5</m></answer></exercise>
 
-<exercise number="22"><statement><image source="hp-6-4-22.png" width="100%"><description>parallelograms</description></image></statement></exercise>
+<exercise number="22"><statement><image source="hp-6-4-22.png" width="100%"><description>2 parallelograms, one with angle 134 degrees and side 16, the other with sides 9 and 12</description></image></statement></exercise>
 
-<exercise number="23"><statement><image source="hp-6-4-23.png"><description>pentagons</description></image></statement>
+<exercise number="23"><statement><image source="hp-6-4-23.png"><description>2 pentagons, one with sides 3 and 6, the other with side 7</description></image></statement>
   <answer><m>\angle A = 60 \degree, ~ w=3.5</m></answer></exercise>
 
-<exercise number="24"><statement><image source="hp-6-4-24.png" width="70%"><description>triangles</description></image></statement></exercise>
+<exercise number="24"><statement><image source="hp-6-4-24.png" width="70%"><description>2 triangles, one with angle 60 degrees and side 56, the other with side 42</description></image></statement></exercise>
 
-<exercise number="25"><statement><image source="hp-6-4-25.png" width="100%"><description>triangles</description></image></statement>
+<exercise number="25"><statement><image source="hp-6-4-25.png" width="100%"><description>2 triangles, one with side 18 and the other with sides 8 and 12</description></image></statement>
   <answer><m>h=12</m></answer></exercise>
 
-<exercise number="26"><statement><image source="hp-6-4-26.png" width="90%"><description>triangles</description></image></statement></exercise>
+<exercise number="26"><statement><image source="hp-6-4-26.png" width="90%"><description>2 triangles, one with side 42 and the other with sides 36 and 42</description></image></statement></exercise>
 </exercisegroup>
 
 <exercise number="27"><statement><p>Which of the following statements are true?<ol marker="a.">
@@ -101,39 +101,39 @@
 
 <exercise number="30"><statement><p>Hakim says that if the lengths and widths of two rectangles are proportional, then the rectangles are similar. Is he correct? Explain why or why not.</p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>In Problems 31-34, are the triangles similar? Explain why or why not.</p></introduction>
+<exercisegroup cols="2"><title>Similar Triangles</title><introduction><p>In Problems 31-34, are the triangles similar? Explain why or why not.</p></introduction>
 
-<exercise number="31"><statement><image source="hp-6-4-31.png" width="80%"><description>triangles</description></image></statement>
+<exercise number="31"><statement><image source="hp-6-4-31.png" width="80%"><description>2 triangles, one with sides 6, 8, and 12, and the other with sides 3, 4, and 6</description></image></statement>
   <answer><p>Yes. The sides are proportional.</p></answer></exercise>
 
-<exercise number="32"><statement><image source="hp-6-4-32.png" width="90%"><description>triangles</description></image></statement></exercise>
+<exercise number="32"><statement><image source="hp-6-4-32.png" width="90%"><description>2 triangles, one with sides 2, 3, and 4, and the other with sides 5, 6, and 7</description></image></statement></exercise>
 
-<exercise number="33"><statement><image source="hp-6-4-33.png"><description>triangles</description></image></statement>
+<exercise number="33"><statement><image source="hp-6-4-33.png"><description>2 triangles, one with angles 62 and 92, the other with angles 26 and 62</description></image></statement>
   <answer><p>Yes, Corresponding angles are equal.</p></answer></exercise>
 
-<exercise number="34"><statement><image source="hp-6-4-34.png" width="75%"><description>triangles</description></image></statement></exercise>
+<exercise number="34"><statement><image source="hp-6-4-34.png" width="75%"><description>2 right triangles, one with angle 15 and the other with angle 75</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 35-38, find two figures that are similar.</p></introduction>
+<exercisegroup cols="2"><title>Which Are Similar?</title><introduction><p>For Problems 35-38, find two figures that are similar.</p></introduction>
 
-<exercise number="35"><statement><image source="hp-6-4-35.png" width="80%"><description>figures</description></image></statement>
+<exercise number="35"><statement><image source="hp-6-4-35.png" width="80%"><description>a square, a rhombus, a triangle, and 2 circles</description></image></statement>
   <answer><p>(b) and (e)</p></answer></exercise>
 
-<exercise number="36"><statement><image source="hp-6-4-36.png" width="100%"><description>triangles</description></image></statement></exercise>
+<exercise number="36"><statement><image source="hp-6-4-36.png" width="100%"><description>right triangles with sides 3 and 4, 5 and 6, 3/2 and 2, 13 and 14, 3/4 and 4/3</description></image></statement></exercise>
 
-<exercise number="37"><statement><image source="hp-6-4-37.png" width="80%"><description>figures</description></image></statement>
+<exercise number="37"><statement><image source="hp-6-4-37.png" width="80%"><description>a square, 2 triangles and 2 rectangles</description></image></statement>
   <answer><p>(b) and (e)</p></answer></exercise>
 
-<exercise number="38"><statement><image source="hp-6-4-38.png" width="100%"><description>triangles</description></image></statement></exercise>
+<exercise number="38"><statement><image source="hp-6-4-38.png" width="100%"><description>right triangles with legs 2 and 4, 4 and 6, 1 and 3, 3 and 4, 2 and 3</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 39-42, <ol marker="a.">
+<exercisegroup><title>Scale Factors</title><introduction><p>For Problems 39-42, <ol marker="a.">
   <li><p>Find the scale factor.</p></li>
   <li><p>Calculate the new dimension.</p></li>
 </ol></p></introduction>
 
 <exercise number="39"><statement><sidebyside widths="50% 25%"><p>A child's cello is 75% as tall as a full-sized cello. The strings on a full-sized cello are 28 inches long from the nut to the bridge. How long are the strings on a child's cello?</p>
-  <image source="hp-6-4-39.png"><description>cellos</description></image></sidebyside></statement>
+  <image source="hp-6-4-39.png"><description>2 cellos</description></image></sidebyside></statement>
   <answer><p><ol marker="a.">
   <li><m>\dfrac{3}{4}</m></li>
   <li><p>21</p></li>
@@ -150,7 +150,7 @@
 <exercise number="42"><statement><p>The dimensions of a new model stereo speaker have been reduced by 20%. The old model speakers were 12 inches tall. How tall are the new speakers?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 43-48, <ol marker="a.">
+<exercisegroup><title>Ratios and Scale Factors</title><introduction><p>For Problems 43-48, <ol marker="a.">
   <li><p>Use ratios to find the dimensions.</p></li>
   <li><p>Find the scale factor.</p></li>
 </ol></p></introduction>
@@ -181,7 +181,7 @@
     <image source="hp-6-4-48.png"><description>mt. rushmore</description></image></sidebyside></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 49-50, show your calculations.</p></introduction>
+<exercisegroup><title>Scale Models</title><introduction><p>For Problems 49-50, show your calculations.</p></introduction>
 
 <exercise number="49"><statement><sidebyside widths="50% 35%" valigns="middle middle"><p>While making the movie Titanic, the producers built a 775-foot model of the ill-fated ship. The original vessel was 882 feet, 9 inches long.</p>
     <image source="hp-6-4-49.png"><description>titanic</description></image></sidebyside>
@@ -202,22 +202,22 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 51-54, <ol marker="a.">
+<exercisegroup cols="2"><title>Overlapping Triangles</title><introduction><p>For Problems 51-54, <ol marker="a.">
   <li><p>Separate the figure into two similar triangles. Sketch and label the triangles.</p></li>
   <li><p>Use ratios to find the unknown side.</p></li>
 </ol></p></introduction>
 
 <exercise number="51"><statement><image source="hp-6-4-51.png" width="60%"><description>triangles</description></image></statement>
   <answer><p><ol marker="a.">
-  <li><image source="ans-hp-6-4-51.png" width="60%"><description>triangles</description></image></li>
+  <li><image source="ans-hp-6-4-51.png" width="60%"><description>2 right triangles, 12 by 16 and 10 by h</description></image></li>
   <li><p>7.5</p></li>
 </ol></p></answer></exercise>
 
-<exercise number="52"><statement><image source="hp-6-4-52.png" width="80%"><description>triangles</description></image></statement></exercise>
+<exercise number="52"><statement><image source="hp-6-4-52.png" width="80%"><description>2 right triangles, 20 by b and 8 by 20</description></image></statement></exercise>
 
-<exercise number="53"><statement><image source="hp-6-4-53.png" width="50%"><description>triangles</description></image></statement>
+<exercise number="53"><statement><image source="hp-6-4-53.png" width="50%"><description>2 right triangles, sides 25 + c and 12 + 20</description></image></statement>
   <answer><p><ol marker="a.">
-  <li><image source="ans-hp-6-4-53.png" width="60%"><description>triangles</description></image></li>
+  <li><image source="ans-hp-6-4-53.png" width="60%"><description>2 right triangles, sides d + 18 and 20 + 30</description></image></li>
   <li><p>15</p></li>
 </ol></p></answer></exercise>
 

@@ -3,7 +3,7 @@
 
 
 <exercise number="1"><statement><p>The graph shows monthly sales of rollerblading equipment at the Sports Exchange last year.</p>
-  <image source="hp-5-5-1.png" width="65%"><description>bar graph</description></image>
+  <image source="hp-5-5-1.png" width="65%"><description>bar graph of sales of rollerblading equipment</description></image>
 <p><ol marker="a.">
   <li><p>How much rollerblading equipment was sold in April?</p></li>
   <li><p>In which month(s) did the Sports Exchange sell $900  worth of equipment?</p></li>
@@ -19,7 +19,7 @@
 </ol></p></answer></exercise>
 
 <exercise number="2"><statement><p>The graph shows the number of patients admitted to Mercy Hospital with work-related injuries last year.</p>
-    <image source="hp-5-5-2.png" width="55%"><description>bar graph</description></image>
+    <image source="hp-5-5-2.png" width="55%"><description>bar graph of pattients with work-related injuries</description></image>
 <p><ol marker="a.">
   <li><p>How many patients suffered work-related injuries in March?</p></li>
   <li><p>In which month(s) were the fewest patients with work-related injuries admitted to the hospital?</p></li>
@@ -34,7 +34,7 @@
   <li><p>What was the total enrollment (part-time and full-time) in 1990?</p></li>
   <li><p>By how much did part-time enrollment increase from 1975 to 1980?</p></li>
 </ol></p>
-    <image source="hp-5-5-3.png"><description>line graph</description></image></sidebyside></statement>
+    <image source="hp-5-5-3.png"><description>line graph of students at 2-year colleges</description></image></sidebyside></statement>
 
 <answer><p><ol marker="a.">
   <li><p>1,200,000</p></li>
@@ -44,7 +44,7 @@
 </ol></p></answer></exercise>
 
 <exercise number="4"><statement><p>The graph shows the number of cases of AIDS diagnosed in women in Los Angeles County over several years.</p>
-    <image source="hp-5-5-4.png" width="55%"><description>line graph</description></image>
+    <image source="hp-5-5-4.png" width="55%"><description>line graph of cases of AIDS</description></image>
 <p><ol marker="a.">
   <li><p>How many cases of AIDS were diagnosed among African-American women in 1986?</p></li>
   <li><p>How many cases were diagnosed among white women in 1991?</p></li>
@@ -53,19 +53,19 @@
 </ol></p></statement></exercise>
 
 <exercise number="5"><statement><p>The bar graph below appeared in the Los Angeles Times on December 15, 2000.  It shows the projected increase in jobs in Southern California over the next 25 years.</p>
-    <image source="hp-5-5-5.png" width="90%"><description>bar graph</description></image>
+    <image source="hp-5-5-5.png" width="90%"><description>bar graph of projected job increases</description></image>
 <p><ol marker="a.">
-  <li><p><image source="ans-5-5-6.png" width="40%"><description>line graph</description></image></p></li> 
-  <li><p>The time intervals between bars are not equal.</p></li>
+  <li><p>Use the grid  to create a line graph for the same information.</p></li> 
+  <li><p>What feature of the original bar graph could be considered misleading?</p></li>
 </ol></p></statement> 
 
 <answer><p><ol marker="a.">
-  <li><p></p></li> 
-  <li><p>What feature of the original bar graph could be considered misleading?</p></li>
+  <li><p><image source="ans-5-5-6.png" width="40%"><description>line graph of projected job increases</description></image></p></li> 
+  <li><p>The time intervals between bars are not equal.</p></li>
 </ol></p></answer></exercise>
 
 <exercise number="6"><statement><p>The bar graph below appeared in the Los Angeles Times on December 15, 2000.  It shows the projected increase in the number of households in Southern California over the next 25 years.</p>
-    <image source="hp-5-5-6.png" width="90%"><description>bar graph</description></image>
+    <image source="hp-5-5-6.png" width="90%"><description>bar graph of projected increase in households</description></image>
 <p><ol marker="a.">
   <li><p>Use the grid  to create a line graph for the same information.</p></li> 
   <li><p>What feature of the original bar graph could be considered misleading?</p></li>
@@ -103,10 +103,10 @@
       <li><p>In which year(s) did women's earnings make the greatest gain?</p></li>
       <li><p>In which year(s) did women's earnings decline, relative to men's?</p></li>
       <li><p>What was the net gain in women's earnings (as a percentage of men's) over the decade of the 1980's?</p></li>
-  </ol></p><image source="hp-5-5-7.png"><description>grid</description></image></sidebyside></statement>
+  </ol></p><image source="hp-5-5-7.png"><description>grid years 80 to 89 by percents 55 to 70</description></image></sidebyside></statement>
 
 <answer><p><ol marker="a.">
-      <li><p><image source="ans-5-5-7.png"><description>line graph</description></image></p></li>  
+      <li><p><image source="ans-5-5-7.png"><description>line graph of women's annual earnings as a percentage of men's</description></image></p></li>  
       <li><p>1982, 1989</p></li>
       <li><p>1981, 1986</p></li>
       <li><p>8.5%</p></li>
@@ -144,7 +144,7 @@
       <li><p>In which year(s) did women's earnings make the greatest gain?</p></li>
       <li><p>In which year(s) did women's earnings decline, relative to men's?</p></li>
       <li><p>What was the net gain in women's earnings (as a percentage of men's) over the decade of the 1980's? How does this compare to progress in the 1980's?</p></li>
-  </ol></p><image source="hp-5-5-8.png"><description>grid</description></image></sidebyside></statement></exercise>
+  </ol></p><image source="hp-5-5-8.png"><description>grid years 90 to 99 by percents 65 to 75</description></image></sidebyside></statement></exercise>
 
 <exercise number="9"><statement><p>A national opinion poll asked voters the question "Do you agree or disagree that most men are better suited emotionally for politics than women?" The results are shown in the table. (Note that the question was not asked every year.) [Source: National Opinion Research Center]</p>
 
@@ -196,7 +196,7 @@
     <li><p>On the grid at right, make two line graphs illustrating the data.</p></li>
     <li><p>What trends in public opinion do you see in the graphs?</p></li>
     <li><p>Why don't the percent of people who agree and the percent who disagree in each year add up to 100%?</p></li>
-  </ol></p><image source="hp-5-5-9.png"><description>grid</description></image></sidebyside></statement>
+  </ol></p><image source="hp-5-5-9.png"><description>grid years 74 to 94 by percents 10 to 80</description></image></sidebyside></statement>
 
  <answer><p><ol marker="a.">
     <li><p><image source="ans-5-5-9.png"><description>line graph</description></image></p></li>
@@ -236,9 +236,9 @@
     <li><p>On the grid at right, make two line graphs illustrating the data.</p></li>
     <li><p>What trends do you see in fatalities among motorcycle drivers?</p></li>
     <li><p>During which year did the number of fatalities among older drivers first exceed the number of fatalities among younger drivers?</p></li>
-  </ol></p><image source="hp-5-5-10.png"><description>grid</description></image></sidebyside></statement></exercise>
+  </ol></p><image source="hp-5-5-10.png"><description>grid years 94 to 99 by 600 to 1600</description></image></sidebyside></statement></exercise>
 
-  <exercisegroup><introduction><p>For Problems 11-18, answer with a sentence.</p></introduction>
+<exercisegroup><title>Graphs and Graphing</title><introduction><p>For Problems 11-18, answer with a sentence.</p></introduction>
 
 <exercise number="11"><statement><p>How does a bar graph illustrate the values of a variable?</p></statement>
   <answer><p>By the height of the bar.</p></answer></exercise>
@@ -261,6 +261,8 @@
 <exercise number="18"><statement><p>What does each point on the graph of an equation represent?</p></statement></exercise>
 </exercisegroup>
 
+
+<exercisegroup><title>Reading Graphs</title><introduction><p>For Problems 19-24, read the graph to answer the questions.</p></introduction>
 <exercise number="19"><statement><sidebyside widths="40% 36%" valigns="middle middle"><p>The graph at right gives the weight, <m>W</m> in ounces, of a chocolate bunny that is <m>h</m> inches tall. State the values of the variables at point <m>B</m>, and explain what they tell you.</p><image source="hp-5-5-19.png"><description>graph</description></image></sidebyside></statement>
   <answer><p><m>h=4, W=16.</m> A chocolate bunny that is 4 inches tall weighs 16 ounces.</p></answer></exercise>
 
@@ -376,6 +378,9 @@
   <li><p>Write an equation for <m>w</m> in terms of <m>n</m>.</p></li>
 </ol></p><image source="hp-5-5-24.png"><description>graph of line</description></image></sidebyside></statement>
   <answer></answer></exercise>
+</exercisegroup>
+
+<exercisegroup><title>Graphing an Equation</title><introduction><p>For Problems 25-28, write an equation and graph it.</p></introduction>
 
 <exercise number="25"><statement><p>Wrapping paper costs $1.50 per roll at an after-holiday sale.</p>
   <sidebyside widths="50% 40%" valigns="top top"><p><ol marker="a.">
@@ -395,7 +400,7 @@
             <cell><m>\hphantom{000}</m></cell></row>
         </tabular></li>
   <li><p>Write an equation for <m>p</m> in terms of <m>r</m>.</p></li>
-  <li><p>Grah your equation on the grid.</p></li>
+  <li><p>Graph your equation on the grid.</p></li>
 </ol></p><image source="hp-5-5-25.png"><description>grid</description></image></sidebyside></statement>
   <answer><p><ol marker="a.">
   <li><p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -434,7 +439,7 @@
             <cell><m>\hphantom{000}</m></cell></row>
         </tabular></li>
   <li><p>Write an equation for <m>C</m> in terms of <m>t</m>.</p></li>
-  <li><p>Grah your equation on the grid.</p></li>
+  <li><p>Graph your equation on the grid.</p></li>
 </ol></p><image source="hp-5-5-26.png"><description>grid</description></image></sidebyside></statement></exercise>
 
 <exercise number="27"><statement><p>When dining in a restaurant, it is customary to tip the waiter 15% of the bill.</p>
@@ -455,7 +460,7 @@
             <cell><m>\hphantom{000}</m></cell></row>
         </tabular></li>
   <li><p>Write an equation for <m>t</m> in terms of <m>b</m>.</p></li>
-  <li><p>Grah your equation on the grid.</p></li>
+  <li><p>Graph your equation on the grid.</p></li>
 </ol></p><image source="hp-5-5-27.png"><description>grid</description></image></sidebyside></statement>
   <answer><p><ol marker="a.">
   <li><p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -494,12 +499,13 @@
             <cell><m>\hphantom{000}</m></cell></row>
         </tabular></li>
   <li><p>Write an equation for <m>P</m> in terms of <m>I</m>.</p></li>
-  <li><p>Grah your equation on the grid.</p></li>
+  <li><p>Graph your equation on the grid.</p></li>
 </ol></p><image source="hp-5-5-28.png"><description>grid</description></image></sidebyside></statement></exercise>
+</exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 29-34, complete the table of values and plot the graph. Then use the graph to answer the questions.</p></introduction>
+<exercisegroup><title>Using a Graph</title><introduction><p>For Problems 29-34, complete the table of values and plot the graph. Then use the graph to answer the questions.</p></introduction>
 
-<exercise number="29"><statement><p>Meryl wants to travel 600 miles to a mountain resort on her vacation. If she travels at an average speed of <m>v</m> miles per hour, then it will take her <m>t</m> hours to reach the resort, where <m>t</m> is given by <m>t = \dfrac{600}{v}</m>.</p> 
+<exercise number="29"><statement><p>Meryl wants to travel 600 miles to a mountain resort on her vacation. If she travels at an average speed of <m>v</m> miles per hour, then it will take her <m>t</m> hours to reach the resort, where <m>t</m> is given by <m>~t = \dfrac{600}{v}</m>.</p> 
 
   <sidebyside widths="25% 50%" valigns="middle middle" margins="15% 5%">
     <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -556,7 +562,7 @@
     <li><p>200 mph</p></li>
   </ol></p></answer></exercise> 
 
-<exercise number="30"><statement><p>Aisha plans to crochet a scarf that is 60 inches long. If she crochets <m>n</m> inches per day, it will take her <m>d</m> days to finish the scarf, where <m>d</m> is given by  <m>d = \dfrac{60}{n}</m>.</p> 
+<exercise number="30"><statement><p>Aisha plans to crochet a scarf that is 60 inches long. If she crochets <m>n</m> inches per day, it will take her <m>d</m> days to finish the scarf, where <m>d</m> is given by  <m>~d = \dfrac{60}{n}</m>.</p> 
 
   <sidebyside widths="25% 55%" valigns="middle middle" margins="15% 0%">
     <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -584,7 +590,7 @@
     <li><p>If Aisha wants to finish the scarf in five days, how much must she crochet each day? Locate this point on your graph.</p></li>
   </ol></p></statement></exercise>
 
-<exercise number="31"><statement><p>If you are flying in an airplane at an altitude of <m>h</m> feet, on a clear day you can see for a distance of <m>d</m> miles, where <m>d</m> is given by <m>d = 1.22 \sqrt{h}</m>.</p> 
+<exercise number="31"><statement><p>If you are flying in an airplane at an altitude of <m>h</m> feet, on a clear day you can see for a distance of <m>d</m> miles, where <m>d</m> is given by <m>~d = 1.22 \sqrt{h}</m>.</p> 
 
   <sidebyside widths="25% 55%" valigns="middle middle" margins="15% 0%">
     <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -633,7 +639,7 @@
   </ol></p><image source="ans-5-5-31.png"><description>graph</description></image>    
 </answer></exercise> 
 
-<exercise number="32"><statement><p>If an object falls from a height of <m>h</m> meters, its velocity <m>v</m>  when it strikes the ground is given by <m>v = 4.4 \sqrt{h}</m>  in meters per second. </p> 
+<exercise number="32"><statement><p>If an object falls from a height of <m>h</m> meters, its velocity <m>v</m>  when it strikes the ground is given by <m>~v = 4.4 \sqrt{h}</m>  in meters per second. </p> 
 
   <sidebyside widths="25% 50%" valigns="middle middle" margins="15% 5%">
     <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">

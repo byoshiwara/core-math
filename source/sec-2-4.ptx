@@ -33,10 +33,10 @@
 
 <assemblage><title>Products</title>
 <p>In algebra, we can use a raised dot or parentheses instead of a cross to indicate multiplication. For example, we write "two times three" as 
-    <md><mrow>\alert{2 \cdot 3}~~~~~~\text{or}~~~~~~\alert{2(3)}~~~~~~\text{or}~~~~~~\alert{2 \times 3}</mrow></md>
+    <md><mrow>\blert{2 \cdot 3}~~~~~~\text{or}~~~~~~\blert{2(3)}~~~~~~\text{or}~~~~~~\blert{2 \times 3}</mrow></md>
 We write the product of two variables, or a number and a variable, next to each other without any symbol between them. For example,
-    <md><mrow>\alert{5g}~~~~~~\text{means}~~~~~~\alert{5 \times g}</mrow>
-        <mrow>\alert{xy}~~~~~~\text{means}~~~~~\alert{x \times y}</mrow></md></p></assemblage>
+    <md><mrow>\blert{5g}~~~~~~\text{means}~~~~~~\blert{5 \times g}</mrow>
+        <mrow>\blert{xy}~~~~~~\text{means}~~~~~\blert{x \times y}</mrow></md></p></assemblage>
 
 <activity><title>Ways to Write Multiplication</title>
 <p>Write each product in two other ways.</p>
@@ -89,9 +89,9 @@ We write the product of two variables, or a number and a variable, next to each 
 </ol></p></solution></example>
 
 <note><p><ul>
-  <li><p>In Example 2.4.2a, we do not write a dot or parentheses between 0.05 and <m>w</m>. The simplest way of writing an algebraic expression is usually best.</p></li>  
+  <li><p>In Example 2.4.3a, we do not write a dot or parentheses between 0.05 and <m>w</m>. The simplest way of writing an algebraic expression is usually best.</p></li>  
   <li><p>We could also write <m>w(0.05)</m>,  because we can multiply the factors in either order. However, in algebra we prefer to write the number before the variable in a product.</p></li> 
-  <li><p>In Example 2.4.2b, we could also write <m>\dfrac{3}{4} + D</m>. In a sum, it does not matter which term is written first.</p></li>
+  <li><p>In Example 2.4.3b, we could also write <m>\dfrac{3}{4} + D</m>. In a sum, it does not matter which term is written first.</p></li>
   </ul></p></note>
 
 <exercise><statement><p>Write each phrase as an algebraic expression.</p>
@@ -110,30 +110,30 @@ We write the product of two variables, or a number and a variable, next to each 
 <p>When we subtract one number or variable from another, the result is called the <term>difference</term>. Here are two common ways to describe subtraction.</p>
 
 <assemblage><title>Differences</title>
-  <p><md><mrow>\alert{b}~~\text{subtracted from}~~\alert{12}~~~~~~\amp \text{means}~~~~~~\alert{12-b}</mrow>
-      <mrow>\text{the difference of}~~\alert{12}~~\text{and}~~\alert{p} ~~~~~~\amp \text{means}~~~~~~\alert{12-p}</mrow></md></p>
+  <p><md><mrow>\blert{b}~~\text{subtracted from}~~\blert{12}~~~~~~\amp \text{means}~~~~~~\blert{12-b}</mrow>
+      <mrow>\text{the difference of}~~\blert{12}~~\text{and}~~\blert{p} ~~~~~~\amp \text{means}~~~~~~\blert{12-p}</mrow></md></p>
 </assemblage>
 
 <p>When we divide one number or variable by another, the result is called the <term>quotient</term>. In algebra, we often use a fraction bar instead of the symbol <m>\div</m> to denote division. For example,</p>
 
   <assemblage><title>Quotients</title>
-    <p><md><mrow>\alert{\dfrac{20}{5}}~~~~~~\text{means}~~~~~~\alert{20 \div 5}</mrow></md></p>
+    <p><md><mrow>\blert{\dfrac{20}{5}}~~~~~~\text{means}~~~~~~\blert{20 \div 5}</mrow></md></p>
   </assemblage>
 
 <p>The fraction bar and the symbol <m>\div</m> both mean "divided by."</p> 
 
 <note><p><ul>
   <li><p>Unlike addition, in subtraction it does matter which term appears first:</p>    
-      <p><m>\alert{7 - 3}~~~</m>  does not  mean the same thing as <m>~~~\alert{3 - 7}</m>.</p></li>
+      <p><m>\blert{7 - 3}~~~</m>  does not  mean the same thing as <m>~~~\blert{3 - 7}</m>.</p></li>
   <li><p>The order of the numbers also matters in division:</p>
-      <p><m>\alert{20 \div 5 = \dfrac{20}{5} = 4},~~~</m> but <m>~~~\alert{5 \div 20 = \dfrac{5}{20} = \dfrac{1}{4}}</m></p></li>
+      <p><m>\blert{20 \div 5 = \dfrac{20}{5} = 4},~~~</m> but <m>~~~\blert{5 \div 20 = \dfrac{5}{20} = \dfrac{1}{4}}</m></p></li>
 </ul></p></note>
 
 <p>We can switch the order of the two numbers in a sum or in a product, but we cannot switch them in a difference or a quotient.  We say that the operations of addition and multiplication are <term>commutative</term>, but subtraction and division are not commutative.</p>
 
 <assemblage><title>Division</title>
   <p>Here are three different ways to write the division  "Fifteen divided by three":
-    <md><mrow>~~\alert{3)\overline{15}~~~~~~~~~~~ 15 \div 3 ~~~~~~~~~~~ \dfrac{15}{3}}</mrow></md>
+    <md><mrow>~~\blert{3)\overline{15}~~~~~~~~~~~ 15 \div 3 ~~~~~~~~~~~ \dfrac{15}{3}}</mrow></md>
   Look carefully at the order of the numbers in each expression.</p></assemblage>
 
 <activity><title>Ways to Write Division</title>
@@ -203,8 +203,8 @@ We write the product of two variables, or a number and a variable, next to each 
 
 <note><p>Sometimes English phrases can be tricky. We must be especially careful with subtraction and division.</p>
 <p><ul>  
-  <li><p>In part (a) of Example 2.4.6, the expression <m>16 - z</m> is not a correct answer.</p></li>  
-  <li><p>In part (b) of Example 2.4.6, "<m>m</m> divided by 6" means <m>\dfrac{m}{6}</m>, but "<m>m</m> divided into 6" means <m>\dfrac{6}{m}</m>.</p></li>
+  <li><p>In part (a) of Example 2.4.8, the expression <m>16 - z</m> is not a correct answer.</p></li>  
+  <li><p>In part (b) of Example 2.4.8, "<m>m</m> divided by 6" means <m>\dfrac{m}{6}</m>, but "<m>m</m> divided into 6" means <m>\dfrac{6}{m}</m>.</p></li>
   </ul></p></note>
 
 <p>Another common way of referring to division uses the word <term>ratio</term>.</p>
@@ -360,7 +360,7 @@ We write the product of two variables, or a number and a variable, next to each 
   <li><p><m>w - 4</m></p></li>
 </ol></p></solution></example>
 
-<note><p>In part (a) of Example 2.4.9, notice that "of" means multiplication when used with fractions. The same is true for percents. For example, "35% of <m>P</m>"  is written as  <m>0.35 P</m></p></note>
+<note><p>In part (a) of Example 2.4.12, notice that "of" means multiplication when used with fractions. The same is true for percents. For example, "35% of <m>P</m>"  is written as  <m>0.35 P</m></p></note>
 
 <exercise><statement><p>Write algebraic expressions for each phrase.</p>
 <p><ol marker="a." cols="2">
@@ -481,18 +481,18 @@ We write the product of two variables, or a number and a variable, next to each 
   </ol></p></answer></exercise>
 
 <example><statement><p><ol marker="a.">
-    <li><p>Evaluate <m>y + 14</m>  for <m>y = \alert{7}</m></p></li>
-    <li><p>Evaluate <m>3xz</m> for <m>x = \alert{5}</m> and <m>z = \alert{4}</m>.</p></li>
+    <li><p>Evaluate <m>y + 14</m>  for <m>y = \blert{7}</m></p></li>
+    <li><p>Evaluate <m>3xz</m> for <m>x = \blert{5}</m> and <m>z = \blert{4}</m>.</p></li>
   </ol></p></statement>
 
   <solution><p><ol marker="a.">
-    <li><p>We replace <m>y</m> by <m>\alert{7}</m> to get
-      <md><mrow>y + 14 = \alert{7} + 14 = 21~~~~~~~~ \blert{\text{Add 14 to 7.}}</mrow></md></p></li>
-    <li><p>We replace <m>x</m> by <m>\alert{5}</m> and <m>z</m> by <m>\alert{4}</m> to get
-      <md><mrow>3xz = 3(\alert{5})(\alert{4}) = 60~~~~~~~~ \blert{\text{Multiply 3 by 5 by 4.}}</mrow></md></p></li>
+    <li><p>We replace <m>y</m> by <m>\blert{7}</m> to get
+      <md><mrow>y + 14 = \blert{7} + 14 = 21~~~~~~~~ \blert{\text{Add 14 to 7.}}</mrow></md></p></li>
+    <li><p>We replace <m>x</m> by <m>\blert{5}</m> and <m>z</m> by <m>\blert{4}</m> to get
+      <md><mrow>3xz = 3(\blert{5})(\blert{4}) = 60~~~~~~~~ \blert{\text{Multiply 3 by 5 by 4.}}</mrow></md></p></li>
     </ol></p></solution></example>
 
-<exercise><statement><p>Evaluate each expression for <m>a = \alert{0.3},~b = \alert{1.2}</m>, and <m>c = \alert{6}</m>.</p>
+<exercise><statement><p>Evaluate each expression for <m>a = \blert{0.3},~b = \blert{1.2}</m>, and <m>c = \blert{6}</m>.</p>
 <p><ol marker="a." cols="3">
     <li><p><m>8.4-b</m></p></li>
     <li><p><m>\dfrac{9}{a}</m></p></li>

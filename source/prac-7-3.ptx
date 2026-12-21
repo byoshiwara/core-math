@@ -1,7 +1,7 @@
 <exercises xml:id="prac-7-3" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 7-3</title>
 
-<exercisegroup><introduction><p>For Problems 1-8, multiply or divide, if possible.</p></introduction>
+<exercisegroup><title>Multiply or Divide</title><introduction><p>For Problems 1-8, multiply or divide, if possible.</p></introduction>
 
 <exercise number="1"><statement><p><ol marker="a." cols="2">
   <li><m>3(-6)</m></li>
@@ -123,7 +123,7 @@
   <li><p>The quotient of a positive number and a negative number  <fillin></fillin>.</p></li>
 </ol></p></statement></exercise>  
 
-<exercisegroup><introduction><p>For Problems 19-24, <ol marker="a.">
+<exercisegroup><title>Applications</title><introduction><p>For Problems 19-24, <ol marker="a.">
   <li><p>Write a product or quotient of signed numbers to describe the story.</p></li>  
   <li><p>Evaluate the product or quotient to answer the question.</p></li>
 </ol></p></introduction>
@@ -153,7 +153,7 @@
 <exercise number="24"><statement><p>Petra implements a scheme that successfully cuts her firm's $250,000 debt in half.  What is the resulting balance?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 25-34, which operation is indicated in each expression? Simplify the expression.</p></introduction>
+<exercisegroup><title>Which Operation</title><introduction><p>For Problems 25-34, which operation is indicated in each expression? Simplify the expression.</p></introduction>
 
 <exercise number="25"><statement><p><ol marker="a." cols="2">
   <li><m>-6(-8)</m></li>
@@ -226,7 +226,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 35-40, write each division fact as an equivalent multiplication fact.
+<exercisegroup cols="2"><title>Division and Multiplication</title><introduction><p>For Problems 35-40, write each division fact as an equivalent multiplication fact.
 </p></introduction>
 
 <exercise number="35"><statement><m>-40 \div 8 = -5</m></statement>
@@ -245,7 +245,7 @@
 <exercise number="40"><statement><m>\dfrac{-72}{12} = -6</m></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 41-48, use your calculator to multiply or divide. Round your answers to two decimal places if necessary. </p></introduction>
+<exercisegroup cols="2"><title>Using a Calculator</title><introduction><p>For Problems 41-48, use your calculator to multiply or divide. Round your answers to two decimal places if necessary. </p></introduction>
 
 <exercise number="41"><statement><m>-18 (-23)</m></statement>
   <answer><m>414</m></answer></exercise>
@@ -268,7 +268,7 @@
 <exercise number="48"><statement><m>(2.8)(-5.4)</m></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 49-52, compute each power.</p></introduction>
+<exercisegroup><title>Powers</title><introduction><p>For Problems 49-52, compute each power.</p></introduction>
 
 <exercise number="49"><statement><p><ol marker="a." cols="2">
   <li><m>(-3)^2</m></li>

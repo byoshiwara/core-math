@@ -37,7 +37,7 @@
     </latex-image></image>
 </li>
     <li><p><m>0.10~~~</m>  Ten hundredths is the same as one-tenth:  <m>\dfrac{10}{100}=\dfrac{1}{10}</m></p>
-      <image source="tenhundredths.png" width="35%"><description>half</description>10 by 10 grid</image>
+      <image source="tenhundredths.png" width="35%"><description>10x10 grid, 0.1 shaded</description>10 by 10 grid</image>
   </li></ul></p>
 
   <note><p>Can you explain why <m>\dfrac{10}{100}</m> is another way to write <m>\dfrac{1}{10}</m> ?</p></note>
@@ -82,7 +82,7 @@
   <li><p> Which is larger, <m>\dfrac{3}{4}~</m> or <m>\dfrac{6}{10}~</m>?</p></li></ol></p></statement>
       
   <answer><p><ol marker="a.">
-    <li><image xml:id="numberlinetenths-with-fourths" width="80%" margins="0% 20%"><description>From 0 to 1 by tenths</description><latex-image>
+    <li><image xml:id="numberlinetenths-with-fourths" width="80%" margins="0% 20%"><description>From 0 to 1 by tenths, fourths labeled</description><latex-image>
       <![CDATA[
       \begin{tikzpicture} [scale=.80]
       \draw[black,thick] (0,0)--(10,0);
@@ -141,7 +141,7 @@
       </latex-image></image></li>
   <li><p><m>\dfrac{2}{10}~=<fillin characters="3"/>, ~~\dfrac{4}{10}~=<fillin characters="3"/>, ~~\dfrac{6}{10}~=<fillin characters="3"/>, ~~\dfrac{8}{10}~=<fillin characters="3"/> ~~</m></p></li></ol></p></statement> 
   <answer><p><ol marker="a.">
-  <li><image xml:id="numberlinetenths-with-fifths" width="80%" margins="0% 20%"><description>From 0 to 1 by tenths</description><latex-image>
+  <li><image xml:id="numberlinetenths-with-fifths" width="80%" margins="0% 20%"><description>From 0 to 1 by tenths, fifths labeled</description><latex-image>
     <![CDATA[
     \begin{tikzpicture} [scale=.80]
     \draw[black,thick] (0,0)--(10,0);
@@ -164,10 +164,10 @@
 <p>To <term>reduce</term> a fraction, we rewrite it as an equivalent fraction with a smaller denominator.</p></assemblage>
 
 <p>For example, the fraction <m>\dfrac{4}{10}~</m> can be reduced to <m>\dfrac{2}{5}~</m>. You can see that these two fractions are <term>equivalent</term> — that is, they name the same portion of one whole.
-    <image source="twofifths.png" width="75%"><description>half</description>twofifths</image></p>
+    <image source="twofifths.png" width="75%"><description>two-fifths</description></image></p>
 
   <p>We can reduce <m>\dfrac{4}{10}~</m> because both the numerator are the denominator are divisible by 2.  
-    <md><mrow>>\dfrac{4}{10} = \dfrac{4 \div \alert{2}}{10 \div \alert{2}} = \dfrac{2}{5}</mrow></md>
+      <md><mrow>\dfrac{4}{10} = \dfrac{4 \div \alert{2}}{10 \div \alert{2}} = \dfrac{2}{5}</mrow></md>
   If there are half as many pieces in the whole, (5 instead of 10), we take half as many in the part, (2 instead of 4), to make the same fraction.</p>
 
   <assemblage><title>How to Reduce a Fraction</title>
@@ -176,7 +176,7 @@
 <example><statement><p>Reduce the fraction <m>\dfrac{16}{20}~</m>.</p></statement>
 
 <solution><p>Both the numerator and the denominator are divisible by 4.
-  <md><mrow>\dfrac{16}{20} = \dfrac{16 \div \alert{4}}{20 \div \alert{4}} = \dfrac{4}{5}</mrow></md>
+  <md><mrow>\dfrac{16}{20} = \dfrac{16 \div \blert{4}}{20 \div \balert{4}} = \dfrac{4}{5}</mrow></md>
 Thus, <m>\dfrac{16}{20} = \dfrac{4}{5}</m>.</p></solution></example>
 
 <exercise><statement><p>Here is a picture of a spider on a circle. If we start at the top of the circle, at 0°, and travel once clockwise all the way around the circle, we turn through a rotation of 360°. Each of the spider's legs intersects the circle at a fraction of one complete rotation. Name the fraction at each leg, and reduce it if possible. 
@@ -206,10 +206,10 @@ Thus, <m>\dfrac{16}{20} = \dfrac{4}{5}</m>.</p></solution></example>
 <subsection><title>Hundredths</title>
 
 <p> What is one-tenth of one-tenth?
-    <image source="hundredth.png" width="40%"><description>10 by 10 grid</description></image>
+    <image source="hundredth.png" width="40%"><description>10 by 10 grid, 0.1 and 0.01 shaded</description></image>
 One-tenth of one-tenth is one-hundredth, or <m>\dfrac{1}{100}~</m>. In decimal form, we write <m>\dfrac{1}{100}~</m> as 0.01, with the 1 in the second decimal place, or <term>hundredths place</term>.
 
-    <md><mrow>>\blert{\text{one-hundredth} = \dfrac{1}{100} = 0.01}</mrow></md></p>
+    <md><mrow>\blert{\text{one-hundredth} = \dfrac{1}{100} = 0.01}</mrow></md></p>
 
 <note><p>Be careful with those zeros! Note that 
     <image source="zeros.png" width="80%"><description>tenths and hundredths</description></image></p></note>
@@ -274,7 +274,7 @@ One-tenth of one-tenth is one-hundredth, or <m>\dfrac{1}{100}~</m>. In decimal f
 <example><statement><p>Find the decimal form of <m>\dfrac{3}{20}</m>.</p></statement>
 
 <solution><p>We can use a calculator to divide the numerator by the denominator.
-    <md><mrow>>\dfrac{3}{20} = 3 \div 20 = 0.15</mrow></md>
+    <md><mrow>\dfrac{3}{20} = 3 \div 20 = 0.15</mrow></md>
   You can check that <m>0.15</m>, or <m>\dfrac{15}{100}</m>, reduces to <m>\dfrac{3}{20}</m>.</p></solution></example>
 
 <exercise><statement><p>Find the decimal form of each fraction.<ol marker="a." cols="2">

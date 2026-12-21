@@ -128,8 +128,8 @@ Using a calculator, we find that <m>C = 157.07963</m>  feet, or approximately 15
 <example><statement><p>The distance around a circular pond at the arboretum is approximately 500 yards. How far is it from the edge of the pond to the gazebo at its center? </p>
     <image source="gazebo.png" width="50%"><description>gazebo</description></image></statement>
 
-<solution><p>We are given the circumference of a circle and asked to find its radius. First we'll find the diameter of the circle, using the formula <m>C = \pi \times d</m>.  We substitute the value of <m>C</m>, <m>\alert{500}</m> yards, and solve the formula for <m>d</m>.
-    <md><mrow>\alert{500} \amp = \pi \times d ~~~~~~~~~~~\blert{\text{Divide 500 by } \pi}</mrow>
+<solution><p>We are given the circumference of a circle and asked to find its radius. First we'll find the diameter of the circle, using the formula <m>C = \pi \times d</m>.  We substitute the value of <m>C</m>, <m>\blert{500}</m> yards, and solve the formula for <m>d</m>.
+    <md><mrow>\blert{500} \amp = \pi \times d ~~~~~~~~~~~\blert{\text{Divide 500 by } \pi}</mrow>
         <mrow>d \amp = \dfrac{500}{\pi}</mrow></md>
 Use your calculator to find that  is approximately 150.15 yards. Because the radius of a circle is half its diameter, we divide 150.15 by 2 to find that the radius is 79.58 yards. The distance to the gazebo from the edge of the pond is about 79.6 yards.</p></solution></example>
 
@@ -179,7 +179,7 @@ Use your calculator to find that  is approximately 150.15 yards. Because the rad
 
 <subsection><title>A Formula for the Area of a Circle</title>
 
-<p>In Activity 3.4.2, we broke up the area of the circle into small squares. To find our formula for the area, we will break up the circle into small wedges. Before we start, review your answer to Question 3 after Checkpoint 3.4.5:</p>
+<p>In Activity 3.4.7, we broke up the area of the circle into small squares. To find our formula for the area, we will break up the circle into small wedges. Before we start, review your answer to Question 3 after Checkpoint 3.4.6:</p>
 
 <p> Write a formula for the circumference of a circle in terms of its radius.</p>
   
@@ -232,15 +232,15 @@ The product is called a <term>power</term> of the base. We compute powers before
         <mrow> \amp = 4 \times 169 = 676</mrow></md></p>
 </assemblage>
 
-<example><statement><p>Find the area of the skating rink in <xref ref="skatingrink" text="custom">Example 3.4.2</xref>.</p></statement>
+<example><statement><p>Find the area of the skating rink in <xref ref="skatingrink" text="custom">Example 3.4.3</xref>.</p></statement>
 
-<solution><p>The diameter of the skating rink was 50 feet, so its radius is half that, or 25 feet. We substitute <m>\alert{25}</m> for <m>r</m> in the formula for area.
-    <md><mrow>\text{Area } \amp = \pi \times (\alert{25})^2  \hphantom{000000} \blert{\text{Compute the power first.}}</mrow>
+<solution><p>The diameter of the skating rink was 50 feet, so its radius is half that, or 25 feet. We substitute <m>\blert{25}</m> for <m>r</m> in the formula for area.
+    <md><mrow>\text{Area } \amp = \pi \times (\blert{25})^2  \hphantom{000000} \blert{\text{Compute the power first.}}</mrow>
         <mrow>  \amp = \pi \times 625 \hphantom{000000000} \blert{\text{Multiply.}}</mrow>
         <mrow>  \amp \approx 1963.50</mrow></md>
 The area of the skating rink is approximately 1963.50 square feet.</p></solution></example>
 
-<exercise><statement><sidebyside widths="60% 25%"><p>Cara used a slab from the tree trunk in <xref ref="treetrunk" text="custom">Ceckpoint 3.4.5</xref> to make a table top. What is the area of the table top?</p>
+<exercise><statement><sidebyside widths="60% 25%"><p>Cara used a slab from the tree trunk in <xref ref="treetrunk" text="custom">Checkpoint 3.4.6</xref> to make a table top. What is the area of the table top?</p>
   <image source="treetable.png"><description>table</description></image></sidebyside></statement>
 
 <answer><p>About 0.32 sq m</p></answer></exercise>
@@ -268,9 +268,9 @@ The area of the skating rink is approximately 1963.50 square feet.</p></solution
 
 <example><statement><p>Find the volume of a spherical water tank whose radius is 20 yards.</p></statement>
 
-<solution><p>We substitute <m>\alert{20}</m> for <m>r</m> in the formula for the volume of a sphere.
+<solution><p>We substitute <m>\blert{20}</m> for <m>r</m> in the formula for the volume of a sphere.
 
-  <md><mrow>\text{Volume } \amp = \dfrac{4}{3} \times \pi \times \alert{20}^3 \hphantom{000000} \blert{\text{Compute the power first.}}</mrow>
+  <md><mrow>\text{Volume } \amp = \dfrac{4}{3} \times \pi \times \blert{20}^3 \hphantom{000000} \blert{\text{Compute the power first.}}</mrow>
       <mrow> \amp = \dfrac{4}{3} \times \pi \times 8000 \hphantom{00000} \blert{\text{Multiply 8000 by } \pi.}</mrow>
       <mrow> \amp \approx \dfrac{4}{3} \times 25,132.741 \hphantom{0000} \blert{\text{Multiply by 4 and divide by 3.}}</mrow>
       <mrow> \amp \approx 33,510.322</mrow></md>

@@ -40,7 +40,7 @@ The sum is <m>-10</m>.</p></solution></example>
 
 <solution><p>First we convert each subtraction to an addition by changing the sign of the subtracted number.
 
-    <md><mrow>5~ \blert{-(+7)}~-3~\alert{-(-2)} = 5~ \blert{+(-7)}~-3~\alert{+(+2)}</mrow></md>
+    <md><mrow>5~ \blert{-(+7)}~-3~\blert{-(-2)} = 5~ \blert{+(-7)}~-3~\blert{+(+2)}</mrow></md>
 
 We changed "subtract <m>+7</m>" to "add <m>-7</m>," and we changed "subtract <m>-2</m>" to "add <m>+2</m>." Now we can omit all the addition symbols and the parentheses, leaving a string of signed numbers to add.
 
@@ -131,12 +131,12 @@ Then we change the subtraction to an addition, and add.
 <example><statement><p>Simplify <m>~-24 \div (-6)-5(-4)</m></p></statement>
 
 <solution><p>We underline each multiplication and division and perform them first.
-  <md><mrow>\blert{\underline{-24 \div (-6)}} - \alert{\underline{5(-4)}} = \blert{4} - \alert{(-20)}</mrow></md>
+    <md><mrow>\blert{\underline{-24 \div (-6)}} - \blert{\underline{5(-4)}} = \blert{4} - \blert{(-20)}</mrow></md>
 Note that we enclosed <m>-20</m> in parentheses because it follows a subtraction symbol.  Next we change the subtraction to an addition, and add.
-  <md><mrow>4 - (-20) = 4 + 20 = 24</mrow></md></p></solution></example>
+    <md><mrow>4 - (-20) = 4 + 20 = 24</mrow></md></p></solution></example>
 
 <exercise><statement><p>Underline each term, then simplify the expression:
-  <md><mrow>2(-8) - 12(-3)</mrow></md></p></statement>
+    <md><mrow>2(-8) - 12(-3)</mrow></md></p></statement>
 
 <answer><m>20</m></answer></exercise>
 </subsection>
@@ -243,7 +243,7 @@ The two expressions are not equivalent, as you can see by evaluating each:
 
 <p>Now we begin to see how exponents fit into the order of operations. </p>
 
-<note><p>Think about the operations in Example 7.5.17.<ul>  
+<note><p>Think about the operations in Example 7.5.18.<ul>  
   <li><p>To evaluate <m>~4 \cdot 2^3~</m>, we compute the power <m>2^3</m> first, and then the product, <m>4 \cdot 8</m>.</p></li> 
   <li><p>To evaluate <m>~(4 \cdot 2)^3</m>, we compute the product <m>4 \cdot 2</m> inside parentheses first, and then compute the power, <m>8^3</m>.</p></li>
 </ul></p></note> 

@@ -36,7 +36,7 @@
   <li><p>Explain why 25% is the same as <m>\dfrac{1}{4}</m>.</p></li>
 </ol></p></statement></exercise>
 
-<exercisegroup>
+<exercisegroup><title>Halves and Fourths</title>
     <introduction><p>For Problems 5-8, <ol marker="a.">
   <li><p>Find one-half of the amount.</p></li>
   <li><p>Find one-fourth of the amount.</p></li>
@@ -61,7 +61,7 @@
 <exercise number="8"><statement><p>A 20 million dollar budget was approved by the city council.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2">
+<exercisegroup cols="2"><title>Half a Figure</title>
     <introduction><p>For Problems 9-12, draw a line to show one-half of the figure.</p></introduction>
 
 <exercise number="9"><statement><p><image source="hp-1-1-9.png" width="35%"><description>triangle</description></image></p></statement>
@@ -75,7 +75,7 @@
 <exercise number="12"><statement><p><image source="hp-1-1-12.png" width="40%"><description>arrow</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2">
+<exercisegroup cols="2"><title>One-Fourth of a Figure</title>
     <introduction><p>For Problems 13-16, draw two lines to show one-fourth of the figure.</p></introduction>
 
 <exercise number="13"><statement><p><image source="hp-1-1-13.png" width="35%"><description>hexagon</description></image></p></statement>
@@ -89,7 +89,7 @@
 <exercise number="16"><statement><p><image source="hp-1-1-16.png" width="40%"><description>polygon</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup>
+<exercisegroup><title>Halves and Quarters</title>
     <introduction><p>For Problems 17-20, show the calculation you used to find the answer.</p></introduction>
 
 <exercise number="17"><statement><p>Sharelle gave her daughter 225 milliliters of cough medicine, which is half the adult dosage. What is the adult dosage?</p></statement>
@@ -103,7 +103,7 @@
 <exercise number="20"><statement><p>Mike spent a quarter of his paycheck on a new phone that cost $194.50. How much was his paycheck?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup>
+<exercisegroup><title>Three-Quarters</title>
     <introduction><p>For Problems 21-24, show how you found the answer.</p></introduction>
 
 <exercise number="21"><statement><p><ol marker="a.">
@@ -235,7 +235,7 @@
     <li><p>If you know three-quarters of a number, how can you find one-quarter of the number?</p></li>
     <li><p>If you know three-quarters of a number, how can you find one-half of the number?</p></li></ol></p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 29-34, 
+<exercisegroup><title>Less Than, Greater Than</title><introduction><p>For Problems 29-34, 
 <ol marker = "a.">
     <li><p>Give the values of the whole quantity and the part described.</p></li>
     <li><p>Write the fraction described in the problem.</p></li>
@@ -258,7 +258,7 @@
 <exercise number="34"><statement><p>Danny swims 2 days a week. (Hint: How many days are there in a week?)</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup>
+<exercisegroup><title>More or Less</title>
     <introduction><p>For Problems 35-38, show the calculation you used to find the answer.</p></introduction>
 
 <exercise number="35"><statement><p>Pedro's dog weighs 31 pounds and his cat weighs 14 pounds. Does his cat weigh more or less than half his dog's weight?</p></statement>
@@ -272,7 +272,7 @@
 <exercise number="38"><statement><p>A right angle is 90°. Is 60° more or less than three-quarters of a right angle?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2">
+<exercisegroup cols="2"><title>Compare to <m>\dfrac{1}{2}</m></title>
     <introduction><p>For Problems 39-42, decide which fraction of one whole is larger. Explain how you know your answer is correct. (Hint:  Compare each fraction to <m>\dfrac{1}{2}</m>.)</p></introduction>
 
 <exercise number="39"><statement><p><m>\dfrac{5}{8}</m> or <m>\dfrac{7}{16}</m></p></statement>
@@ -286,7 +286,7 @@
 <exercise number="42"><statement><p><m>\dfrac{3}{4}</m> or <m>\dfrac{4}{9}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2">
+<exercisegroup cols="2"><title>Compare to <m>\dfrac{1}{4}</m></title>
     <introduction><p>For Problems 43-46, decide which fraction of one whole is larger. Explain how you know your answer is correct. (Hint:  Compare each fraction to <m>\dfrac{1}{4}</m>.)</p></introduction>
 
 <exercise number="43"><statement><p><m>\dfrac{3}{8}</m> or <m>\dfrac{3}{16}</m></p></statement>
@@ -300,7 +300,7 @@
 <exercise number="46"><statement><p><m>\dfrac{5}{18}</m> or <m>\dfrac{6}{25}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup>
+<exercisegroup><title>Fourths</title>
     <introduction><p>For Problems 47-50, write fractions that are:<ol marker="a.">
   <li><p>Less than <m>\dfrac{1}{4}</m></p></li>
   <li><p>Between <m>\dfrac{1}{4}</m> and <m>\dfrac{1}{2}</m></p></li>

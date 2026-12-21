@@ -21,17 +21,17 @@
 the variable <m>x</m> is multiplied by 4, so we divide both sides of the equation by 4:
       <md><mrow>\dfrac{4x}{\blert{4}} \amp = \dfrac{28}{\blert{4}} \hphantom {0000} \blert{\text{Divide both sides by 4.}}</mrow>
           <mrow> x \amp = 7</mrow></md>
-The solution is 7.  We can check the solution by substituting <m>\alert{7}</m> for  in the equation.
-    <md><mrow>\text{Check:}~~~~4(\alert{7}) = 28~~~~ \blert{\text{True.}}</mrow></md>                                                  
+The solution is 7.  We can check the solution by substituting <m>\blert{7}</m> for  in the equation.
+    <md><mrow>\text{Check:}~~~~4(\blert{7}) = 28~~~~ \blert{\text{True.}}</mrow></md>                                                  
 Because this statement is true, 7 is indeed the solution.</p></assemblage>
 
 <example><statement><p>How long will it take Rudi to swim one mile if she can swim at a rate of 50 yards per minute?</p></statement>
 
 <solution><p>We will use the formula  <m>d=rt</m>.  We are asked to find the time it takes Rudi to swim a mile, so <m>t</m> will be the variable in our equation.</p>  
 <p>Rudi's swimming rate is given in yards per minute, so we must first convert the distance, one mile, into yards:  one mile is equal to 1760 yards.</p>
-<p>Next we substitute <m>\alert{50}</m> for <m>r</m> and <m>\alert{1760}</m> for <m>d</m> into the formula.
+<p>Next we substitute <m>\blert{50}</m> for <m>r</m> and <m>\blert{1760}</m> for <m>d</m> into the formula.
     <md><mrow>d \amp = rt</mrow>
-        <mrow>\alert{1760} \amp = \alert{50}t</mrow></md>
+        <mrow>\blert{1760} \amp = \blert{50}t</mrow></md>
 Finally, we solve the equation for <m>t</m>.  Because <m>t</m> has been multiplied by 50, we divide both sides of the equation by 50.
     <md><mrow>\dfrac{1760}{\blert{50}} \amp = \dfrac{50t}{\blert{50}} \hphantom {0000} \blert{\text{Divide both sides by 50.}}</mrow>
         <mrow>35.2 = t</mrow></md>

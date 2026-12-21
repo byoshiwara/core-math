@@ -3,6 +3,8 @@
 <exercises xml:id="prac-2-2" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 2.2</title>
 
+
+<exercisegroup><title>Ten Percent</title><introduction><p>For Problems 1-4, calculate with 10%.</p></introduction>
 <exercise number="1"><statement><p>List several different ways to find 10% of a number.</p></statement>
 <answer><p>Divide by 10, multiply by 0.1, move the decimal one place to the left.</p></answer></exercise>
 
@@ -24,7 +26,9 @@
   <li><p>How can you find 99% of the number?</p></li>
   <li><p>The Wellness Clinic gave flu shots to 170 seniors last week. That was 10% of the seniors living in Stratton County. Find 99% of the senior population, using the method you described in parts (a) and (b).</p></li>
 </ol></p></statement></exercise>
+</exercisegroup>
 
+<exercisegroup><title>Fractions and Percents</title><introduction><p>For Problems 5-14, compare fractions and percents.</p></introduction>
 <exercise number="5"><statement><p>Delbert says that to find 4% of a number, we multiply the number by 0.4. Is he correct? Why or why not?</p></statement>
 <answer><p>No. Multiply by 0.04</p></answer></exercise>
 
@@ -80,7 +84,7 @@
   <li><p>Which is a larger fraction,  <m>\dfrac{1}{3}</m> or 310?</p></li>
 </ol></p></statement></exercise>
 
-<exercise number="13"><statement><p>Find the percent form of each fraction by dividing the denominator into 10.</p>
+<exercise number="13"><statement><p>Find the percent form of each fraction by dividing the denominator into 100.</p>
 <p><ol marker="a." cols="4">
   <li><p><m>\dfrac{1}{5}</m></p></li> 
   <li><p><m>\dfrac{1}{25}</m></p></li> 
@@ -91,7 +95,7 @@
   <li><p>20%</p></li> 
   <li><p>4%</p></li> 
   <li><p>12.5%</p></li> 
-   <li><p><m>16.\overline{6}</m>%</p></li>
+   <li><p>16.25%</p></li>
  </ol></p></answer></exercise>
 
 <exercise number="14"><statement><p>Write exact decimal and percent forms for <m>\dfrac{1}{6}</m> and <m>\dfrac{1}{12}</m> as follows. (Hint: Do you remember the decimal forms for <m>\dfrac{1}{3}</m> and <m>\dfrac{2}{3}</m>?)</p>
@@ -100,6 +104,9 @@
   <li><p>Divide each denominator into 100.</p></li>
   <li><p>Do you get the same results by each method?</p></li>
 </ol></p></statement></exercise>
+</exercisegroup>
+
+<exercisegroup><title>Calculate with Percents</title><introduction><p>For Problems 15-22, calculate with percents.</p></introduction>
 
 <exercise number="15"><statement><p>On Lincoln's birthday, Abe's Furniture Store offered 12% off some basic items. Complete the table showing Abe's discounted prices.</p>
 
@@ -223,8 +230,9 @@
   <li><p>By what percent of the 2010 population did the population increase from 2010 to 2020?</p></li>
   <li><p>If the population continues to increase by the same percent, what will the U.S. population be in 2030?</p></li>
 </ol></p></statement></exercise> 
+</exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 23-26, decide which discount results in a lower price.</p></introduction>
+<exercisegroup><title>Discounts</title><introduction><p>For Problems 23-26, decide which discount results in a lower price.</p></introduction>
 
 <exercise number="23"><statement><p>A dress:    40% off $80,  or <m>\dfrac{1}{4}</m> off $60</p></statement>
 <answer><p><m>\frac{1}{4}</m> off $60</p></answer></exercise>
@@ -259,29 +267,29 @@
 <exercise number="29"><statement><p>Allison is planning a birthday party for her daughter.  She has a budget of $68 to spend according to the circle graph shown at left below. How much can she spend in each category?</p></statement>
 <answer><p>Food: $34, Decorations: $17, Prizes: $8.50, Cups, etc.: $8.50</p></answer></exercise>
 
-  <p><image source="hp-2-2-29.png" width="85%"><description>circle graphs</description></image></p>      
+  <p><image source="hp-2-2-29.png" width="85%"><description>circle graphs, as described in Answer</description></image></p>      
 
 <exercise number="30"><statement><p> Robert divides his school days as shown in the circle graph shown above at right. How many hours does he spend on each activity? </p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>For Problems 31-36, what fraction of the rectangle is shaded?  Then reduce the fraction.</p></introduction>
+<exercisegroup cols="2"><title>Fraction of a Rectangle</title><introduction><p>For Problems 31-36, what fraction of the rectangle is shaded?  Then reduce the fraction.</p></introduction>
 
-<exercise number="31"><statement><p><image source="hp-2-2-31.png" width="35%"><description>rectangle</description></image></p></statement>
+<exercise number="31"><statement><p><image source="hp-2-2-31.png" width="35%"><description>rectangle 2/3 shaded</description></image></p></statement>
 <answer><m>\dfrac{6}{9} = \dfrac{2}{3}</m></answer></exercise>
 
-<exercise number="32"><statement><p><image source="hp-2-2-32.png" width="75%"><description>rectangle</description></image></p></statement></exercise>
+<exercise number="32"><statement><p><image source="hp-2-2-32.png" width="75%"><description>rectangle 18/24 shaded</description></image></p></statement></exercise>
 
-<exercise number="33"><statement><p><image source="hp-2-2-33.png" width="60%"><description>rectangle</description></image></p></statement>
+<exercise number="33"><statement><p><image source="hp-2-2-33.png" width="60%"><description>rectangle 10/12 shaded</description></image></p></statement>
 <answer><m>\dfrac{10}{12} = \dfrac{5}{6}</m></answer></exercise>
 
-<exercise number="34"><statement><p><image source="hp-2-2-34.png" width="60%"><description>rectangle</description></image></p></statement></exercise>
+<exercise number="34"><statement><p><image source="hp-2-2-34.png" width="60%"><description>rectangle 12/18 shaded</description></image></p></statement></exercise>
 
-<exercise number="35"><statement><p><image source="hp-2-2-35.png" width="45%"><description>rectangle</description></image></p></statement>
+<exercise number="35"><statement><p><image source="hp-2-2-35.png" width="45%"><description>rectangle 4/12 shaded</description></image></p></statement>
 <answer><m>\dfrac{4}{12} = \dfrac{1}{3}</m></answer></exercise>
 
-<exercise number="36"><statement><p><image source="hp-2-2-36.png" width="75%"><description>rectangle</description></image></p></statement></exercise>
+<exercise number="36"><statement><p><image source="hp-2-2-36.png" width="75%"><description>rectangle 6/16 shaded</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 37-46, convert the percent to a fraction, and reduce.</p></introduction>
+<exercisegroup cols="2"><title>Percent to Fraction</title><introduction><p>For Problems 37-46, convert the percent to a fraction, and reduce.</p></introduction>
 
 <exercise number="37"><statement><p>80%</p></statement>
 <answer><m>\dfrac{80}{100} = \dfrac{4}{5}</m></answer></exercise>
@@ -309,7 +317,7 @@
 <exercise number="46"><statement><p>8%</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="3"><introduction><p>For Problems 47-52, find three fractions equivalent to the given fraction.
+<exercisegroup cols="3"><title>Equivalent Fractions</title><introduction><p>For Problems 47-52, find three fractions equivalent to the given fraction.
 </p></introduction>
 
 <exercise number="47"><statement><p><m>\dfrac{2}{3}</m></p></statement>
@@ -451,7 +459,7 @@
     </tabular></p></statement></exercise>
 
 <exercise number="55"><statement><p>Here is a block from a quilt pattern called Irish Chain.</p>
-          <image source="hp-22-55.png" width="40%"><description>quilt</description></image>
+          <image source="hp-22-55.png" width="40%"><description>quilt pattern</description></image>
   <p><ol marker="a.">
     <li><p>What fraction of the block is blue?</p></li>
     <li><p>What fraction of the block is pink?</p></li>
@@ -464,7 +472,7 @@
   </ol></p></answer></exercise>
 
 <exercise number="56"><statement><p>Here is a block from a quilt pattern called Bow Tie.</p>
-      <image source="hp-22-56.png" width="40%"><description>quilt</description></image>
+      <image source="hp-22-56.png" width="40%"><description>quilt pattern</description></image>
   <p><ol marker="a.">
     <li><p>What fraction of the block is blue?</p></li>
     <li><p>What fraction of the block is pink?</p></li>
@@ -476,8 +484,8 @@
 
 <exercise number="58"><statement><p>The U.S. Constitution gives the Senate sole authority to ratify treaties  of the United States but makes this contingent upon a two thirds majority. There are 100 U.S. Senators. How many must vote in favor in order to ratify a treaty?</p></statement></exercise>
 
- <exercisegroup><introduction><p>For Problems 59-60, use this picture of a ruler marked in inches.</p>
-      <image source="sixinches.png" width="90%"><description>ruler</description></image>
+ <exercisegroup><title>Fractions on a Ruler</title><introduction><p>For Problems 59-60, use this picture of a ruler marked in inches.</p>
+      <image source="sixinches.png" width="90%"><description>6-inch ruler</description></image>
 </introduction>
 
 <exercise number="59"><statement>
@@ -500,14 +508,14 @@
   </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 61-64, remember that rotating through one whole circle sweeps out an angle of 360°.  A <term>sector</term> of a circle is a wedge with its point at the center of the circle.</p></introduction>
+<exercisegroup><title>Sector of a Circle</title><introduction><p>For Problems 61-64, remember that rotating through one whole circle sweeps out an angle of 360°.  A <term>sector</term> of a circle is a wedge with its point at the center of the circle.</p></introduction>
 
 <exercise number="61"><statement><p>
   <sidebyside widths="50% 30%"><p><ol marker="a.">
     <li><p>What is the degree measure of each sector of the circle shown at right?</p></li>
     <li><p>Shade a sector that shows <m>\dfrac{2}{3}</m> of the circle. What is the degree measure of that sector?</p></li>
   </ol></p>
-  <image source="hp-2-2-61.png"><description>circle</description></image></sidebyside></p></statement>
+  <image source="hp-2-2-61.png"><description>circle with 6 sectors</description></image></sidebyside></p></statement>
 <answer><p><ol marker="a.">
     <li><p><m>60 \degree</m></p></li>
     <li><p><m>240 \degree</m></p> <image source="as-2-2-61.png" width="40%"><description>2/3</description></image> </li>
@@ -518,14 +526,14 @@
     <li><p>What is the degree measure of each sector of the circle shown at right?</p></li>
     <li><p>Shade a sector that shows <m>\dfrac{5}{8}</m> of the circle. What is the degree measure of that sector?</p></li>
   </ol></p>
-  <image source="hp-2-2-62.png"><description>circle</description></image></sidebyside></p></statement></exercise>
+  <image source="hp-2-2-62.png"><description>circle with 8 sectors</description></image></sidebyside></p></statement></exercise>
 
 <exercise number="63"><statement><p>
   <sidebyside widths="50% 30%"><p><ol marker="a.">
     <li><p>What is the degree measure of each sector of the circle shown at right?</p></li>
     <li><p>Shade a sector that shows <m>\dfrac{5}{6}</m> of the circle. What is the degree measure of that sector?</p></li>
   </ol></p>
-  <image source="hp-2-2-63.png"><description>5/6</description></image></sidebyside></p></statement>
+  <image source="hp-2-2-63.png"><description>circle with 12 sectors</description></image></sidebyside></p></statement>
 <answer><p><ol marker="a.">
     <li><p><m>30 \degree</m></p></li>
     <li><p><m>300 \degree</m></p> <image source="as-2-2-63.png" width="40%"></image> </li>
@@ -536,7 +544,7 @@
     <li><p>What is the degree measure of each sector of the circle shown at right?</p></li>
     <li><p>Shade a sector that shows <m>\dfrac{3}{8}</m> of the circle. What is the degree measure of that sector?</p></li>
   </ol></p>
-  <image source="hp-2-2-64.png"><description>circle</description></image></sidebyside></p></statement></exercise>
+  <image source="hp-2-2-64.png"><description>circle with 24 sectors</description></image></sidebyside></p></statement></exercise>
 </exercisegroup>
 
 <exercise number="65"><statement><p>Until recently, a wife was typically entitled to one-third of the common family income when a couple divorced. The amount of the wife's alimony was calculated as one-third of the sum of both partners' incomes, minus her own income. If the husband earned $50,000 and the wife earned $10,000, what was the wife's alimony?</p></statement>

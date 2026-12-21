@@ -90,11 +90,11 @@
         <cell>Sum of<line>Length plus Width</line></cell></row>
     <row>
         <cell>Rectangle 1</cell>
-        <cell><m>\hphantom{000000000000}</m></cell>
-        <cell><m>\hphantom{000000000000}</m></cell>
+        <cell><m>\hphantom{00000000000}</m></cell>
+        <cell><m>\hphantom{00000000000}</m></cell>
         <cell>18 cm</cell>
-        <cell><m>\hphantom{000000000000}</m></cell>
-        <cell><m>\hphantom{000000000000}</m></cell></row>
+        <cell><m>\hphantom{00000000000}</m></cell>
+        <cell><m>\hphantom{00000000000}</m></cell></row>
     <row>
         <cell>Rectangle 2</cell>
         <cell></cell>
@@ -117,7 +117,7 @@
   <li><p>What do you notice about the sum of the length plus the width of each rectangle?</p></li>
 </ol></p></statement></exercise>
 
-<exercisegroup>
+<exercisegroup><title>Perimeter</title>
   <introduction><p>For Problems 11-12, use a ruler to measure the length of each side.</p>
   <p><ol marker="a.">
       <li><p>First measure in inches. Round your measurements to the nearest quarter-inch. Then calculate the perimeter of the figure.</p></li>
@@ -166,7 +166,7 @@
 
 <exercise number="18"><statement><p>One side of the Pentagon building in Washington, D.C. is 921 feet long. If you walk all the way around the outside of the building once, how far will you walk?</p></statement></exercise>
 
-<exercisegroup cols="2">
+<exercisegroup cols="2"><title>Perimeter and Area</title>
   <introduction><p>For Problems 19-22, the grids represent feet. Find</p>
   <p><ol marker="a.">
     <li><p>the perimeter of the region,</p></li>
@@ -295,7 +295,7 @@
     <li><p>Do you think Rolly could enclose an even larger area by using a different shape?</p></li>
   </ol></p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>For Problems 25-28, use one of the methods from Activity 2 to find the area of the region. The grids represent centimeters.</p></introduction>
+<exercisegroup cols="2"><title>Area</title><introduction><p>For Problems 25-28, use one of the methods from Activity 2 to find the area of the region. The grids represent centimeters.</p></introduction>
 
 <exercise number="25"><statement><image source="hp-1-5-25.png" width="65%"><description>polygon</description></image></statement>
 <answer><p>6 sq m</p></answer></exercise>
@@ -336,7 +336,7 @@
 
 <exercise number="30"><statement><p>Find the area and perimeter of a rectangle whose length is 15 meters and whose width is 12 meters.</p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>For Problems 31-34,</p>
+<exercisegroup cols="2"><title>Rectangles</title><introduction><p>For Problems 31-34,</p>
 <p><ol marker="a."> 
   <li><p>Find the perimeter of the figure.</p></li>
   <li><p>Draw in horizontal or vertical lines to create rectangles, then find the area of the figure.</p></li>
@@ -508,7 +508,7 @@
   <li><p>How many square inches are there in a square foot?</p></li>
 </ol></p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 45-48, look at a ruler to help you convert units.</p>
+<exercisegroup><title>Convert Units</title><introduction><p>For Problems 45-48, look at a ruler to help you convert units.</p>
     <image source="ruler.png" width="60%"></image></introduction>
 
 <exercise number="45"><statement><p><ol marker="a." cols="2">
@@ -552,7 +552,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 49-52, record the base and height of the triangle, then find the area of the triangle. The grids are scaled in centimeters.</p></introduction>
+<exercisegroup cols="2"><title>Triangles</title><introduction><p>For Problems 49-52, record the base and height of the triangle, then find the area of the triangle. The grids are scaled in centimeters.</p></introduction>
 
 <exercise number="49"><statement><image source="hp-1-5-49.png" width="55%"><description>triangle</description></image>
     <p>Base <m><fillin></fillin></m></p>                                       

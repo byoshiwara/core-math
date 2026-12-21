@@ -1,7 +1,7 @@
 <exercises xml:id="prac-4-5" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 4.5</title>
 
-<exercisegroup cols="3"><introduction><p>In Problems 1-12, simplify.  Use the order of operations.</p></introduction>
+<exercisegroup cols="3"><title>Order of Operations</title><introduction><p>In Problems 1-12, simplify.  Use the order of operations.</p></introduction>
 
 <exercise number="1"><statement><p><m>2(4) - 3</m></p></statement>
 <answer><p>5</p></answer></exercise>
@@ -34,7 +34,7 @@
 <exercise number="12"><statement><p><m>12 - \dfrac{36}{4}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>In Problems 13-22, simplify. Notice the difference between (a) and (b) in each pair of expressions.</p></introduction>
+<exercisegroup><title>Parentheses and Fraction Bars</title><introduction><p>In Problems 13-22, simplify. Notice the difference between (a) and (b) in each pair of expressions.</p></introduction>
 
 <exercise number="13"><statement><p><ol cols="2" marker="a.">
   <li><p><m>8 + 2 \cdot 5</m></p></li>
@@ -107,7 +107,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 23-26, write each phrase as a mathematical expression.</p></introduction>
+<exercisegroup><title>Mathematical Expressions</title><introduction><p>For Problems 23-26, write each phrase as a mathematical expression.</p></introduction>
 
 <exercise number="23"><statement><p><ol marker="a.">
   <li><p>Three times the sum of 5 and 8.</p></li>
@@ -138,7 +138,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 27-48, simplify according to the order of operations.</p></introduction>
+<exercisegroup cols="2"><title>Simplify</title><introduction><p>For Problems 27-48, simplify according to the order of operations.</p></introduction>
 
 <exercise number="27"><statement><p><m>45 - 24 \div 4(3)</m></p></statement>
 <answer><p>27</p></answer></exercise>
@@ -196,7 +196,7 @@
 <exercise number="48"><statement><p><m>\dfrac{6 + 18}{6 + 6}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 49-58, simplify according to the order of operations.</p></introduction>
+<exercisegroup cols="2"><title>Radicals</title><introduction><p>For Problems 49-58, simplify according to the order of operations.</p></introduction>
 
 <exercise number="49"><statement><p><m>7\sqrt{16}</m></p></statement>
 <answer><p>28</p></answer></exercise>
@@ -224,7 +224,7 @@
 <exercise number="58"><statement><p><m>\dfrac{20 + \sqrt{225}}{5}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 59-68, simplify the pair of expressions. Are they the same?</p></introduction>
+<exercisegroup><title>Equal or Not?</title><introduction><p>For Problems 59-68, simplify the pair of expressions. Are they the same?</p></introduction>
 
 <exercise number="59"><statement><p><ol cols="2" marker="a.">
   <li><p><m>\sqrt{9 + 16}</m></p></li>
@@ -297,7 +297,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 69-74, use a calculator to simplify the expression. Round your answers to two decimal places.</p></introduction>
+<exercisegroup cols="2"><title>Use a Calculator</title><introduction><p>For Problems 69-74, use a calculator to simplify the expression. Round your answers to two decimal places.</p></introduction>
 
 <exercise number="69"><statement><p><m>\dfrac{12.8 + 24.6}{3.5}</m></p></statement>
 <answer><p>10.69</p></answer></exercise>

@@ -45,7 +45,7 @@
 
 <exercise number="6"><statement><p>When two numbers or variables are multiplied together, the two numbers or variables are called  <fillin></fillin>. The result of the multiplication is called the <fillin></fillin>.</p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 7-16, write an algebraic expression for the English phrase.</p></introduction>
+<exercisegroup><title>Algebraic Expressions</title><introduction><p>For Problems 7-16, write an algebraic expression for the English phrase.</p></introduction>
 
 <exercise number="7"><statement><p><ol marker="a." cols="2">
   <li><p>Eight less than <m>v</m></p></li>
@@ -118,7 +118,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="3"><introduction><p>For Problems 17-28, write an English phrase for the algebraic expression. (Many answers are possible.)</p></introduction>
+<exercisegroup cols="3"><title>Reading Algebraic Expressions</title><introduction><p>For Problems 17-28, write an English phrase for the algebraic expression. (Many answers are possible.)</p></introduction>
 
 <exercise number="17"><statement><p><m>7.1 - a</m></p></statement>
 <answer><p><m>a</m> subtracted from 7.1</p></answer></exercise>
@@ -172,6 +172,8 @@
   <li><p><m>36 \div 4</m></p></li>
   <li><p><m>0.25(36)</m></p></li>
 </ol></p></statement></exercise>
+
+<exercisegroup><title>Writing Algebraic Expressions</title><introduction><p>For Problems 31-36, write an algebraic expression. </p></introduction>
 
 <exercise number="31"><statement><p>Petite size skirts are hemmed shorter than regular size skirts in the same style.  Write an expression for the length of a petite skirt if the regular skirt has length <m>L</m> inches.</p>
   <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -295,8 +297,9 @@
       <cell>8</cell>
       <cell>12</cell></row>
     </tabular></p></statement></exercise>
+  </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 37 and 38, choose the correct algebraic expression from the options given.</p>
+<exercisegroup><title>Which Expression?</title><introduction><p>For Problems 37 and 38, choose the correct algebraic expression from the options given.</p>
 
 <assemblage><p><md><mrow>~~~~~~ m + 15 ~~~~~~~~~~~~ m - 15 ~~~~~~~~~~~~ 15 - m ~~~~~~</mrow></md></p></assemblage></introduction>
 
@@ -316,7 +319,7 @@
   <li><p>The sale price of a sweater is $15 less than the regular price. If the regular price is <m>m</m> dollars, what is the sale price?</p></li></ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 39 and 40, choose the correct algebraic expression from the options given.</p>
+<exercisegroup><title>Which Expression?</title><introduction><p>For Problems 39 and 40, choose the correct algebraic expression from the options given.</p>
 
 <assemblage><p><md><mrow>~~~~~~ 12p ~~~~~~~~~~~~ \dfrac{12}{p} ~~~~~~~~~~~~ \dfrac{p}{12} ~~~~~~</mrow></md></p></assemblage></introduction>
 
@@ -336,7 +339,7 @@
   <li><p>Roma swims 12 laps per day. After <m>p</m> days, how many laps will she have swum?</p></li></ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 41 and 42, choose the correct algebraic expression from the options given.</p>
+<exercisegroup><title>Which Expression?</title><introduction><p>For Problems 41 and 42, choose the correct algebraic expression from the options given.</p>
 
 <assemblage><p><md><mrow>~~~~~~ c+36 ~~~~~~~~~~~~ c-36 ~~~~~~~~~~~~ 36-c ~~~~~~</mrow>
                    <mrow>~~ 36c ~~~~~~~~~~~~~~ \dfrac{36}{c} ~~~~~~~~~~~~~~~~ \dfrac{c}{36} ~~~~~~</mrow></md></p></assemblage>
@@ -362,7 +365,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 43-52, write an algebraic expression for each word phrase. Follow the three steps given in the lesson.</p></introduction>
+<exercisegroup><title>Write an Expression</title><introduction><p>For Problems 43-52, write an algebraic expression for each word phrase. Follow the three steps given in the lesson.</p></introduction>
 
 <exercise number="43"><statement><p>Three times the cost of a water filter.</p></statement>
 <answer><m>3c</m></answer></exercise>
@@ -390,7 +393,7 @@
 <exercise number="52"><statement><p>The quotient of the volume of the sphere and 8.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 53-56,</p>
+<exercisegroup><title>Using Expressions</title><introduction><p>For Problems 53-56,</p>
   <p><ol marker="a.">
     <li><p>Write an algebraic expression.</p></li>
     <li><p>Evaluate the expression.</p></li>
@@ -429,7 +432,7 @@
   </ol></p></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 57 and 58, use the formula
+<exercisegroup><title>A Formula</title><introduction><p>For Problems 57 and 58, use the formula
   <md><mrow>\blert{\text{time} = \dfrac{\text{distance}}{\text{rate}}}</mrow></md>
 where "rate" is another word for speed.</p></introduction>
 
@@ -449,7 +452,7 @@ where "rate" is another word for speed.</p></introduction>
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 59-64, evaluate for <m>x = 6,~ y = 3</m>, and <m>z = 8</m>. </p></introduction>
+<exercisegroup><title>Evaluate</title><introduction><p>For Problems 59-64, evaluate for <m>x = 6,~ y = 3</m>, and <m>z = 8</m>. </p></introduction>
 
 <exercise number="59"><statement><p><ol marker="a." cols="3">
   <li><p><m>z-y</m></p></li>

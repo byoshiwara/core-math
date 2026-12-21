@@ -3,7 +3,7 @@
 <exercises xml:id="prac-3-3" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 3.3</title>
 
-<exercisegroup><introduction><p>Answer the questions in Problems 1-10 with complete sentences.</p></introduction>
+<exercisegroup><title>Conversion Factors</title><introduction><p>Answer the questions in Problems 1-10 with complete sentences.</p></introduction>
 
 <exercise number="1"><statement><p>What is a conversion factor, and what is it used for?</p></statement>
 <answer><p>A conversion factor is a fraction that is equal to 1. It is used to convert from one type of units to another.</p>
@@ -35,7 +35,7 @@
 <exercise number="10"><statement><p>Why is a milliliter sometimes called a cc?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 11-14, convert units to fill in the blanks.</p></introduction>
+<exercisegroup><title>Convert Units</title><introduction><p>For Problems 11-14, convert units to fill in the blanks.</p></introduction>
  
 <exercise number="11"><statement><p><ol marker="a." cols="2">
   <li><p>24 in = <fillin></fillin> ft</p></li>
@@ -87,7 +87,7 @@
   <li><p>100 c = <fillin></fillin> qt</p></li></ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 15-24, show your work.</p></introduction>
+<exercisegroup><title>Some Applications</title><introduction><p>For Problems 15-24, show your work.</p></introduction>
 
 <exercise number="15"><statement><p>The basketball player Lebron James is 6 feet 8 inches tall.</p>
   <p><ol marker="a.">
@@ -236,9 +236,9 @@
       <image source ="wrenches.png"><description>wrenches</description></image></sidebyside></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 25-28, complete the table.</p></introduction>
+<exercisegroup><title>Perimeter and Area</title><introduction><p>For Problems 25-28, complete the table.</p>
 
-<p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
+<tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
                 <col halign="center"/>
                 <col halign="center"/>
                 <col halign="center"/>
@@ -247,7 +247,7 @@
       <cell>Perimeter (ft)</cell>
       <cell>Perimeter (yd)</cell>
       <cell>Area (sq ft)</cell>
-      <cell>Area (sq ydft)</cell></row>
+      <cell>Area (sq yd)</cell></row>
     <row>
       <cell>Blackboard</cell>
       <cell><m>\hphantom{000000}</m></cell>
@@ -272,7 +272,7 @@
       <cell><m>\hphantom{000000}</m></cell>
       <cell><m>\hphantom{000000}</m></cell>
       <cell><m>\hphantom{000000}</m></cell></row>
-    </tabular></p>
+    </tabular></introduction>
 
 <exercise number="25"><statement><p>The blackboard is 9 feet wide and 6 feet tall.</p></statement>
 <answer><p>30 ft, 10 yd, 54 sq ft, 6 sq yd</p></answer></exercise>
@@ -290,7 +290,7 @@
 
 <exercise number="30"><statement><p>The area of a sofa cushion is <m>2\dfrac{1}{4}</m> square feet. How can you convert this area to square inches?</p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 31-40 about area, show your work.</p></introduction>
+<exercisegroup><title>Some More Applications</title><introduction><p>For Problems 31-40 about area, show your work.</p></introduction>
 
 <exercise number="31"><statement><p>A 1200-square-foot apartment at Tivoli Square costs $850 per month. For the same price you can get an apartment at Lakeview Centre that has 135 square yards of floor space. Which apartment gives you more room for your money?</p></statement>
 <answer><p>Lakeview Centre</p></answer></exercise>
@@ -485,7 +485,7 @@
     </tabular></p>
   </statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 43-52 about volume, show your work.</p></introduction>
+<exercisegroup><title>Volume</title><introduction><p>For Problems 43-52 about volume, show your work.</p></introduction>
 
 <exercise number="43"><statement><p><ol marker="a.">
   <li><p>How any cubic feet are in 4 cubic yards?</p></li>
@@ -547,7 +547,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>Problems 53-60 explore some other units of measurement.</p></introduction>
+<exercisegroup><title>Other Measurement Units</title><introduction><p>Problems 53-60 explore some other units of measurement.</p></introduction>
 
 <exercise number="53"><statement><p><ol marker="a.">
   <li><p>One acre is 43,560 square feet. How many acres are there in one square mile?</p></li>

@@ -96,7 +96,7 @@
   
 <p>As with the price of gasoline, sometimes it seems clear that two variables are proportional. But to check, we can identify several pairs of corresponding values for the variables, and then compute their ratios.</p>
 
-<example><statement><p>Tuition at Woodrow University is $30 per unit added to an enrollment fee of $100. Is the tuition proportional to the number of units you take?</p></statement>
+<example xml:id="tuition"><statement><p>Tuition at Woodrow University is $30 per unit added to an enrollment fee of $100. Is the tuition proportional to the number of units you take?</p></statement>
 
 <solution><p>To compute the tuition, we multiply the number of units by 30 and add 100 to the result. For example, if you take 6 units, your tuition is
         <md><mrow>(6 \times 30) + 100 = 280</mrow></md>
@@ -143,7 +143,7 @@ We make a table showing several pairs of variables and compute their ratios.</p>
         </tabular>
           <image source="alaska.png"><description>picture of RV and mountains</description></image></sidebyside>
 <p>Is the distance Anouk has traveled proportional to the time she has traveled?</p></statement>
-<answer><p>Yes</p></answer></exercise>
+<answer><p>Yes, the ratio <m>\dfrac{\text{Miles}}{\text{Hours}}</m> is constant at 60 mph.</p></answer></exercise>
 
 <p>From the Examples above, you may have discovered that two variables are proportional if one variable is a constant multiple of the other.</p>
 
@@ -187,7 +187,7 @@ We make a table showing several pairs of variables and compute their ratios.</p>
 <example><statement><p>Five boxes of crayons cost Maryellen $4.25. How much will it cost to buy one box of crayons for each of the 25 students in her class?</p></statement>
 
 <solution><p>Because the cost of the crayons is proportional to the number of boxes, we can make a table. We add copies of 5 boxes and $4.25 until we reach 25 boxes.</p>
-    <image source="ratiotable.png" width="60%"></image>
+    <image source="ratiotable.png" width="60%"><description>ratio table, boxes in multiples of 5, and cost</description></image>
 <p>We find that 25 boxes of crayons will cost $21.25.</p></solution></example>
 
 <exercise><statement><p>Three acres of land can support 220 apple trees. How many apple trees can you grow on 12 acres of land? Use a ratio table to find the answer.</p>
@@ -207,15 +207,15 @@ We make a table showing several pairs of variables and compute their ratios.</p>
             <cell><m>\hphantom{00000}</m></cell>
             <cell><m>\hphantom{00000}</m></cell></row>
         </tabular></sidebyside></statement>
-  <answer><p>880</p></answer></exercise>
+  <answer><p>880 apple trees</p></answer></exercise>
 
 <note><p>Did you notice that we can use multiplication instead of addition to solve the two problems above? (After all, multiplication by a whole number is really just repeated addition.)</p>
 
-<p>In the Example we can multiply 5 boxes of crayons by <m>\alert{5}</m> to get 25 boxes of crayons, so we can multiply  $4.25 by <m>\alert{5}</m> to find the cost.
-    <md><mrow>\dfrac{\text{Boxes}}{\text{Cost}}: \hphantom{0000}  \dfrac{5}{4.25} \times \dfrac{\alert{5}}{\alert{5}} = \dfrac{25}{21.25}</mrow></md>
-The ratio of Boxes to Cost is not changed if we multiply both Boxes and Cost by the same number. This is the same principle that allows us to build a fraction, so we call this the <term>build-up</term> strategy for solving a problem about proportional variables, and we call <m>\alert{5}</m> the <term>scale factor</term>.</p>
+<p>In the Example we can multiply 5 boxes of crayons by <m>\blert{5}</m> to get 25 boxes of crayons, so we can multiply  $4.25 by <m>\blert{5}</m> to find the cost.
+    <md><mrow>\dfrac{\text{Boxes}}{\text{Cost}}: \hphantom{0000}  \dfrac{5}{4.25} \times \dfrac{\blert{5}}{\blert{5}} = \dfrac{25}{21.25}</mrow></md>
+The ratio of Boxes to Cost is not changed if we multiply both Boxes and Cost by the same number. This is the same principle that allows us to build a fraction, so we call this the <term>build-up</term> strategy for solving a problem about proportional variables, and we call <m>\blert{5}</m> the <term>scale factor</term>.</p>
 
-<p>Try the build-up strategy on Checkpoint 6.2.6.
+<p>Try the build-up strategy on Checkpoint 6.2.7.
     <md><mrow>\dfrac{\text{Acres}}{\text{Trees}}: \hphantom{0000}  \dfrac{3}{220} \times   \hphantom{0000000}</mrow></md></p></note>  
 
 <example><statement><p>Walking on a treadmill at 3 miles per hour for one hour burns 219 calories. How many calories will Shayla burn if she walks for 20 minutes?</p></statement>
@@ -229,7 +229,7 @@ The ratio of Boxes to Cost is not changed if we multiply both Boxes and Cost by 
 <exercise><statement><p>The table shows the amount of some foreign currencies you could buy with ten US dollars on April 17, 2016. Complete the table to show how much you could buy with a US 20-dollar bill.</p>
 
 <sidebyside widths="40% 50%" margins="0% 5%" valigns="middle middle">
-      <image source="currency.png"><description>currency</description></image> 
+      <image source="currency.png"><description>coins and bills from various countries</description></image> 
       <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
         <row bottom="minor" header="yes">
             <cell><m>\vphantom{\dfrac{1}{2}}</m>Currency</cell>
@@ -386,11 +386,11 @@ In particular, to answer the question in the problem,
 We have used the unit rate strategy to see that there are 48 grams of sugar in a 16-ounce serving of cola.</p></solution>
 </example>
 
-<exercise><statement><sidebyside widths="60% 30%" valigns="middle middle"><p>In Example 6.2.12 we saw that there are 3 grams of sugar in each ounce of cola. Five teaspoons of sugar is equivalent to 21 grams of sugar. How many teaspoons of sugar are there in a 12-ounce can of cola?</p>
-  <image source="sugar.png"><description>glass of cola and sugar</description></image></sidebyside>
+<exercise><statement><sidebyside widths="60% 30%" valigns="middle middle"><p>In Example 6.2.14 we saw that there are 3 grams of sugar in each ounce of cola. Five teaspoons of sugar is equivalent to 21 grams of sugar. How many teaspoons of sugar are there in a 12-ounce can of cola?</p>
+  <image source="sugar.png"><description>glass of cola and glass of sugar cubes</description></image></sidebyside>
 <p>Hint: First compute the unit rate <m>~\dfrac{\text{teaspoons of sugar}}{\text{grams of sugar}}.</m></p></statement>
 
-<answer><p>8.57 teaspoons</p></answer></exercise>
+<answer><p>8.57 teaspoons of sugar</p></answer></exercise>
 </subsection>
 
 <subsection><title>Graphing Proportional Variables</title>
@@ -498,7 +498,7 @@ We have used the unit rate strategy to see that there are 48 grams of sugar in a
       <li><p>Plot the data for Delbert's copying fees on the grid. (Include a point for the cost of copying 0 pages.)</p></li>
       <li><p>Connect the data points with a straight line.</p></li>
     </ol></p>
-      <image source="copyfees.png" width="70%"><description>grid 0 to 40 by 0 to 288</description></image></li>
+      <image source="copyfees.png" width="70%"><description>grid 0 to 40 pages  by 0 to 288 cents</description></image></li>
 
   <li><p><ol marker="a.">
       <li><p>Similarly, plot the data for Francine's copying fees on the same grid, and connect them with a straight line.</p></li>
@@ -514,7 +514,7 @@ We have used the unit rate strategy to see that there are 48 grams of sugar in a
   <li><p>The graph passes through the point <m>(0, 0)</m>. In other words, if one variable is zero, the other variable must be zero also.</p></li>
 </ol></p></assemblage>
 
-<note><p>You might want to compare the graphs of copying costs in Activity 6.2.3 with the graph of tuition from Example 6.2.1, shown below. Recall that the cost of tuition was not proportional to the number of units you take, and the graph does not pass through the point <m>(0,0)</m>.</p>
+<note><p>You might want to compare the graphs of copying costs in Activity 6.2.3 with the graph of tuition from <xref ref="tuition" text="custom">Example 6.2.1</xref>, shown below. Recall that the cost of tuition was not proportional to the number of units you take, and the graph does not pass through the point <m>(0,0)</m>.</p>
         <image xml:id="Tuition" width="50%"><description>Graph of T=100+30u</description><latex-image>
     <![CDATA[
     \begin{tikzpicture} [scale =.45]
@@ -541,12 +541,14 @@ We have used the unit rate strategy to see that there are 48 grams of sugar in a
   <li><p>The location of the point in the vertical direction tells us the value of the second variable (the <term>output variable)</term>.</p></li>
 </ul></p></assemblage> 
 
-<example><statement><sidebyside widths="45% 45%"><p>Kira buys granola in bulk at the health food store.  There are three standard containers customers can use, as shown by the highlighted points on the graph.<ol marker="a.">
-  <li><p>What are the size and cost of each standard container?</p></li>
-  <li><p>What is the unit cost of the granola, in cents per ounce?</p></li>
-  <li><p>If we extend the graph to include 25 ounces of granola, how much taller should we make the vertical axis?</p></li>
-</ol></p>
-    <image source="granola.png"><description>graph of y=30x cents vs ounces</description></image></sidebyside></statement>
+<example><statement><p>Kira buys granola in bulk at the health food store.  There are three standard containers customers can use, as shown by the highlighted points on the graph.</p>
+<sidebyside widths="45% 45%">
+    <p><ol marker="a.">
+        <li><p>What are the size and cost of each standard container?</p></li>
+        <li><p>What is the unit cost of the granola, in cents per ounce?</p></li>
+        <li><p>If we extend the graph to include 25 ounces of granola, how much taller should we make the vertical axis?</p></li>
+    </ol></p>
+    <image source="granola.png"><description>graph of y=30x, cents 0 to 720 vs ounces 0 to 24</description></image></sidebyside></statement>
 
 <solution><p><ol marker="a.">
   <li><p>We read the ounces and cents values for each of the three points. The standard containers are 10 ounces for $3.00, 16 ounces for $4.80, and 24 ounces for $7.20.</p></li>
@@ -559,7 +561,7 @@ We have used the unit rate strategy to see that there are 48 grams of sugar in a
 
 <exercise><statement><p>Esme and Marya both work part-time as data-entry technicians at different companies. The graph shows their earnings in terms of the number of hours they work.</p>
     <!-- <image source="earnings.png" width="45%"></image> -->
-    <image xml:id="earnings" width="45%"><description>graph of y=15x and y=20x</description><latex-image>
+    <image xml:id="earnings" width="45%"><description>graph of y=15x and y=20x on grid of dollars 0 to 260 vs hours 0 to 10</description><latex-image>
         <![CDATA[
         \begin{tikzpicture} [scale =.45]
         \draw[cyan] (0,0) grid (10,13);
