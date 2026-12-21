@@ -58,7 +58,7 @@
     </ol></p></activity>
 
     <note><sidebyside widths="60% 20%"><p>How can we find the perimeter of a figure if the sides are not straight? Well, we could use a tape measure, or we could wrap a string around the edge of the figure, then measure the length of the string.</p>
-        <image source="tapemeasure.png"><description>tape measure</description></image></sidebyside></note>
+        <image source="tapemeasure.png"><description>tape measure around waist</description></image></sidebyside></note>
     </subsection>
 
     <subsection><title>Area</title>
@@ -81,7 +81,7 @@
     <p>The more square units that fit inside a region, the larger its area!</p>
 
     <example><statement><p>Find the area of the figure below. Each square in the grid represents one square foot.</p>
-            <image source="areaexm2.png" width="40%"><description>rectangles</description></image></statement>
+            <image source="areaexm2.png" width="40%"><description>rectangles, as described in Answer</description></image></statement>
 
     <solution><p>It may be easier to count the squares inside the figure if we partition it into 3 rectangular pieces, like this:
             <image source="areaexm2s.png" width="40%"><description>rectangles</description></image>
@@ -94,7 +94,7 @@
       The area of the figure is 34 square feet.</p></solution></example>
 
   <assemblage><p>Question:  Would the figure in the previous Example have the same area if you rearranged the pieces as shown below?
-          <image source="areaexm2q.png" width="60%"><description>rectangle</description></image></p></assemblage>
+          <image source="areaexm2q.png" width="60%"><description>2x17 rectangle</description></image></p></assemblage>
 
    <exercise><statement><p>Find the area of the figure below. The lines on the grid represent centimeters.
           <image source="areaexer2.png" width="30%"><description>rectangles</description></image></p></statement>
@@ -111,12 +111,12 @@
 
   <exercise><statement><p>Find the perimeter and area of each figure. Each square measures 1 centimeter on each side.</p>
   <p><ol marker="a." cols="2">
-    <li><image source="areaexer3a.png" width="42%"><description>squares</description></image></li>
-    <li><image source="areaexer3b.png" width="60%"><description>squares</description></image></li>
-    <li><image source="areaexer3c.png" width="70%"><description>squares</description></image></li>
-    <li><image source="areaexer3d.png" width="42%"><description>squares</description></image></li>
-    <li><image source="areaexer3e.png" width="60%"><description>squares</description></image></li>
-    <li><image source="areaexer3f.png" width="45%"><description>squares</description></image></li>
+    <li><image source="areaexer3a.png" width="42%"><description>2 squares</description></image></li>
+    <li><image source="areaexer3b.png" width="60%"><description>3 squares</description></image></li>
+    <li><image source="areaexer3c.png" width="70%"><description>4 squares</description></image></li>
+    <li><image source="areaexer3d.png" width="42%"><description>4 squares in a square</description></image></li>
+    <li><image source="areaexer3e.png" width="60%"><description>4 squares</description></image></li>
+    <li><image source="areaexer3f.png" width="45%"><description>3 squares in a corner</description></image></li>
   </ol></p></statement>
 
 <answer><p><ol marker="a.">
@@ -133,7 +133,7 @@
 <p>What if square units don't fit evenly inside a region?</p>
 
 <example><statement><p>Find the area of the triangle. The grid represents inches.</p>
-  <image source="areatri.png" width="30%"><description>triangle</description></image></statement>
+  <image source="areatri.png" width="30%"><description>isosceles triangle, 2 sides of 6</description></image></statement>
 
 <solution><p>This is actually an easy example, because the diagonal side of the triangle cuts each unit square in half. So we can pair up the 6 half-squares to make 3 whole squares. Adding those squares to the 15 whole squares, we find that the area is
   <md><mrow>15 + 3 = 18 ~\text{square inches}</mrow></md></p></solution></example>
@@ -141,24 +141,24 @@
 <note><sidebyside widths="60% 30%"><p>Here is another way to find the area of the triangle in the last Example. Note that the triangle is actually half of a rectangle, as shown at right. The rectangle has 6 rows of 6 squares each, so its area is
     <md><mrow>6 \times 6 = 36 ~\text{square inches}</mrow></md>
 The area of the triangle is half of that, or 18 square inches.</p>
-    <image source="areatri.png"><description>triangle</description></image></sidebyside></note>
+    <image source="areatri.png"><description>isosceles triangle, 2 sides of 6</description></image></sidebyside></note>
 
 <p>The method described in the Note above is useful in many situations. We can enclose the figure in a rectangle, and subtract the areas that are not inside the region.</p>
 
 <example><statement><p>Find the area enclosed by the octagon shown below. The grid represents centimeters.</p>
-  <image source="octarea.png" width = "30%"><description>octagon</description></image></statement>
+  <image source="octarea.png" width = "30%"><description>octagon with horizontal and vertical sides 3</description></image></statement>
 
 <solution><p><sidebyside widths="60% 30%"><p>Imagine enclosing the octagon in a rectangle, as shown at right. You can check that the rectangle encloses 7 rows of squares, and each row is 7 squares long. Thus, the area of the rectangle is
     <md><mrow>7 \times 7 = 49 ~\text{square inches}</mrow></md>
 Now we just need to subtract the areas of the four "corners" of the rectangle.</p>
-    <image source="cornersoct.png"><description>octagon</description></image></sidebyside></p>
+    <image source="cornersoct.png"><description>octagon with horizontal and vertical sides 3</description></image></sidebyside></p>
 
 <p>By looking at the top left corner, perhaps you can see that each of the four corners is half of a square whose area is 4 square centimeters. So each corner has an area of 2 square centimeters, and all four corners have a total area of 8 square centimeters.</p>
 <p>Finally, we subtract the area of the corners from the area of the rectangle, and what's left is the area inside the octagon:
     <md><mrow>49 - 8 = 41 ~\text{square inches}</mrow></md></p></solution></example>
 
 <exercise><statement><p>Find the area of the <term>parallelogram</term>. Enclose the figure in a rectangle, then subtract the areas that are not inside the parallelogram. The grid represents centimeters.</p>
-  <image source="paralarea.png" width="40%"><description>parallelogram</description></image></statement>
+  <image source="paralarea.png" width="40%"><description>parallelogram at an angle</description></image></statement>
 
 <answer><p>22 sq cm</p></answer></exercise>
 
@@ -177,16 +177,16 @@ Now we just need to subtract the areas of the four "corners" of the rectangle.</
 <p><ol>
 <li><p>Estimate the area of each region by piecing together squares as necessary.</p>
     <p><ol marker="a." cols="2">
-      <li><image source="actarea1a.png" width="80%"><description>polygon</description></image></li>
-      <li><image source="actarea1b.png" width="80%"><description>polygon</description></image></li></ol></p></li>
+      <li><image source="actarea1a.png" width="80%"><description>polygon on grid</description></image></li>
+      <li><image source="actarea1b.png" width="80%"><description>polygon on grid</description></image></li></ol></p></li>
 <li><p>Use the fact that a triangle is half of a rectangle to find the area of each region. Hint:  It may help to draw in a useful <term>vertical line</term> (or two).</p>
   <p><ol marker="a.">
-      <li><image source="actarea2a.png" width="60%"><description>triangle</description></image></li>
-      <li><image source="actarea2b.png" width="80%"><description>parallelogram</description></image></li></ol></p></li>
+      <li><image source="actarea2a.png" width="60%"><description>triangle on grid</description></image></li>
+      <li><image source="actarea2b.png" width="80%"><description>parallelogram on grid</description></image></li></ol></p></li>
 <li><p>Find the area of each region by enclosing it in a rectangle and subtracting the areas of the parts outside the region.  Show your method.</p>
   <p><ol marker="a.">
-      <li><image source="actarea3a.png" width="60%"><description>polygon</description></image></li>
-      <li><image source="actarea3b.png" width="60%"><description>polygon</description></image></li></ol></p></li>
+      <li><image source="actarea3a.png" width="60%"><description>polygon on grid</description></image></li>
+      <li><image source="actarea3b.png" width="60%"><description>polygon on grid</description></image></li></ol></p></li>
   </ol></p></activity>
     
   </subsection>

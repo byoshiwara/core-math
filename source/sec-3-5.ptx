@@ -215,7 +215,7 @@ Calculations with such large numbers can be difficult. Most calculators have onl
   <li><p><m>123 </m>; one hundred twenty-three</p></li>
 </ol></p></answer></exercise>
 
-<note><p>The rule for multiplying by a power of ten is not <m>\alert{\large{\text{MAGIC}}}~</m>. It follows from the fact that our number system is based on powers of ten: each place value is 10 times the place to its right.</p></note>
+<note><p>The rule for multiplying by a power of ten is not <m>\blert{\large{\text{MAGIC}}}~</m>. It follows from the fact that our number system is based on powers of ten: each place value is 10 times the place to its right.</p></note>
 </subsection>
 
 <subsection><title>Using Powers of Ten</title>

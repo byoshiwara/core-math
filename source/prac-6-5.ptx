@@ -1,7 +1,7 @@
 <exercises xml:id="prac-6-5" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 6-5</title>
 
-<exercisegroup><introduction><p>In Problems 1-4, the figures represent centimeter grids.</p></introduction> 
+<exercisegroup><title>Enlarging and Reducing</title><introduction><p>In Problems 1-4, the figures represent centimeter grids.</p></introduction> 
 
 <exercise number="1"><statement><p><ol marker="a.">
   <li><p>On the grid below, enlarge the triangle by doubling the lengths of the horizontal and vertical sides. What is the scale factor?</p></li>
@@ -139,6 +139,10 @@
       </tabular></statement></exercise>
   </exercisegroup>
 
+<exercisegroup><title>Area</title><introduction><p>For Problems 5-8, <ol marker="a.">
+  <li><p>Find the scale factor.</p></li>
+  <li><p>Use the scale factor to answer the question.</p></li></ol></p></introduction> 
+
 <exercise number="5"><statement><p>Elina has a 3-inch by 5-inch photograph of her cat, Sinbad. She wants to enlarge the photo by a factor of 1.5 in each dimension. <ol marker="a."> 
   <li><p>By what factor will the area of the photo increase?</p></li>  
   <li><p>What will be the area of the enlarged photograph?</p></li>
@@ -157,8 +161,9 @@
 <answer><p>0.75 sq ft</p></answer></exercise>
 
 <exercise number="8"><statement><p>Nora wants to make a copy of a mural covering an area of 10 square meters. She doesn't have a wall large enough for a full-size copy, so her version will be only one half the size in each dimension. What will be the area of the copy?</p></statement></exercise>
+</exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 9-10, <ol marker="a.">
+<exercisegroup><title>Volume and Surface Area</title><introduction><p>For Problems 9-10, <ol marker="a.">
   <li><p>Find the scale factor.</p></li>
   <li><p>Use the scale factor to answer the question.</p></li></ol></p></introduction> 
 
@@ -180,7 +185,7 @@
     <image source="hp-6-5-10.png"><description>cube</description></image></sidebyside></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 11-12, find two objects that are similar.</p></introduction>
+<exercisegroup cols="2"><title>Similar Objects</title><introduction><p>For Problems 11-12, find two objects that are similar.</p></introduction>
 
 <exercise number="11"><statement><image source="hp-6-5-11.png" width="100%"><description>boxes</description></image></statement>
 <answer><p>(a) and (e) </p></answer></exercise>
@@ -198,7 +203,7 @@
 
 <exercise number="16"><statement><sidebyside widths="55% 40%" valigns="middle middle"><p>The Dome of the Rock is a shrine located in Jerusalem, and is the oldest surviving Islamic building. The dome itself has a diameter of about 20 meters, and is roofed with lead covered in gold. A model of the dome is 0.5 meters in diameter and required 15.7 square meters of gold leaf. How much gold leaf would be needed to cover the actual Dome?</p><image source="hp-6-5-16.png"><description>shrine</description></image></sidebyside></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 17-20, use the following fact: When the dimensions of a solid object are all scaled up, its weight is scaled by the same factor as its volume. </p></introduction>
+<exercisegroup><title>Scaling Up Weight</title><introduction><p>For Problems 17-20, use the following fact: When the dimensions of a solid object are all scaled up, its weight is scaled by the same factor as its volume. </p></introduction>
 
 <exercise number="17"><statement><p>If a 6-foot tall, 180-pound human being were scaled up to a height of 60 feet, what would the giant's weight be?</p></statement>
 <answer><p>180,000 lb</p></answer></exercise>

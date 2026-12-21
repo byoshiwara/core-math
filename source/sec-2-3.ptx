@@ -404,7 +404,7 @@
       <cell>34</cell>
       <cell>12</cell></row>
     <row>
-      <cell>15 t0 24</cell>
+      <cell>15 to 24</cell>
       <cell>20</cell>
       <cell>21</cell></row>
     <row>
@@ -470,9 +470,9 @@
     <md><mrow>\blert{\text{Add 22 to Jayson's age.}}</mrow></md></p></li>
 <li><p>Write a mathematical sentence for Francine's age.
     <md><mrow>\text{Shawna's age} = \blert{\text{Jayson's age} +  22}</mrow></md></p></li>
-<li><p>Let <m>\alert{a}</m> stand for Jayson's age, and write an expression for Shawna's age in terms of <m>\alert{a}</m>.
+<li><p>Let <m>\blert{a}</m> stand for Jayson's age, and write an expression for Shawna's age in terms of <m>\blert{a}</m>.
     <md><mrow>\text{Shawna's age} = \blert{a +  22}</mrow></md></p></li>
-<li><p>Check that your expression for Shawna's age gives the correct values when we replace Jayson's age by <m>\alert{a}</m> in the table in part (a).</p>
+<li><p>Check that your expression for Shawna's age gives the correct values when we replace Jayson's age by <m>\blert{a}</m> in the table in part (a).</p>
 
 <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
                 <col halign="center"/>
@@ -495,7 +495,7 @@
     </tabular></p></li>
 </ol></p></statement></example>
 
-<note><p>A letter used as a variable must always stand for a number. In Example 2.3.10, the variable <m>\alert{a}</m> stands for Jayson's age, which is a number. We cannot let a variable stand for, say, "Jayson," or for any other person or object.</p></note>
+<note><p>A letter used as a variable must always stand for a number. In Example 2.3.10, the variable <m>\blert{a}</m> stands for Jayson's age, which is a number. We cannot let a variable stand for, say, "Jayson," or for any other person or object.</p></note>
 
 <exercise><statement><p>A belt should be 3 inches longer than the maximum waist size it can fit.</p>
 <p><ol marker="a.">
@@ -527,7 +527,7 @@
   <li><p>Explain how to find the belt length if you know the waist size.</p></li>
   <li><p>Write a mathematical sentence for the belt length.</p>
       <p>Belt length = </p></li>              
-  <li><p>Let <m>\alert{w}</m> stand for the waist size in inches, and write an expression for the belt length in terms of <m>\alert{w}</m>.</p></li>
+  <li><p>Let <m>\blert{w}</m> stand for the waist size in inches, and write an expression for the belt length in terms of <m>\blert{w}</m>.</p></li>
   <li><p>Put your expression for the belt length into the table, and check that it gives the same values as those in the table in part (a).</p>
   <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
                 <col halign="center"/>
@@ -549,8 +549,7 @@
 </ol></p></statement>
 
 <answer><p><ol marker="a.">
-  <li><p>Fill in the table below.</p>  
-    <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
+  <li><p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
                 <col halign="center"/>
                 <col halign="center"/>
                 <col halign="center"/>

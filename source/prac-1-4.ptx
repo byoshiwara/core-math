@@ -19,7 +19,7 @@
 
 <exercise number="6"><statement><p>Can two acute angles add up to a straight angle? Why or why not?</p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 7<ndash/>12, sketch and label a triangle with the given properties.</p></introduction>
+<exercisegroup><title>Types of Triangles</title><introduction><p>For Problems 7<ndash/>12, sketch and label a triangle with the given properties.</p></introduction>
 
 <exercise number="7"><statement><p>An isosceles triangle with vertex angle 30<m>\degree</m></p></statement>
 <answer><p><image source="ans-1-4-7.png" width="40%"><description>triangle</description></image></p></answer></exercise>
@@ -37,7 +37,7 @@
 <exercise number="12"><statement><p>An equilateral triangle</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 13<ndash/>14, use a protractor to measure the angles in the triangle. Find the sum of the angles to check your work.</p></introduction>
+<exercisegroup><title>Measuring Angles</title><introduction><p>For Problems 13<ndash/>14, use a protractor to measure the angles in the triangle. Find the sum of the angles to check your work.</p></introduction>
 
 <exercise number="13"><statement><p><image source="bigtri.png" width="50%"><description>triangle</description></image></p></statement>
 <answer><p><m>80 \degree, ~30 \degree, ~70 \degree</m></p></answer></exercise>
@@ -45,10 +45,10 @@
 <exercise number="14"><statement><p><image source="bigtri2.png" width="50%"><description>triangle</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 15<ndash/>16, find the angle made by the hands of the clock, without using a protractor.</p></introduction>
+<exercisegroup cols="2"><title>Angles on a Clock</title><introduction><p>For Problems 15<ndash/>16, find the angle made by the hands of the clock, without using a protractor.</p></introduction>
 
     <exercise number="15"><statement><!-- <image source="clockangle.png" width="50%"></image>-->
-        <image xml:id="clockangle" width="50%"><description>clock</description><latex-image>
+        <image xml:id="clockangle" width="50%"><description>5 o'clock</description><latex-image>
             <![CDATA[
             \begin{tikzpicture}
             \coordinate(O) at (0,0);
@@ -71,7 +71,7 @@
     <answer><p><m>150 \degree</m></p></answer></exercise>
     
     <exercise number="16"><statement><!-- <image source="clockangle2.png" width="50%"></image>-->
-        <image xml:id="clockangle2" width="50%"><description>clock</description><latex-image>
+        <image xml:id="clockangle2" width="50%"><description>2 o'clock</description><latex-image>
             <![CDATA[
             \begin{tikzpicture}
             \coordinate(O) at (0,0);
@@ -93,10 +93,10 @@
     </statement></exercise>
     </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 17<ndash/>22, find the measure of the unknown angles. Show your work.</p></introduction>
+<exercisegroup cols="2"><title>Complementary and Supplementary Angles</title><introduction><p>For Problems 17<ndash/>22, find the measure of the unknown angles. Show your work.</p></introduction>
 
 <exercise number="17"><statement><!-- <image source="hp-1-4-17.png" width="45%"></image>-->
-    <image xml:id="hp-1-4-17" width="50%"><description>angles</description><latex-image>
+    <image xml:id="hp-1-4-17" width="50%"><description>complementary angles</description><latex-image>
         <![CDATA[
         \begin{tikzpicture}
         \coordinate(O) at (0,0);
@@ -112,7 +112,7 @@
 <answer><p><m>52 \degree</m></p></answer></exercise>
 
 <exercise number="18"><statement><!-- <image source="hp-1-4-18.png" width="50%"></image>-->
-    <image xml:id="hp-1-4-18" width="50%"><description>angles</description><latex-image>
+    <image xml:id="hp-1-4-18" width="50%"><description>complementary angles</description><latex-image>
         <![CDATA[
         \begin{tikzpicture}
         \coordinate(O) at (0,0);
@@ -126,7 +126,7 @@
     <p><m>~~~~~~~~~\angle A = 74\degree</m></p></statement></exercise>
 
 <exercise number="19"><statement><!-- <image source="hp-1-4-19.png" width="60%"></image>-->
-    <image xml:id="hp-1-4-19" width="60%"><description>angle in first quadrant</description><latex-image>
+    <image xml:id="hp-1-4-19" width="60%"><description>supplementry angles</description><latex-image>
         <![CDATA[
         \begin{tikzpicture} [ rotate=15]
         \coordinate(O) at (0,0);
@@ -141,7 +141,7 @@
 <answer><p><m>123 \degree</m></p></answer></exercise>
 
 <exercise number="20"><statement><!-- <image source="hp-1-4-20.png" width="25%"></image>-->
-    <image xml:id="hp-1-4-20" width="22%"><description>angle in first quadrant</description><latex-image>
+    <image xml:id="hp-1-4-20" width="22%"><description>supplementry angles</description><latex-image>
         <![CDATA[
         \begin{tikzpicture} [ rotate=80]
         \coordinate(O) at (0,0);
@@ -187,7 +187,7 @@
 </statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 23<ndash/>24, the angles between consecutive radii are equal. Give the measure of each angle.</p></introduction>
+<exercisegroup><title>Sectors of a Circle</title><introduction><p>For Problems 23<ndash/>24, the angles between consecutive radii are equal. Give the measure of each angle.</p></introduction>
 
 <exercise number="23"><statement><!-- <image source="sixsectors.png" width="50%"></image>-->
     <image xml:id="sixsectors" width="50%"><description>semicircle divided into six sectors</description><latex-image>
@@ -249,7 +249,7 @@
       <li><m>\angle AOD =</m></li></ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 25<ndash/>36, find the measure of the unknown angle. Show your work.</p></introduction>
+<exercisegroup cols="2"><title>Angles in a Triangle</title><introduction><p>For Problems 25<ndash/>36, find the measure of the unknown angle. Show your work.</p></introduction>
 
 <exercise number="25"><statement><!-- <image source="hp-1-4-25.png" width="50%"></image>-->
     <image xml:id="hp-1-4-25" width="50%"><description>Triangle with 23 and 48 deg angles</description><latex-image>
@@ -464,7 +464,7 @@
 </statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 37<ndash/>40, explain why the measurements shown in the figure cannot be accurate.</p></introduction>
+<exercisegroup cols="2"><title>Incorrect Measurements</title><introduction><p>For Problems 37<ndash/>40, explain why the measurements shown in the figure cannot be accurate.</p></introduction>
 
 <exercise number="37"><statement><!-- <image source="hp-1-4-37.png" width="60%"></image>-->
     <image xml:id="hp-1-4-37" width="50%"><description>27-58-103 degree angles</description><latex-image>
@@ -567,7 +567,7 @@
 <answer><p>Central angles: <m>45 \degree</m>, all other angles: <m>67.5 \degree</m></p></answer></exercise>
 
 <exercise number="46"><statement><p>Find the measure of each unknown angle.</p><!-- <image source="transversal.png" width="50%"></image>-->
-    <image xml:id="hp-1-4-46" width="45%"><description>20 and 85 degree angles, scalene</description><latex-image>
+    <image xml:id="hp-1-4-46" width="45%"><description>two parallel lines with a transversal</description><latex-image>
         <![CDATA[
         \begin{tikzpicture} 
         \coordinate(O) at (0,0);

@@ -95,9 +95,9 @@ cannot be simplified;  they just stay the way they are.</p>
 <assemblage><title>A Quick Refresher</title>
 <p>Remember the order of operations:  we perform all multiplications (and 
 divisions) before additions and subtractions.  For example, to evaluate
-    <md><mrow>3 + 5x ~~~~\text{for} ~~~~x = \alert{6}</mrow></md>
+    <md><mrow>3 + 5x ~~~~\text{for} ~~~~x = \blert{6}</mrow></md>
 we perform the multiplication first.
-    <md><mrow>3 + 5(\alert{6}) = 3 + 30 = 33</mrow></md></p></assemblage>
+    <md><mrow>3 + 5(\blert{6}) = 3 + 30 = 33</mrow></md></p></assemblage>
 
 <activity><title>Equivalent Expressions</title>
 
@@ -211,7 +211,7 @@ By combining like terms, we see that  <m>~2x + 2x + 2x = 6x</m>.  Thus,
 <p>An <term>exponent</term> is a number that appears above and to the right of a particular factor.  It tells us how many times that factor occurs in the product.</p> 
   
 <p>For example, we can write <m>32</m> as <m>2^5</m>.</p>
-      <image source="exponent.png" width="50%"><description>exponent</description></image></assemblage>
+      <image source="exponent.png" width="50%"><description>exponent: 2^5=32</description></image></assemblage>
 
 <p>In like terms the variable parts of the terms must be exactly the same, including their exponents.  For example,
       <md><mrow>5x^2 ~~ \text{and} ~~ 2x^2 ~~ \text{are like terms}</mrow></md>
@@ -233,7 +233,7 @@ but
 </ol></p></solution></example>
 
 <note><p>When combining like terms, we <em>do not add the exponents</em>.  For example,
-      <md><mrow>4x^2 + 3x^2 = 7x^4 ~~~~ \alert{\text{is  incorrect!}}</mrow></md>
+      <md><mrow>4x^2 + 3x^2 = 7x^4 ~~~~ \blert{\text{is  incorrect!}}</mrow></md>
 (What is the correct answer?)</p></note>
 
 <exercise><statement><p>Combine like terms:  <m>~~~ 7w^3 + 8w^3</m></p></statement>
@@ -292,8 +292,8 @@ For example, if  <m>x=5</m>,
 
 <example><statement><p>Evaluate the expression <m>~20-2x^2~</m>  for <m>x=3</m>.</p></statement>
 
-<solution><p>We begin by substituting <m>\alert{3}</m> for <m>x</m> in the expression.
-    <md><mrow>20 - 2x^2 \amp = 20 - 2 \cdot \alert{3}^2 \amp \amp \blert{\text{Compute the power first.}}</mrow>
+<solution><p>We begin by substituting <m>\blert{3}</m> for <m>x</m> in the expression.
+    <md><mrow>20 - 2x^2 \amp = 20 - 2 \cdot \blert{3}^2 \amp \amp \blert{\text{Compute the power first.}}</mrow>
         <mrow>  \amp = 20 - 2 \cdot 9 \amp \amp \blert{\text{Multiply.}}</mrow>
         <mrow>  \amp = 20 - 18 = 2  \amp \amp \blert{\text{Subtract.}}</mrow></md></p></solution></example>
 

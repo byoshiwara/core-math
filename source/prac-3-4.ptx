@@ -29,7 +29,7 @@ and rearranging them into a  <fillin></fillin>.</p></statement></exercise>
 
 <exercise number="10"><statement><p>Sketch a sphere and one radius. State a formula for the volume of a sphere in terms of its radius.</p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>For Problems 11-13, find the circumference of the circle. Round your answers to two decimal places.</p></introduction>
+<exercisegroup cols="2"><title>Circumference</title><introduction><p>For Problems 11-13, find the circumference of the circle. Round your answers to two decimal places.</p></introduction>
 
 <exercise number="11"><statement><p><m>r =</m> 8 inches</p></statement>
 <answer><p>50.27 in</p></answer></exercise>
@@ -42,7 +42,7 @@ and rearranging them into a  <fillin></fillin>.</p></statement></exercise>
 <exercise number="14"><statement><p><m>r =</m> 10 centimeters</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 15-18, find the radius of the circle whose circumference is given. Round your answers to two decimal places.</p></introduction>
+<exercisegroup cols="2"><title>Radius</title><introduction><p>For Problems 15-18, find the radius of the circle whose circumference is given. Round your answers to two decimal places.</p></introduction>
 
 <exercise number="15"><statement><p><m>C =</m> 60 yards</p></statement>
 <answer><p>9.55 yd</p></answer></exercise>
@@ -55,7 +55,7 @@ and rearranging them into a  <fillin></fillin>.</p></statement></exercise>
 <exercise number="18"><statement><p><m>C =</m> 100 meters</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 19-22, find the area of the circle. Round your answers to two decimal places.</p></introduction>
+<exercisegroup cols="2"><title>Area</title><introduction><p>For Problems 19-22, find the area of the circle. Round your answers to two decimal places.</p></introduction>
 
 <exercise number="19"><statement><p><m>r =</m> 0.2 centimeter</p></statement>
 <answer><p>0.13 sq cm</p></answer></exercise>
@@ -68,7 +68,7 @@ and rearranging them into a  <fillin></fillin>.</p></statement></exercise>
 <exercise number="22"><statement><p><m>d =</m> 8 feet</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 23-28, find the volume of the sphere.</p></introduction>
+<exercisegroup cols="2"><title>Volume</title><introduction><p>For Problems 23-28, find the volume of the sphere.</p></introduction>
 
 <exercise number="23"><statement><p><m>r =</m> 2 meters</p></statement>
 <answer><p>33.5 cu m</p></answer></exercise>
@@ -86,7 +86,7 @@ and rearranging them into a  <fillin></fillin>.</p></statement></exercise>
 <exercise number="28"><statement><p><m>r =</m> 25 meters</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>Problems 29-36 involve an area, a circumference, or a volume. Decide which measure is appropriate, then solve the problem.</p></introduction>
+<exercisegroup><title>Applications</title><introduction><p>Problems 29-36 involve an area, a circumference, or a volume. Decide which measure is appropriate, then solve the problem.</p></introduction>
 
 <exercise number="29"><statement><p>A rotating lawn sprinkler waters a circle whose edge is 8 feet from the sprinkler. How much lawn does the sprinkler water?</p></statement>
 <answer><p>201.06 sq ft</p></answer></exercise>
@@ -130,7 +130,7 @@ and rearranging them into a  <fillin></fillin>.</p></statement></exercise>
   <li><p>What is the speed of the tip of the hour hand, in kilometers per hour?</p></li>
 </ol></p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>For Problems 39-44, find the area and perimeter of the figure. Round your answers to two decimal places.</p></introduction>
+<exercisegroup cols="2"><title>Plane Figures</title><introduction><p>For Problems 39-44, find the area and perimeter of the figure. Round your answers to two decimal places.</p></introduction>
 
 <exercise number="39"><statement><p><image source ="hp-3-4-39.png" width="60%"><description>figure</description></image></p></statement>
 <answer><p>Area: 55.86 sq cm, perimeter: 37.42 cm</p></answer></exercise>

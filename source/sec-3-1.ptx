@@ -104,7 +104,7 @@
 
 <subsection><title>Volume</title>
 
-<p>Remember the cube in Checkpoint 3.1.3? In that exercise we were interested in the outer surface of the cube, the six faces that can be "unfolded" into a flat two-dimensional surface. Now we'll switch our focus to the three-dimensional space enclosed inside a box. We'll use cubes to measure that space.</p>
+<p>Remember the cube in Checkpoint 3.1.4? In that exercise we were interested in the outer surface of the cube, the six faces that can be "unfolded" into a flat two-dimensional surface. Now we'll switch our focus to the three-dimensional space enclosed inside a box. We'll use cubes to measure that space.</p>
   
 <p>Just as we use square units, such as square inches or square meters, to measure the area of a two-dimensional region, we use <term>cubic units</term> to measure the <term>volume</term> or amount of space inside a three-dimensional object. For instance, a <term>cubic inch</term> is the
  amount of space enclosed inside a cube that measures 1 inch on each side. A <term>cubic meter</term> is ....  well, you get the idea.</p>
@@ -114,7 +114,7 @@
     <image source="boxvol.png" width="40%"><description>box</description></image></statement>
 
 <solution><p>We'd like to know how many "blocks," or cubic centimeters fit inside the box. Do we have to count them all? No:  first let's look at just the top layer of blocks.</p>
-      <image source="boxlayer.png" width="50%"><description>layer</description></image>
+      <image source="boxlayer.png" width="50%"><description>layer of box</description></image>
 <p>Counting along the front face, there are 6 rows of 4 blocks each. So the volume of the top layer is
     <md><mrow>6 \times 4 = 24~~\text{cubic centimeters}</mrow></md>
 Now, there are 3 layers of blocks, each containing 24 blocks, so the total number of blocks is
@@ -124,8 +124,8 @@ The volume of the box is 72 cubic centimeters.</p>
 
 <note><p>We don't really need the grid lines to help us calculate the volume of a box. For example, here is a picture of a box with the standard labels for its dimensions.</p>
     <image source="dimensionsbox.png" width="45%"><description>box</description></image>
-<p>Let's look at a particular example. We'll figure out how many cubic inches fit inside the box below, just as we did in Example 3.1.4.</p>
-    <image source="vol2400box.png" width="60%"><description>box</description></image>
+<p>Let's look at a particular example. We'll figure out how many cubic inches fit inside the box below, just as we did in Example 3.1.6.</p>
+    <image source="vol2400box.png" width="60%"><description>box with dimensions</description></image>
 <p>The box is 10 inches high, so there are 10 layers of cubic inch blocks. Each layer contains 20 rows of 12 blocks each. One layer contains
     <md><mrow>20 \times 12 = 240 \hphantom{0} \text{cubic inches}</mrow></md>
 There are 10 layers of 240 blocks, for a total of
@@ -158,7 +158,7 @@ The volume of the box is 2400 cubic inches.</p></note>
   </ol></p></answer></exercise>
   
 <activity><title>Volume</title>
-<p>Look back at the unfolded boxes in Problem 2 of Activity 3.1.2. (Here are tiny pictures of them.)</p>
+<p>Look back at the unfolded boxes in Problem 2 of Activity 3.1.5. (Here are tiny pictures of them.)</p>
     <image source="tinybox.png" width="80%"><description>unfolded boxes</description></image>
 <p><ol>
 <li><p>Draw the folded up version of each box, and label its dimensions.</p></li>
@@ -176,7 +176,7 @@ The volume of the box is 2400 cubic inches.</p></note>
   <image source="cubicinch.png"><description>cubic inch</description></image></sidebyside></p></note>
 
 <p>You may be wondering how we can find the volume of objects with curved sides, which cannot be completely filled with cubical blocks. In later lessons we'll learn how to find the volume and surface area of familiar objects such as cylinders and spheres.</p>
-      <image source="pitcher.png" width="30%"><description>pitcher</description></image>
+      <image source="pitcher.png" width="30%"><description>pitcher pouring into measusing cup</description></image>
 
 <p>But here is a method that will work on many irregular objects, such as the pitcher shown above. Fill the object with liquid or sand. Then pour the contents into a measuring cup or a box labeled with grid lines. The volume of liquid in the measuring cup is the same as the volume that came out of the pitcher!</p>
 

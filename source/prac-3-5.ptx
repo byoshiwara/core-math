@@ -3,7 +3,7 @@
 <exercises xml:id="prac-3-5" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 3.5</title>
 
-<exercisegroup cols="3"><introduction><p>For Problems 1-12, write each number in standard notation.</p></introduction>
+<exercisegroup cols="3"><title>Standard Notation</title><introduction><p>For Problems 1-12, write each number in standard notation.</p></introduction>
 
 <exercise number="1"><statement><p><m>6 \times 10^4</m></p></statement>
 <answer><p>60,000</p></answer></exercise>
@@ -36,7 +36,7 @@
 <exercise number="12"><statement><p><m>0.00094 \times 10^{11}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 13-20, determine the correct power of 10.</p></introduction>
+<exercisegroup><title>Powers of Ten</title><introduction><p>For Problems 13-20, determine the correct power of 10.</p></introduction>
 
 <exercise number="13"><statement><p><m>113,000 = 113 \times <fillin></fillin></m></p></statement>
 <answer><m>10^3</m></answer></exercise>
@@ -59,7 +59,7 @@
 <exercise number="20"><statement><p><m>1,386,700,000,000,000,000,000,000 = 1.3867 \times <fillin></fillin></m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 21-28, write in scientific notation.</p></introduction>
+<exercisegroup cols="2"><title>Scientific Notation</title><introduction><p>For Problems 21-28, write in scientific notation.</p></introduction>
 
 <exercise number="21"><statement><p><m>3,500,000</m></p></statement>
 <answer><m>3.5 \times 10^6</m></answer></exercise>
@@ -82,7 +82,7 @@
 <exercise number="28"><statement><p><m>60,777,000,000,000,000</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 29-38, use your calculator and scientific notation to perform the calculations. </p></introduction>
+<exercisegroup><title>Calculate</title><introduction><p>For Problems 29-38, use your calculator and scientific notation to perform the calculations. </p></introduction>
 
 <exercise number="29"><statement><p><m>23,500,000,000 \times 187,000,000</m></p></statement>
 <answer><m>4.39 \times 10^{18}</m></answer></exercise>
@@ -110,7 +110,7 @@
 <exercise number="38"><statement><p><m>(5 \times 10^9)^4</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 39-42, use scientific notation to make the calculations, and round your answers to two decimal places if necessary.</p></introduction>
+<exercisegroup><title>Applications</title><introduction><p>For Problems 39-42, use scientific notation to make the calculations, and round your answers to two decimal places if necessary.</p></introduction>
 
 <exercise number="39"><statement><p>Light travels at a speed of 186,000 miles per second. How many seconds does it take light to reach the Earth from Proxima Centauri? (See the Lesson to find the distance to Proxima Centauri.) How many days is that?</p></statement>
 <answer><p><m>1.33 \times 10^8</m> sec, 1543.21 days</p></answer></exercise>
@@ -167,7 +167,7 @@
   <li><p>The number of hours in a century.</p></li>
 </ol></p></statement></exercise>
 
-<exercisegroup cols="3"><introduction><p>For Problems 47-58, use mental arithmetic to multiply by the decimal fraction.</p></introduction>
+<exercisegroup cols="3"><title>Decimal Points</title><introduction><p>For Problems 47-58, use mental arithmetic to multiply by the decimal fraction.</p></introduction>
 
 <exercise number="47"><statement><p><m>59.6 \times 0.1</m></p></statement>
 <answer>5.96</answer></exercise>

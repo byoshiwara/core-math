@@ -123,9 +123,9 @@ The new price is 1.15 times as much as the old one. Thus, increasing by 15% is t
 
 <subsection><title>Ratios</title>
 
-<p>We have looked at two ways of comparing quantities. For the rest of this lesson, we'll concentrate on multiplicative comparison.</p>
+<p>We have looked at two ways of comparing quantities. For the rest of this lesson, we'll concentrate on multiplicative comparison, which tells us how many times greater one quantity is than another..</p>
 
-<p>The quotient we used for multiplicative comparison is called a <term>ratio</term>. It tells us how many times greater one quantity is than another. If Boris weighs <m>3</m> times as much as Cyril, then the ratio of Boris' weight to Cyril's is <term>3 to 1</term>.</p>
+<p>The quotient we used for multiplicative comparison is called a <term>ratio</term>. If Boris weighs <m>3</m> times as much as Cyril, then the ratio of Boris' weight to Cyril's is <term>3 to 1</term>.</p>
 
 <assemblage><title>Definition</title>
   <p>A <term>ratio</term> shows the relative sizes of two values by dividing one value into the other. The <term>ratio of <m>a</m> to <m>b</m></term>  is computed as the quotient <m>~\dfrac{a}{b}</m>.</p>
@@ -147,12 +147,12 @@ You can check that all of these quotients equal 2.5. There are 2.5 times as many
 <p> For example, a recipe for lime spritzer calls for 2 ounces of lime juice and 3 ounces of club soda, so the ratio of lime juice to club soda is <m>\dfrac{2}{3}</m>.</p> 
 <p>In two servings, we multiply each ingredient by 2 but the ratio is the same. We <term>build</term> <m>~\dfrac{2}{3}</m> to an equivalent fraction.  
 
-  <md><mrow>\text{Using 2 as the building factor:} \hphantom{000}  \dfrac{2\cdot \alert{2}}{3\cdot \alert{2}} = \dfrac{4}{6}</mrow></md>
+  <md><mrow>\text{Using 2 as the building factor:} \hphantom{000}  \dfrac{2\cdot \blert{2}}{3\cdot \blert{2}} = \dfrac{4}{6}</mrow></md>
 
   For 3 servings or 4 servings: 
 
-      <md><mrow>\text{Using 3 as the building factor:} \hphantom{000} \amp \dfrac{2 \cdot \alert{3}}{3 \cdot \alert{3}} = \dfrac{6}{9}</mrow>
-          <mrow>\text{Using 4 as the building factor:} \hphantom{000} \amp \dfrac{2 \cdot \alert{4}}{3 \cdot \alert{4}} = \dfrac{8}{12}</mrow></md>
+      <md><mrow>\text{Using 3 as the building factor:} \hphantom{000} \amp \dfrac{2 \cdot \blert{3}}{3 \cdot \blert{3}} = \dfrac{6}{9}</mrow>
+          <mrow>\text{Using 4 as the building factor:} \hphantom{000} \amp \dfrac{2 \cdot \blert{4}}{3 \cdot \blert{4}} = \dfrac{8}{12}</mrow></md>
 
 We have found the following pairs with the ratio 2 to 3:
     <md><mrow>\text{4 to 6,} ~~~~    \text{6 to 9,} ~~~~   \text{8 to 12}</mrow></md>
@@ -160,7 +160,7 @@ All these ratios are equivalent, but usually we write ratios in simplest or redu
 
 <exercise><statement><p>On a Saturday evening a restaurant found that 84 of its customers asked for seating inside, and 35 customers preferred to sit outside on the patio.<ol marker="a.">  
   <li><p>What was the ratio of inside diners to outside diners?</p></li>
-  <li><p>Write the ratio in simplest form.</p></li>
+  <li><p>Write the ratio in its simplest, reduced form.</p></li>
 </ol></p></statement>
 
 <answer><p><ol marker="a.">  
@@ -194,7 +194,7 @@ we can say that the ratio of inside diners to outside diners in the previous Che
     <li><p>Write your answer in the form of a decimal fraction, rounding to three decimal places.</p></li> 
     <li><p>Write your answer as a percent.</p></li>
   </ol></p>
-      <image source="kobe.png"><description>Kobe Bryant</description></image></sidebyside></li>
+      <image source="kobe.png"><description>Kobe Bryant throwing a basketball</description></image></sidebyside></li>
   <li><p>Here are the free-throw statistics for three other basketball greats in their last season of play. (FT stands for free throws, and FTA stands for free throw attempts.) Complete the table and compare the results. Who had the best free throw record, in your opinion?</p>
   <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
         <row bottom="minor">
@@ -272,7 +272,7 @@ Raul's coffee is stronger.</p></solution></example>
     <li><p>Compute the ratio of members to elliptical trainers in each club.</p></li> 
     <li><p>At which club might you have to wait longer to use an elliptical trainer?</p></li>
 </ol></p>
-  <image source="healthclub.png" width="50%"><description>health club</description></image>
+  <image source="healthclub.png" width="50%"><description>elliptical trainers in a health club</description></image>
 </statement>
 
 <answer>

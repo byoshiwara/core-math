@@ -96,7 +96,7 @@ because we can multiply two numbers in either order and get the same answer.</p>
 <subsection><title>Division</title>
 
 <p>Division is the opposite operation for multiplication.  Every division fact can be rewritten as an equivalent multiplication fact.  For example,
-    <md><mrow>\dfrac{12}{4} = \alert{3} ~~~~ \text{because} ~~~~ 4 \cdot \alert{3} = 12</mrow></md>
+    <md><mrow>\dfrac{12}{4} = \blert{3} ~~~~ \text{because} ~~~~ 4 \cdot \blert{3} = 12</mrow></md>
 We'll use this idea to investigate division of signed numbers.</p>  
 
 <activity><title>Quotients</title>

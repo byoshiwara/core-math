@@ -97,7 +97,9 @@
 
 <exercise><statement><p>Choose variables for each unknown quantity and write the following phrase as an algebraic expression.</p>
   <p><md><mrow>\text{The total of Ben's purchases and Emily's purchases.}</mrow></md></p></statement>
-<answer><m>B+E</m></answer></exercise>
+<answer><p>Ben's purchases: <m>B</m></p>
+<p>Emily's purchases: <m>E</m></p>
+<p>The algebraic expression is: <m>~~~B+E</m></p></answer></exercise>
 
 <example><statement><p>Choose variables for each unknown quantity and write the following phrase as an algebraic expression.</p>
   <p><md><mrow>\text{Twelve times the difference of  your monthly salary and your house note.}</mrow></md></p></statement>
@@ -108,8 +110,10 @@
 <p>The algebraic expression is :  <m>~~~12(s-n)</m></p></solution></example>
 
 <exercise><statement><p>Choose variables for each unknown quantity and write an algebraic expression for the following phrase.</p>
-  <p><md><mrow>\text{Two tablespoons times the number of cups, plus one extra tablespoon.}</mrow></md></p></statement>
-<answer><m>2c+1</m></answer></exercise>
+  <p><md><mrow>\text{Double the cups of flour and the cups of sugar}</mrow></md></p></statement>
+<answer><p>Number of cups of flour: <m>F</m></p>
+<p>Number of cups of sugar: <m>S</m></p>
+  <p>The algebraic expression is: <m>~~~2(F+S)</m></p></answer></exercise>
 
 </subsection>
 
@@ -220,8 +224,8 @@ The area of the bedroom is 180 square feet.</p></solution></example>
 
 <example><statement><p>A train traveled at 70 miles per hour for 3 hours. How far did the train travel?</p></statement>
 
-<solution><p>We are looking for a distance (how far).  We have <m>r = \alert{70}</m>  and <m>t=\alert{3}</m>.  The distance traveled is: 
-    <md><mrow>d = rt = (\alert{70})(\alert{3}) = 210 ~\text{miles}</mrow></md></p></solution></example>
+<solution><p>We are looking for a distance (how far).  We have <m>r = \blert{70}</m>  and <m>t=\blert{3}</m>.  The distance traveled is: 
+    <md><mrow>d = rt = (\blert{70})(\blert{3}) = 210 ~\text{miles}</mrow></md></p></solution></example>
 
 <note><p>When we use the distance formula, the rate, time, and distance must be expressed in compatible units. For example, if the speed is given in miles per hour, the time must be expressed in hours, and the distance will be in miles.</p></note>
 
@@ -231,8 +235,8 @@ The area of the bedroom is 180 square feet.</p></solution></example>
 
 <example><statement><p>The Selectronics company took in revenue of $85,000 last week, and their operating costs were $38,000.  What was their profit last week?</p></statement>
 
-<solution><p>We are looking for a profit.  We have <m>R = \alert{85,000}</m>  and <m>C = \alert{38,000}</m>.  Their profit was
-    <md><mrow>P = R - C = \alert{85,000} - \alert{38,000} = 47,000 ~\text{dollars}</mrow></md></p></solution></example>
+<solution><p>We are looking for a profit.  We have <m>R = \blert{85,000}</m>  and <m>C = \blert{38,000}</m>.  Their profit was
+    <md><mrow>P = R - C = \alert{85,000} - \blert{38,000} = 47,000 ~\text{dollars}</mrow></md></p></solution></example>
 
 <assemblage><title>Average</title>
 <p>To find the <term>average</term> of several values, divide the sum <m>S</m> of the values by the number <m>n</m> of values:
@@ -240,8 +244,8 @@ The area of the bedroom is 180 square feet.</p></solution></example>
 
 <example><statement><p>Last week Kendal worked a total of 27 hours on six days. What was the average number of hours he worked per day?</p></statement>
 
-<solution><p>We are looking for an average.  We have <m>S = \alert{27}</m>  and  <m>n = \alert{6}</m>.  Kendal's average work day was:
-    <md><mrow>A = \dfrac{S}{n} = \dfrac{\alert{27}}{\alert{6}} = 4.5 ~\text{hours}</mrow></md></p></solution></example>
+<solution><p>We are looking for an average.  We have <m>S = \blert{27}</m>  and  <m>n = \blert{6}</m>.  Kendal's average work day was:
+    <md><mrow>A = \dfrac{S}{n} = \dfrac{\blert{27}}{\blert{6}} = 4.5 ~\text{hours}</mrow></md></p></solution></example>
 
 <assemblage><title>A Quick Refresher</title>
   <p>The next two formulas involve <term>percents</term>.  Remember that a percent is a fraction with denominator 100. For example,
@@ -253,8 +257,8 @@ The area of the bedroom is 180 square feet.</p></solution></example>
 
 <example><statement><p>Three years ago, you invested $400 in an account that pays 5%  interest. How much interest has your account earned?</p></statement>
 
-<solution><p>We are looking for interest.  We have  <m>P = \alert{400}, ~r = \alert{0.05}</m>,  and  <m>t = \blert{3}</m>.  The interest earned on your account is:
-    <md><mrow>I = Prt =  (\alert{400})(\alert{0.05})(\blert{3}) = $60</mrow></md></p></solution></example>
+<solution><p>We are looking for interest.  We have  <m>P = \blert{400}, ~r = \blert{0.05}</m>,  and  <m>t = \blert{3}</m>.  The interest earned on your account is:
+    <md><mrow>I = Prt =  (\blert{400})(\blert{0.05})(\blert{3}) = $60</mrow></md></p></solution></example>
 
 <assemblage><title>Percentage</title>
 <p>To find the <term>percentage</term> of a whole amount, multiply the percentage rate <m>r</m> times the whole amount <m>W</m>:
@@ -262,8 +266,8 @@ The area of the bedroom is 180 square feet.</p></solution></example>
 
 <example><statement><p>Your insurance pays for 80% of your dentist bill. The bill is $120. How much will yourinsurance pay?</p></statement>
 
-<solution><p>We are looking for a percentage.  We have  <m>r = \alert{0.80}</m>  and  <m>W = \alert{120}</m>.  The portion your insurance pays is:
-    <md><mrow>P = rW = (\alert{0.80}) (\alert{120}) = $96</mrow></md></p></solution></example>
+<solution><p>We are looking for a percentage.  We have  <m>r = \blert{0.80}</m>  and  <m>W = \blert{120}</m>.  The portion your insurance pays is:
+    <md><mrow>P = rW = (\blert{0.80}) (\blert{120}) = $96</mrow></md></p></solution></example>
 
 <p>Here is a list of the formulas we are studying.</p>
 

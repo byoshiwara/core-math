@@ -1,8 +1,6 @@
 <exercises xml:id="prac-5-2" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 5.2</title>
 
-<exercisegroup><introduction><p>For Problems 1-4, answer with a sentence.</p></introduction>
-
 <exercise number="1"><statement><p>What is a formula?</p></statement>
   <answer><p>A formula is an equation that relates two or more variables.</p></answer></exercise>
 
@@ -12,9 +10,8 @@
   <answer><p>Divide by 100.</p></answer></exercise>
 
 <exercise number="4"><statement><p>The formulas <m>I=Prt</m> and <m>P=rW</m> each use the variable <m>r</m>.  Explain how the formulas are different, and what <m>r</m> stands for in each.</p></statement></exercise>
-</exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>State a formula for the quantities in Problems 5-10, and explain what the variables in each formula represent.</p></introduction>
+<exercisegroup cols="2"><title>Formulas</title><introduction><p>State a formula for the quantities in Problems 5-10, and explain what the variables in each formula represent.</p></introduction>
 
 <exercise number="5"><statement><p>average value</p></statement>
   <answer><p><m>A=\dfrac{S}{n}</m>; <m>S</m> is the sum of values, <m>n</m> is the number of values</p></answer></exercise>
@@ -32,7 +29,7 @@
 <exercise number="10"><statement><p>profit</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 11-20, choose the appropriate formula and evaluate it to answer the question.</p>
+<exercisegroup><title>Evaluate a Formula</title><introduction><p>For Problems 11-20, choose the appropriate formula and evaluate it to answer the question.</p>
 </introduction>
 
 <exercise number="11"><statement><p>Elias took in $8200 last week at his auto repair shop.  His total costs for the week, including salaries and overhead, were $6835.  What was his profit for the week?</p></statement>
@@ -61,7 +58,7 @@
 <exercise number="20"><statement><p>Naturelle shampoo is 4% almond extract.  How much almond extract is in a 16-ounce bottle of shampoo?</p></statement></exercise>
 </exercisegroup>          
 
-<exercisegroup><introduction><p>For Problems 21-30, evaluate the expression to complete the table. Round your answers to two places if necessary.</p></introduction>
+<exercisegroup><title>Evaluate</title><introduction><p>For Problems 21-30, evaluate the expression to complete the table. Round your answers to two places if necessary.</p></introduction>
 
 <exercise number="21"><statement><p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
         <row bottom="minor">
@@ -200,7 +197,7 @@
         </tabular></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 31-36, complete the table and write an expression.</p></introduction>
+<exercisegroup><title>Write an Expression</title><introduction><p>For Problems 31-36, complete the table and write an expression.</p></introduction>
 
 <exercise number="31"><statement><p>The oven temperature started at 75° and is rising at 30° per minute. Fill in the table.</p>
 
@@ -350,7 +347,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For problems 37-40, choose the correct algebraic expression.</p>
+<exercisegroup><title>Expressions</title><introduction><p>For problems 37-40, choose the correct algebraic expression.</p>
 
 <assemblage><p>
     <md><mrow> \hphantom{000} 2t+12 \hphantom{0000000000} \amp 12-2t \hphantom{000}</mrow>
@@ -368,7 +365,7 @@
 <exercise number="40"><statement><p>Every winter, the Civic Society knits mittens for the children of the county orphanage.  This year there are 12 more children than last year.  If there were <m>t</m> children last year, how many mittens will they need this year?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For problems 41-44, choose the correct algebraic expression.</p>
+<exercisegroup><title>More Expressions</title><introduction><p>For problems 41-44, choose the correct algebraic expression.</p>
 
 <assemblage><p>
     <md><mrow> \hphantom{000} \dfrac{m}{12}-3 \hphantom{0000000000} \amp \dfrac{m-3}{12} \hphantom{000}</mrow>
@@ -386,7 +383,7 @@
 <exercise number="44"><statement><p>Subtract from 3 the quotient of 12 and <m>m</m>.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For problems 45-50, write an algebraic expression.</p></introduction>
+<exercisegroup><title>Writing Expressions</title><introduction><p>For problems 45-50, write an algebraic expression.</p></introduction>
 
 <exercise number="45"><statement><p>Tuition at Woodrow University is $400 plus $30 per unit.  How much tuition will you pay if you enroll in <m>u</m> units?</p></statement>
   <answer><m>400 + 30u</m></answer></exercise>
@@ -407,7 +404,7 @@
 </exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>In Problems 51-58, choose variables for each unknown quantity and write an algebraic expression.</p></introduction>
+<exercisegroup><title>Variables and Expressions</title><introduction><p>In Problems 51-58, choose variables for each unknown quantity and write an algebraic expression.</p></introduction>
 
 <exercise number="51"><statement><p>The sum of the length and the width.</p></statement>
   <answer><m>L+W</m></answer></exercise>
@@ -430,7 +427,7 @@
 <exercise number="58"><statement><p>The difference between the height of the roof and the height of the tree.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>In Problems 59-64, use two operations to write an algebraic expression.</p></introduction>
+<exercisegroup><title>Two Operations</title><introduction><p>In Problems 59-64, use two operations to write an algebraic expression.</p></introduction>
 
 <exercise number="59"><statement><p>Five hours more than the product of 7 and Arnold's daily workout time.</p></statement>
   <answer><m>7w+5</m></answer></exercise>
@@ -461,7 +458,7 @@ where <m>l</m> is the length of the rectangle, and <m>w</m> is its width.</p></a
 <exercise number="66"><statement><p>Mario's vegetable garden is 25 meters long and 15 meters wide.  How much chicken wire does he need to enclose the garden?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>
+<exercisegroup><title>Temperature</title><introduction><p>
 <assemblage><p>The temperature in degrees Celsius is given by  
       <md><mrow>C = \dfrac{5F - 160}{9}</mrow></md> 
 where <m>F</m> is the temperature in degrees Fahrenheit. </p></assemblage></p></introduction>
@@ -472,7 +469,7 @@ where <m>F</m> is the temperature in degrees Fahrenheit. </p></assemblage></p></
 <exercise number="68"><statement><p>Water freezes at 32°F.  What is the freezing point of water in degrees Celsius?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>
+<exercisegroup><title>Trapezoid</title><introduction><p>
 <assemblage><p>The area of a trapezoid is given by the formula   
     <md><mrow>A = \dfrac{h}{2}(b+c)</mrow></md>
 where <m>h</m> is the height of the trapezoid, and <m>b</m> and <m>c</m> are the upper and lower bases.</p>
@@ -487,7 +484,7 @@ where <m>h</m> is the height of the trapezoid, and <m>b</m> and <m>c</m> are the
     <image source="cooktop.png" width="30%"><description>trapezoid</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>
+<exercisegroup><title>Interest</title><introduction><p>
 <assemblage><p>If you deposit <m>P</m> dollars in an account earning simple interest rate <m>r</m>, then after <m>t</m> years the amount of money in the account is given by
     <md><mrow>A = P + Prt</mrow></md></p>
 </assemblage></p></introduction>
@@ -500,7 +497,7 @@ where <m>h</m> is the height of the trapezoid, and <m>b</m> and <m>c</m> are the
 </p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 73-82, evaluate the expression for the given values of the variables.</p>
+<exercisegroup><title>Evaluate</title><introduction><p>For Problems 73-82, evaluate the expression for the given values of the variables.</p>
 </introduction>
 
 <exercise number="73"><statement><p><m>4y-x\hphantom{000000}</m> for <m>~x=7~</m> and <m>~y=3</m></p></statement>

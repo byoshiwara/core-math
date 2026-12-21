@@ -27,7 +27,7 @@
     <p>For this Activity (and the Practice problems), you will need 40 small tiles.</p> 
     <p><ol marker="1.">
         <li><p>Select 12 tiles from your collection. Can you make a rectangle using all 12 tiles? One possibility is a rectangle with length 4 tiles and height 3 tiles. Or we could arrange the rectangle with length 3 tiles and height 4 tiles.</p>
-          <image source="tiles.png" width="40%"><description>tiles</description></image> 
+          <image source="tiles.png" width="40%"><description>3 by 4 tiles</description></image> 
         <p><ol marker="a.">
             <li><p>What other rectangles can you make?  Fill in the table below.</p>
                 <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -167,7 +167,7 @@
     number.) Cross out all multiples of that number.</p></li>
   <li><p>Repeat part (b) until there are no more numbers to cross out.</p></li></ol></p>
 
-  <image source="sieve.png" width="65%"><description>100 numbers</description></image>
+  <image source="sieve.png" width="65%"><description>100 numbers in 10 rows</description></image>
 
 <p>The circled numbers are the primes!</p>
 </activity>
@@ -202,14 +202,14 @@
 <example xml:id="factortree"><statement><p>Find the prime factorization of 60.</p></statement>
 
 <solution><p>We begin by finding any factor pair for 60. For example, we might start with <m>60 = 6 \times 10</m>. We write each factor on a "branch" of the tree, as shown below:</p>
-    <image source="factortree1.png" width="20%"><description>factor tree</description></image>
+    <image source="factortree1.png" width="20%"><description>factor tree, 6 by 10</description></image>
 <p>Both 6 and 10 are composite numbers and can be factored further.</p>
-    <image source="factortree2.png" width="30%"><description>factor tree</description></image>
+    <image source="factortree2.png" width="30%"><description>factor tree, 2x3x2x5</description></image>
 <p>Now all the factors are prime numbers. These are the "leaves" of the factor tree. We circle each prime factor, and then write them in increasing order. The prime factorization of 60 is
     <md><mrow>60 = 2 \times 2 \times 3 \times 5</mrow></md></p></solution></example>
 
 <note><p>It doesn't matter how we start a factor tree; we will always get the same prime factorization at the end. In the previous Example, we might have started the factor tree with  <m>60 = 2 \times 30</m>  and built the following tree.</p>
-    <image source="factortree3.png" width="30%"><description>factor tree</description></image>
+    <image source="factortree3.png" width="30%"><description>factor tree, 2x2x3x5</description></image>
 <p>You can see that we end up with the same prime factorization of 60.</p></note>
 
 <exercise><statement><p>Build a factor tree and write the prime factorization for 280.</p></statement>
@@ -225,8 +225,8 @@
 
 <subsection><title>Greatest Common Factor</title>
 
-<p>We use factors when we work with fractions. Suppose we would like to reduce the fraction <m>\dfrac{15}{24}</m>. We look for the largest number that divides evenly into both 15 and 24, or in other words, the largest number that is a factor of both 15 and 24. By listing all the factors of each number, we can see that the largest factor common to both 15 and 24 is <m>\alert{3}</m>.</p>
-    <image source="factors15and24.png" width="60%"><description>factors</description></image>
+<p>We use factors when we work with fractions. Suppose we would like to reduce the fraction <m>\dfrac{15}{24}</m>. We look for the largest number that divides evenly into both 15 and 24, or in other words, the largest number that is a factor of both 15 and 24. By listing all the factors of each number, we can see that the largest factor common to both 15 and 24 is <m>\blert{3}</m>.</p>
+    <image source="factors15and24.png" width="60%"><description>factors of 15 and 24</description></image>
 <p>We say that 3 is the <term>greatest common factor</term> or <term>GCF</term> for 15 and 24.</p>
 
 <assemblage><title>Definition</title>
@@ -235,12 +235,12 @@
 <example><statement><p>Find the greatest common factor of 16 and 24.</p></statement>
 
 <solution><p>We list all the factors of 16 and 24.</p>
-      <image source="factors16and24.png" width="45%"><description>factors</description></image>
+      <image source="factors16and24.png" width="45%"><description>factors of 16 and 24</description></image>
 <p>The numbers 16 and 24 have several common factors (namely, 1, 2, and 4), but the largest common factor is 8. The GCF of 16 and 24 is 8.</p></solution></example>
 
 <exercise><statement><p><ol marker="a.">
   <li><p>List all the factors of 18 and 24.</p>
-           <image source="factors18and24.png" width="60%"><description>factors</description></image></li>
+           <image source="factors18and24.png" width="60%"><description>18 ->, 24 -></description></image></li>
     <li><p>Find the GCF of 18 and 24.</p></li></ol></p></statement>
 
 <answer><p><ol marker="a.">
@@ -257,7 +257,7 @@
     <md><mrow>16 = 2 \times 2 \times 2 \times 2</mrow></md>
     <md><mrow>24 = 2 \times 2 \times 2 \times 3</mrow></md>
  Now list all the factors that appear in the factorization of both numbers.</p>   
- <image source="gcf16and24.png" width="27%"><description>GCF</description></image>
+ <image source="gcf16and24.png" width="27%"><description>factos of 16 and 24</description></image>
 <p>Finally, multiply together the factors that appear in both numbers. The GCF of 16 and 24 is
     <md><mrow>\text{GCF} = 2 \times 2 \times 2  = 8</mrow></md></p></solution></example>
 
@@ -290,7 +290,7 @@
 <example><statement><p>Find the lowest common multiple for 12 and 15.</p></statement>
 
 <solution><p>We list multiples of each number until we find the smallest common multiple.</p>
-    <image source="LCM12and15.png" width="80%"><description>LCM</description></image>
+    <image source="LCM12and15.png" width="80%"><description>multiples of 12 and 15</description></image>
 <p>We see that 60 is the smallest number that is a multiple of both 12 and 15. The LCM of 12 and 15 is 60.</p></solution>
 </example>
 
@@ -315,7 +315,7 @@
             \end{alignedat}</m></p>
 <p>Notice that we wrote the products so that common factors line up vertically.</p>
 <p> Next we select one number from each column.</p>
-      <image source="factorLCM.png" width="25%"><description>LCM</description></image>
+      <image source="factorLCM.png" width="25%"><description>prime factorization of 12 and 15</description></image>
 <p>Finally, we multiply together all the factors that appear in either number.
       <md><mrow>\large{\text{LCM} = 2 \times 2 \times 3 \times 5 = 60}</mrow></md></p></solution></example>
 

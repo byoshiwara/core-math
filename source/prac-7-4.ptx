@@ -1,7 +1,7 @@
 <exercises xml:id="prac-7-4" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 7-4</title>
 
-<exercisegroup><introduction><p>Complete the table for the expressions in Problems 1<ndash/>4.</p></introduction>
+<exercisegroup><title>Tables</title><introduction><p>Complete the table for the expressions in Problems 1<ndash/>4.</p></introduction>
 
 <exercise number="1"><statement><p><m>2-5x</m></p>
 
@@ -88,7 +88,7 @@
 </statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 5-18, solve the equation. Show your work.</p></introduction>
+<exercisegroup cols="2"><title>Solve</title><introduction><p>For Problems 5-18, solve the equation. Show your work.</p></introduction>
 
 <exercise number="5"><statement><m>3-9x = -15</m></statement>
 <answer><p>2</p></answer></exercise>
@@ -126,7 +126,7 @@
 <exercise number="18"><statement><m>\dfrac{-3-4x}{2} = -1</m></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 19-24,<ol marker="a.">
+<exercisegroup><title>Problem Solving</title><introduction><p>For Problems 19-24,<ol marker="a.">
   <li><p>Identify the unknown quantity and choose a variable to represent it.</p></li>
   <li><p>Find something in the problem that can be described in two ways and write an equation.</p></li>  
   <li><p>Solve the equation and answer the question in the problem.</p></li>
@@ -164,7 +164,7 @@
 </exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 25-28, plot the points.</p></introduction>
+<exercisegroup cols="2"><title>Plot Points</title><introduction><p>For Problems 25-28, plot the points.</p></introduction>
 
 <exercise number="25"><statement><p><m>(2,3),~(2,-3),~(-2,3),~(-2,-3)</m></p>
   <image source="coords3.png" width="80%"><description>6 by 6 grid</description></image></statement>
@@ -182,8 +182,6 @@
   <image source="coords3.png" width="80%"><description>6 by 6 grid</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>Answer the questions in Problems 29-30.</p></introduction>
-
 <exercise number="29"><statement><p><ol marker="a.">
   <li><p>If a point lies in the third quadrant, what do you know about its coordinates?</p></li>
   <li><p>If a point lies in the second quadrant, what do you know about its coordinates?</p></li>
@@ -197,9 +195,8 @@
   <li><p>If a point lies on the <m>x</m>-axis, what do you know about its coordinates?</p></li>
   <li><p>If a point lies on the <m>y</m>-axis, what do you know about its coordinates?</p></li>
 </ol></p></statement></exercise>
-</exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 31-42, <ol marker="a.">
+<exercisegroup cols="2"><title>Graph a Line</title><introduction><p>For Problems 31-42, <ol marker="a.">
   <li><p>Make a table showing three solutions to the equation.</p></li>
   <li><p>Graph the equation.</p></li>  
 </ol></p></introduction>
@@ -481,6 +478,8 @@
    <image source="grid10by10.png" width="90%"><description>10 by 10 grid</description></image></statement></exercise>
  </exercisegroup>
 
+<exercisegroup><title>Write an Equation</title><introduction><p>For Problems 43-50, write and graph an equation, then answer the questions.</p></introduction>
+
 <exercise number="43"><statement><p>Eloise makes $20 an hour as a computer programmer. Let <m>x</m> represent the number of hours Eloise works in a week, and let <m>y</m> represent her earnings.</p>
   <p><ol marker="a.">
   <li><p>Write an equation expressing <m>y</m> in terms of <m>x</m>.</p></li>
@@ -693,6 +692,7 @@
                
   <li><p>What is the altitude at the top of the troposphere, where the temperature is 120C?  Write and solve an equation to answer this question, then verify the answer on your graph.</p></li>
 </ol></p></statement></exercise>
+</exercisegroup>
 
 <exercise number="51"><statement><p>Plot all the points whose <m>y</m>-coordinate is <m>3</m>. What do you get?</p>
 <image source="coords3.png" width="45%"><description>6 by 6 grid</description></image></statement>
@@ -701,7 +701,7 @@
 <exercise number="52"><statement><p>Plot all the points whose <m>x</m>-coordinate is <m>-3</m>. What do you get?</p>
 <image source="coords3.png" width="45%"><description>6 by 6 grid</description></image></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 53-62, evaluate the expression for the given values of the variables.</p></introduction>
+<exercisegroup><title>Evaluate</title><introduction><p>For Problems 53-62, evaluate the expression for the given values of the variables.</p></introduction>
 
 <exercise number="53"><statement><sidebyside widths="20% 50%" margins="10% 10%"><p><m>-a</m></p><p>for <m>a=-8.2</m></p></sidebyside></statement>
 <answer><p>8.2</p></answer></exercise>
@@ -723,7 +723,7 @@
 
 <exercise number="60"><statement><sidebyside widths="20% 50%" margins="10% 10%"><p><m>\dfrac{5-r}{-15-s}</m></p><p>for <m>r=5,~s=15</m></p></sidebyside></statement></exercise>
 
-<exercise number="61"><statement><sidebyside widths="20% 50%" margins="10% 10%"><p><m>-1-2(u+7)</m></p><p>for <m>u=-5</m></p></sidebyside></statement>
+<exercise number="61"><statement><sidebyside widths="30% 50%" margins="10% 10%"><p><m>-1-2(u+7)</m></p><p>for <m>u=-5</m></p></sidebyside></statement>
 <answer><m>-5</m></answer></exercise>
 
 <exercise number="62"><statement><sidebyside widths="20% 50%" margins="10% 10%"><p><m>6-3(2-v)</m></p><p>for <m>v=-1</m></p></sidebyside></statement></exercise>

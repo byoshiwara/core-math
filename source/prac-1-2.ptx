@@ -3,13 +3,13 @@
 <exercises xml:id="prac-1-2" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 1.2</title>
 
- <exercisegroup><introduction><p> For Problems 1-8, use the 10 by 10 grids provided.</p></introduction>
+ <exercisegroup><title>Fractions of 100</title><introduction><p> For Problems 1-8, use the 10 by 10 grids provided.</p></introduction>
 
 <exercise number="1"><statement><p><ol marker="a." cols="2">
   <li><p>Shade 0.03.</p>
     <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
   <li><p>Shade 0.30.</p>
-    <image source="tenbytengrid.png" width="75%"><description>10 by 10 grid</description></image></li>
+    <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
 </ol></p></statement>
 <answer><p><ol marker="a." cols="2">
   <li><image source="ans-1-2-1a.png" width="40%"><description>0.03</description></image></li>
@@ -20,14 +20,14 @@
   <li><p>Shade 0.75.</p>
     <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
   <li><p>Shade 0.075.</p>
-    <image source="tenbytengrid.png" width="75%"><description>10 by 10 grid</description></image></li>
+    <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
 </ol></p></statement></exercise>
 
 <exercise number="3"><statement><p><ol marker="a." cols="2">
   <li><p>Shade 0.1.</p>
     <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
   <li><p>Shade half of 0.1. What fraction is that?</p>
-    <image source="tenbytengrid.png" width="75%"><description>10 by 10 grid</description></image></li>
+    <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
 </ol></p></statement>
 <answer><p><ol marker="a." cols="2">
   <li><image source="ans-1-2-3a.png" width="40%"><description>0.1</description></image></li>
@@ -38,14 +38,14 @@
   <li><p>Shade 0.7.</p>
     <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
   <li><p>Shade half of 0.7. What fraction is that?</p>
-    <image source="tenbytengrid.png" width="75%"><description>10 by 10 grid</description></image></li>
+    <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
 </ol></p></statement></exercise>
 
 <exercise number="5"><statement><p><ol marker="a." cols="2">
   <li><p>Shade 0.4.</p>
     <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
   <li><p>Shade <m>\dfrac{1}{4}</m>.</p>
-    <image source="tenbytengrid.png" width="75%"><description>10 by 10 grid</description></image></li>
+    <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
 </ol></p></statement>
 <answer><p><ol marker="a." cols="2">
   <li><image source="ans-1-2-5a.png" width="40%"><description>0.4</description></image></li>
@@ -56,14 +56,14 @@
   <li><p>Shade 0.2.</p>
     <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
   <li><p>Shade <m>\dfrac{2}{5}</m>.</p>
-    <image source="tenbytengrid.png" width="75%"><description>10 by 10 grid</description></image></li>
+    <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
 </ol></p></statement></exercise>
 
 <exercise number="7"><statement><p><ol marker="a." cols="2">
   <li><p>Shade <m>\dfrac{1}{20}</m>.</p>
     <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
   <li><p>Shade 0.05.</p>
-    <image source="tenbytengrid.png" width="75%"><description>10 by 10 grid</description></image></li>
+    <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
 </ol></p></statement>
 <answer><p><ol marker="a." cols="2">
   <li><image source="ans-1-2-7a.png" width="40%"><description>1/20</description></image></li>
@@ -74,7 +74,7 @@
   <li><p>Shade 0.9.</p>
     <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
   <li><p>Shade 0.99.</p>
-    <image source="tenbytengrid.png" width="75%"><description>10 by 10 grid</description></image></li>
+    <image source="tenbytengrid.png" width="89%"><description>10 by 10 grid</description></image></li>
 </ol></p></statement></exercise>
 </exercisegroup>
 
@@ -100,7 +100,7 @@
 
 <exercise number="12"><statement><p>Bob's mechanic says he knows that a <m>\dfrac{7}{8}</m> wrench is bigger than a <m>\dfrac{3}{4}</m> wrench because 78 is bigger than 34.  Will the mechanic's method always work? Give an example.</p></statement></exercise>
 
-<exercisegroup> <introduction><p>For Problems 13-16, decide whether the fraction described is more or less than the given fraction. Show how you decided.</p></introduction>
+<exercisegroup><title>More or Less</title> <introduction><p>For Problems 13-16, decide whether the fraction described is more or less than the given fraction. Show how you decided.</p></introduction>
 
 <exercise number="13"><statement><p>Tolstoy's War and Peace is 1440 pages long. Mandy has finished 150 pages. Is that more or less than <m>\dfrac{1}{10}</m> of the book?</p></statement>
 <answer><p>less</p></answer></exercise>
@@ -113,7 +113,7 @@
 <exercise number="16"><statement><p>Peter picked 12 ounces of blueberries. Is that more or less than <m>\dfrac{7}{10}</m> of a pound? (How many ounces are in a pound?)</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup> <introduction><p>For Problems 17-20, show your work.</p></introduction>
+<exercisegroup><title>Computing Fractions</title> <introduction><p>For Problems 17-20, show your work.</p></introduction>
 
 <exercise number="17"><statement><p>A standard glass of wine is one-fifth of a 750 ml bottle.<ol marker="a.">  
   <li><p>How much wine is in half a glass?</p></li>  
@@ -133,8 +133,8 @@
 <exercise number="20"><statement><p>According to the New York Times, in 2013, one-sixth of China's farmland, or about 50 million acres, was polluted by cadmium and other industrial waste. In 2014, the fraction of polluted farmland had increased to one-fifth. How many acres were polluted in 2014?</p></statement></exercise>
 </exercisegroup>  
  
-<exercisegroup cols="2"><introduction><p>We can reduce a fraction if we can arrange the shaded and unshaded pieces into larger groups of equal size. For example, to reduce <m>\dfrac{12}{20}</m> we form groups of four pieces each: 
-      <image source="threefifths.png" width="40%"><description>3/5</description></image> 
+<exercisegroup cols="2"><title>Reducing Fractions</title><introduction><p>We can reduce a fraction if we can arrange the shaded and unshaded pieces into larger groups of equal size. For example, to reduce <m>\dfrac{12}{20}</m> we form groups of four pieces each: 
+      <image source="threefifths.png" width="40%"><description>12/20 = 3/5</description></image> 
 For Problems 21-26, use the diagram to help you reduce the fraction.</p></introduction>
 
 <exercise number="21"><statement><p><m>\dfrac{3}{6} = <fillin characters="8"/></m>  
@@ -159,24 +159,24 @@ For Problems 21-26, use the diagram to help you reduce the fraction.</p></introd
 <image source="hp-1-2-26.png" width="35%"><description>10/25</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 27-30, the grid has 10 rows and 10 columns. What fraction of the grid is shaded? Reduce your answer if possible. </p></introduction>
+<exercisegroup cols="2"><title>Fractions on a Grid</title><introduction><p>For Problems 27-30, the grid has 10 rows and 10 columns. What fraction of the grid is shaded? Reduce your answer if possible. </p></introduction>
 
 <exercise number="27"><statement><p>  
-<image source="hp-1-2-27.png" width="55%"></image></p></statement>
-<answer><m>\dfrac{2}{5}</m></answer></exercise>
+<image source="hp-1-2-27.png" width="55%"><description>20/100 shaded</description></image></p></statement>
+<answer><m>\dfrac{1}{5}</m></answer></exercise>
 
 <exercise number="28"><statement><p>  
-<image source="hp-1-2-28.png" width="55%"></image></p></statement></exercise>
+<image source="hp-1-2-28.png" width="55%"><description>28/100 shaded</description></image></p></statement></exercise>
 
 <exercise number="29"><statement><p>  
-<image source="hp-1-2-29.png" width="55%"></image></p></statement>
-<answer><m>\dfrac{31}{50}</m></answer></exercise>
+<image source="hp-1-2-29.png" width="55%"><description>60/100 shaded</description></image></p></statement>
+<answer><m>\dfrac{3}{5}</m></answer></exercise>
 
 <exercise number="30"><statement><p>  
-<image source="hp-1-2-30.png" width="55%"></image></p></statement></exercise>
+<image source="hp-1-2-30.png" width="55%"><description>36/100 shaded</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 31-38, reduce the fraction if possible.</p></introduction>
+<exercisegroup cols="2"><title>More Reducing Fractions</title><introduction><p>For Problems 31-38, reduce the fraction if possible.</p></introduction>
 
 <exercise number="31"><statement><p><m>\dfrac{8}{12}</m></p></statement>
 <answer><m>\dfrac{2}{3}</m></answer></exercise>
@@ -215,13 +215,13 @@ For Problems 21-26, use the diagram to help you reduce the fraction.</p></introd
 <exercise number="44"><statement><p>Francine's younger sister claims that 0.4 is the same as <m>\dfrac{1}{4}</m>, and that 0.6 means <m>\dfrac{1}{6}</m>. Do you agree? Why or why not?</p></statement></exercise>
 
 <exercise number="45"><statement><p>On the number line below, place a dot at all halves, fourths, and fifths, and label each.
-    <image source="tenthsline.png" width="85%"><description>number line</description></image></p></statement>
+    <image source="tenthsline.png" width="85%"><description>number line 0 t0 1</description></image></p></statement>
 <answer><image source="ans-1-2-45.png" width="40%"></image></answer></exercise>
 
 <exercise number="46"><statement><p>On the number line below, label each tick mark with a decimal fraction.
-    <image source="hundredthsline.png" width="85%"><description>number line</description></image></p></statement></exercise>
+    <image source="hundredthsline.png" width="85%"><description>number line 0 t9 0.1</description></image></p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 47-50, write each fraction as an equivalent fraction in hundredths.</p></introduction>
+<exercisegroup><title>Fractions as Hundredths</title><introduction><p>For Problems 47-50, write each fraction as an equivalent fraction in hundredths.</p></introduction>
 
 <exercise number="47"><statement><p><m>\dfrac{1}{4},~\dfrac{1}{2}</m> and <m>\dfrac{3}{4}</m></p></statement>
 <answer><m>\dfrac{25}{100},~\dfrac{50}{100},~\dfrac{75}{100}</m></answer></exercise>
@@ -236,7 +236,7 @@ For Problems 21-26, use the diagram to help you reduce the fraction.</p></introd
 
 <exercise number="51"><statement><p><ol marker="a.">
   <li><p>On the number line below, mark and label the decimal fractions located half-way between each pair of tick marks.
-        <image source="hp-1-2-51.png" width="90%"><description>number line</description></image></p></li>
+        <image source="hp-1-2-51.png" width="90%"><description>number line 0 to 1 by tenths</description></image></p></li>
   <li><p>In the first row of the table below, write as a common fraction each of the decimal fractions you labeled in part (a). In the second row, reduce the fraction if possible.</p>
 
   <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -350,7 +350,7 @@ For Problems 21-26, use the diagram to help you reduce the fraction.</p></introd
   <li><p>If you know <m>\dfrac{2}{5}</m> of an amount, how can you find <m>\dfrac{1}{10}</m> of the amount? Give an example.</p></li>
   <li><p>If you know <m>\dfrac{2}{5}</m> of an amount, how can you find <m>\dfrac{1}{2}</m> of the amount? Give an example.</p></li></ol></p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>Recall that the third place after the decimal represents thousandths.
+<exercisegroup cols="2"><title>Thousandths</title><introduction><p>Recall that the third place after the decimal represents thousandths.
     <md><mrow>\blert{0.001 = \dfrac{1}{1000} = \text{one-thousandth}}</mrow></md>
 For Problems 69-76, read each fraction aloud, then write it as a common fraction. Reduce the fraction if possible.</p></introduction>
 
@@ -375,7 +375,7 @@ For Problems 69-76, read each fraction aloud, then write it as a common fraction
  <exercise number="68"><statement><p><m>\dfrac{15}{1000}</m></p></statement></exercise>
 </exercisegroup>
 
- <exercisegroup cols="4"><introduction><p>For Problems 69-72, use your calculator to find the fractions of each number, <m>N</m>. What do you notice about the decimal point?
+ <exercisegroup cols="4"><title>Decimal Points</title><introduction><p>For Problems 69-72, use your calculator to find the fractions of each number, <m>N</m>. What do you notice about the decimal point?
  <ol marker="a." cols="3">
   <li><m>\dfrac{1}{10} N</m></li>
   <li><m>\dfrac{1}{100} N</m></li>

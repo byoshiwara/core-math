@@ -12,7 +12,7 @@
   </ul></p>
       <image source="twoway.png"></image></sidebyside>
 
-<introduction><p>Now that you a good intuitive grasp of addition, we'll turn our attention to subtraction. It will help if you keep two facts in mind: <ul>
+<introduction><p>Now that you have a good intuitive grasp of addition, we'll turn our attention to subtraction. It will help if you keep two facts in mind: <ul>
   <li><p>subtraction is the opposite operation for addition, and</p></li>
   <li><p>there are only two directions to move on the number line, right or left!</p></li>
 </ul></p>
@@ -37,7 +37,7 @@ The second number line illustrates the subtraction problem
 
 <p>Both number lines look the same, and both problems have the same answer, +5. On each number line, we start at +8 and move 3 units to the left.  This example illustrates an important fact.</p>
 
-<assemblage><title>Sutracting a Positive Number</title>
+<assemblage><title>Subtracting a Positive Number</title>
 <p>Subtracting a positive number is the same as adding the corresponding negative number. For both operations, we move to the left on the number line.</p></assemblage>
 
 <p>Of course, we don't need a number line to calculate simple subtractions like <m>8-3</m>.  But number lines may help us with less familiar problems.</p>
@@ -89,7 +89,7 @@ The second number line illustrates the subtraction problem
       <md><mrow>-4 - (+3) = -4 +(-3) = -7</mrow></md></p></li>
 </ol></p></solution></example>
 
-<p>If you feel confident with adding signed numbers, with a little practice you'll be able to do these subtraction problems in your head. Until then, don't hesitate to write down the calculation.</p>
+<p>If you feel confident adding signed numbers, with a little practice you'll be able to do these subtraction problems in your head. Until then, don't hesitate to write down the calculation.</p>
 
 <exercise><statement><p>Rewrite each subtraction problem as an equivalent addition problem, and compute.
 <ol marker="a." cols="2">
@@ -178,11 +178,11 @@ debt of $500 has the same effect as adding $500 to your account!</p></note>
 
 <solution><p><ol marker="a.">
   <li><p>Subtracting positive 3 is the same as adding negative 3, and we rewrite the difference as a sum as follows.</p>
-          <image source="difftosuma.png" width="60%"></image>
+          <image source="difftosuma.png" width="50%"></image>
       <p>Now we can use the Rules for Addition. To add two numbers with the same sign we add their unsigned parts to get  <m>4 + 3 = 7</m>.  And because both numbers are negative, the answer is negative.  Thus
           <md><mrow>-4 - (+3) = -4 + (-3) = -7</mrow></md></p></li>
   <li><p>Subtracting -12  is the same as adding 12, so</p>
-            <image source="difftosumb.png" width="60%"></image>
+            <image source="difftosumb.png" width="50%"></image>
       <p>Now we use the Rules for Addition:  Because <m>-8</m>  and <m>+12</m>  have opposite signs, we subtract their unsigned parts to get  <m>12 - 8 = 4</m>.  And because 12 is larger than 8, the answer is positive. Thus,
             <md><mrow>-8 - (-12) = -8 + (+12) = 4</mrow></md></p></li>
 </ol></p></solution></example>
@@ -205,7 +205,7 @@ Notice that if the final value is smaller than the initial value, the net change
 
 <p><ol>
   <li><p>The bar graph shows the prime time Nielsen ratings for the major networks for the week ending February 3, 2001, compared to their previous totals.</p>
-        <image source="nielsen.png" width="80%"></image>
+        <image source="nielsen.png" width="80%"><description>bar graph of Nielsen ratings</description></image>
   <p><ol marker="a.">
       <li><p>What was the net change in ABC's rating?
         <md><mrow>\text{net change} \amp = \text{final value} - \text{initial value}</mrow>
@@ -231,7 +231,7 @@ Notice that if the final value is smaller than the initial value, the net change
       </tabular></li>
     </ol></p></li>
     <li><p>If we know the starting value and the net change in a variable, we can calculate its final value. The bar graph shows the change in annual sales for Solaria.com over six years.</p>
-          <image source="solaria.png" width="75%"></image>
+          <image source="solaria.png" width="75%"><description>bar graph of annual sales</description></image>
     <p><ol marker="a.">
         <li><p>In 2008, Solaria posted 4 million dollars in sales. What was its sales total in 2009?
              <md><mrow>4 + 2.5 = <fillin></fillin>~ \text{million dollars}</mrow></md></p></li>
@@ -303,7 +303,7 @@ Revenue is the amount of money a company takes in from selling its product. They
 
 <p>The bar graph shows GoSolar's costs and revenues for the years 2011-2015.</p>  
 
-    <image source="gosolar.png" width="95%"></image>
+    <image source="gosolar.png" width="95%"><description>bar graph of revenue and cost</description></image>
 
 <p><ol marker="a.">
   <li><p>Fill in the table with the values of revenue and cost from the bar graph.</p>

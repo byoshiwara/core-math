@@ -217,7 +217,7 @@ right to show a temperature of <m>-4  \degree</m>.</p>
 <p>We can use a bar graph to display both positive and negative numbers. Bars that extend above the zero line indicate positive values, and bars that extend below the zero line indicate negative values. (See <xref ref="bargraph" text="custom">Section 2.3</xref> if you would like to review bar graphs.)</p>
 
 <example><statement><p>The bar graph below shows normal low temperatures, indegrees Celsius, for each month in Bismarck, North Dakota.</p>  
-    <image source="bismarcktemp.png" width="75%"><description>bar graph</description></image>
+    <image source="bismarcktemp.png" width="75%"><description>bar graph of temperatures in Bismarck</description></image>
 <p><ol marker="a.">
   <li><p>What is normally the low temperature in December?</p></li>
   <li><p>Which month normally has the coldest temperature?  What is the coldest temperature?</p></li>
@@ -230,7 +230,7 @@ right to show a temperature of <m>-4  \degree</m>.</p>
 </ol></p></solution></example>
 
 <exercise><statement><p><ol marker="a.">
-  <li><p>Look at the bar graph in Example 4.4.6. What is the normal low temperature in Bismarck in February? Is it colder in Bismarck in February or in December?</p></li>
+  <li><p>Look at the bar graph in Example 4.4.7. What is the normal low temperature in Bismarck in February? Is it colder in Bismarck in February or in December?</p></li>
   <li><p>Which two months have the same negative normal low temperature?  What is that temperature?</p></li>
 </ol></p></statement>
 

@@ -26,7 +26,8 @@
   <html>
     <brandlogo url="https://yoshiwarabooks.org/" source="Core-Math-Cover.png" /> 
 <!--    <index-page ref="preface"/>-->
-    <css theme="denver" color-meta="#ffcccc" palette="primaries" color-fact="#009999" color-do="#9966ff" color-main="#006699"/> 
+    <!--<css theme="denver" color-meta="#ffcccc" palette="primaries" color-fact="#009999" color-do="#9966ff" color-main="#006699"/>--> 
+    <css theme="denver" palette="primaries" color-do="#8c5ac8"/>
 <!--    <css style="oscarlevin"/>-->
     <knowl remark="no" example="no" example-solution="no" proof="no" exercise-inline="no"/>
          <video privacy="yes"/>

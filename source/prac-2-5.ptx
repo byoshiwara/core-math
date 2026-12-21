@@ -3,7 +3,7 @@
 <exercises xml:id="prac-2-5" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 2.5</title>
 
-<exercisegroup><introduction><p>For Problelms 1-4, fill in the table, and answer the questions.</p></introduction>
+<exercisegroup><title>Equations</title><introduction><p>For Problems 1-4, fill in the table, and answer the questions.</p></introduction>
 
 <exercise number="1"><statement><p>Rachel is eight years older than Simone.</p>
 <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -140,7 +140,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4"><introduction><p>For Problems 5-12,</p>
+<exercisegroup cols="4"><title>Find an Equation</title><introduction><p>For Problems 5-12,</p>
 <p><ol marker="a.">
   <li><p>Describe the relationship between the variables.</p></li>
   <li><p>Write an equation that expresses the second variable in terms of the first variable.</p></li>
@@ -339,7 +339,7 @@
 </tabular></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 13-14, choose the equation that best describes each situation. In each case, <m>p</m> represents the unknown quantity.</p>
+<exercisegroup><title>Choose the Equation</title><introduction><p>For Problems 13-14, choose the equation that best describes each situation. In each case, <m>p</m> represents the unknown quantity.</p>
   <assemblage><p><m>~~~~~p+8 = 40~~~~~~~~p-8 = 40~~~~~~~~8p=40</m></p></assemblage></introduction>
 
 <exercise number="13"><statement><p><ol marker="a.">
@@ -363,7 +363,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 15-16, choose the equation that best describes each situation. In each case, <m>b</m> represents the unknown quantity.</p>
+<exercisegroup><title>Choose the Equation</title><introduction><p>For Problems 15-16, choose the equation that best describes each situation. In each case, <m>b</m> represents the unknown quantity.</p>
   <assemblage><p><m>~~~~~b - 18 = 10~~~~~~~~18 - b = 10</m></p></assemblage></introduction>
 
 <exercise number="15"><statement><p><ol marker="a.">
@@ -384,7 +384,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 17-18, choose the equation that best describes each situation. In each case, <m>t</m> represents the unknown quantity.</p>
+<exercisegroup><title>Choose the Equation</title><introduction><p>For Problems 17-18, choose the equation that best describes each situation. In each case, <m>t</m> represents the unknown quantity.</p>
   <assemblage><p><m>~~~~~16t = 80~~~~~~~~\dfrac{t}{16} = 80</m></p></assemblage></introduction>
 
 <exercise number="17"><statement><p><ol marker="a.">
@@ -402,7 +402,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 19-20, choose the equation that best describes each situation. In each case, <m>n</m> represents the unknown quantity.</p>
+<exercisegroup><title>Choose the Equation</title><introduction><p>For Problems 19-20, choose the equation that best describes each situation. In each case, <m>n</m> represents the unknown quantity.</p>
   <assemblage><p><md><mrow>~~~~~n + 5 = 30~~~~~~~~n - 5 = 30</mrow>
                       <mrow>~~~~~5n = 30~~~~~~~~\dfrac{n}{5} = 30</mrow></md></p></assemblage></introduction>
 
@@ -443,7 +443,7 @@
 
 <exercise number="26"><statement><p>Name the opposite operation for each of the four arithmetic operations.</p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 27-28, which are equations? Explain why or why not.</p></introduction>
+<exercisegroup><title>Is It an Equation?</title><introduction><p>For Problems 27-28, which are equations? Explain why or why not.</p></introduction>
 
 <exercise number="27"><statement><p><ol marker="a." cols="2">
   <li><p><m>8 + 6 = 14</m></p></li>  
@@ -461,7 +461,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 29-34, decide whether the given value is a solution of the equation.</p></introduction>
+<exercisegroup cols="2"><title>Solutions</title><introduction><p>For Problems 29-34, decide whether the given value is a solution of the equation.</p></introduction>
 
 <exercise number="29"><statement><p><m>x + 19 = 36;~~~~~~x=17</m></p></statement>
 <answer><p>Yes</p></answer></exercise>
@@ -603,7 +603,7 @@
     </tabular></p></li>
   </ol></p></statement></exercise>
 
-<exercisegroup cols="2"><introduction><p>For Problems 39-60, solve the equation. Check your solution.</p></introduction>
+<exercisegroup cols="2"><title>Solving Equations</title><introduction><p>For Problems 39-60, solve the equation. Check your solution.</p></introduction>
 
 <exercise number="39"><statement><p><m>b + 8 = 15</m></p></statement>
 <answer><p>7</p></answer></exercise>

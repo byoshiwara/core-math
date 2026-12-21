@@ -22,7 +22,7 @@
   <li><p>Make a line graph that gives the same information.</p></li>
   <li><p>Describe the over-all trend in late departures over the time period 1995 to 2000.</p></li>
 </ol></p>
-<sidebyside widths="45% 45%"><image source="exm5-5-1a.png"><description>bar graph</description></image><image source="exm5-5-1b.png"><description>line graph</description></image></sidebyside>
+<sidebyside widths="45% 45%"><image source="exm5-5-1a.png"><description>bar graph of late flights</description></image><image source="exm5-5-1b.png"><description>line graph of late flights</description></image></sidebyside>
 </statement>
 
 <solution><p><ol marker="a.">  
@@ -34,17 +34,17 @@
   <li><p>Make a line graph that gives the same information.</p></li>
   <li><p>In which year was there a decline in canceled flights?</p></li>
 </ol></p>
-        <image source="exer5-5-1.png" width="90%"><description>bar graph</description></image>
+        <image source="exer5-5-1.png" width="90%"><description>bar graph of canceled flights</description></image>
 </statement>
 
 <answer><p><ol marker = "a.">
-  <li><p><image width="45%" source="exer-5-5-1.png"><description>line graph</description></image></p></li>
+  <li><p><image width="45%" source="exer-5-5-1.png"><description>line graph of canceled flights</description></image></p></li>
   <li><p>1997</p></li></ol></p></answer></exercise>
 
 <p>We often use line graphs to illustrate trends in data over time.</p>
 
 <example><statement><p>The graph shows the annual fees for attending the University of California and the California State Universities from 1984 to 1994.</p>
-      <image source="exm5-5-2.png" width="60%"><description>line graph</description></image>
+      <image source="exm5-5-2.png" width="60%"><description>line graph of university fees</description></image>
 <p><ol marker="a.">
   <li><p>What was the annual fee at the University of California in 1985?</p></li>
   <li><p>When did the annual fee at Cal State first reach $1000?</p></li>
@@ -60,7 +60,7 @@
 </ol></p></solution></example>
 
 <exercise><statement><p>The bar graph shows the total annual U.S. sales of motorboats and sailboats over the decade from 1991 to 2000.</p>
-  <image source="exer5-5-2.png" width="95%"><description>bar graph</description></image>
+  <image source="exer5-5-2.png" width="95%"><description>bar graph of boat sales</description></image>
 <p><ol marker="a.">
   <li><p>Use the grid to convert the bar graph into a line graph.</p></li> 
   <li><p>How much did annual sales increase over the decade?</p></li>
@@ -69,7 +69,7 @@
 </ol></p></statement>
 
 <answer><p><ol marker="a.">
-  <li><p><image source="exer-5-5-2.png" width="55%"><description>line graph</description></image></p></li> 
+  <li><p><image source="exer-5-5-2.png" width="55%"><description>line graph of boat sales</description></image></p></li> 
   <li><p>About 14.5 billion dollars</p></li>
   <li><p>1992, 1998, and 1999</p></li>
   <li><p>1995</p></li>
@@ -109,10 +109,10 @@
       <md><mrow>\blert{\text{Value of}~K \rightarrow~ \text{add 4} \rightarrow~ \text{Value of}~P}</mrow></md></p></li>
   <li><sidebyside widths="45% 55%" valigns="middle middle"><stack><p>On the grid, we label the horizontal direction with values of the input variable, and we label the vertical direction with values of the output variable.</p>
       <p>For each pair of input/output values, we place a dot, or point, on the grid. For example, the point for <m>K=9,~ 9=13</m>  is labeled on the grid below left.</p></stack>
-      <image source="exm5-5-3a.png"><description>grid</description></image></sidebyside>
+      <image source="exm5-5-3a.png"><description>grid 16x16</description></image></sidebyside>
   <p>For each pair of input/output values, we place a dot, or point, on the grid. For example, the point for <m>K=9,~ 9=13</m>  is labeled on the grid below left.</p>   
   <p>Finally, we connect the points with a smooth curve, as shown below right.  In this case, the curve is actually a straight line.</p> 
-    <sidebyside widths="48% 48%"><image source="exm5-5-3b.png"><description>points on grid</description></image><image source="exm5-5-3c.png"><description>line graph</description></image></sidebyside></li>
+    <sidebyside widths="48% 48%"><image source="exm5-5-3b.png"><description>points (0,4), (2,6), (5,9), and (9,13) on grid</description></image><image source="exm5-5-3c.png"><description>line through points on grid</description></image></sidebyside></li>
   </ol></p></solution></example>
 
   <assemblage><title>How to Plot Points</title>
@@ -138,7 +138,7 @@
             <cell>300</cell></row>
         </tabular></li>
   <li><p>Connect the points with a straight line. Extend your line to the edges of the grid.</p>
-        <image source="exer5-5-3.png" width="60%"><description>grid</description></image></li>
+        <image source="exer5-5-3.png" width="60%"><description>grid 0 t0 50 by 0 to 1000</description></image></li>
 </ol></p></statement>
 
 <answer>
@@ -195,7 +195,7 @@
             <cell></cell></row>
         </tabular></li>
     <li><p>Plot the points from the table, and connect them with a straight line. Extend your line to the edges of the grid.</p></li></ol></p>
-          <image source="act5-5-1-1.png" width="70%"><description>grid</description></image></li>
+          <image source="act5-5-1-1.png" width="70%"><description>grid 0 to 1300 by 0 to 1300</description></image></li>
 
   <li><p>The cost of a pane of glass depends upon its area. The area of a square pane of glass is given by <m>A = s^2</m>,  where <m>s</m> is the length of one side of the square, in feet, and <m>A</m> is the area of the square, in square feet. <ol marker="a.">
       <li><p>Fill in the table for the given values of <m>s</m>.</p>
@@ -218,10 +218,10 @@
             <cell><m>\hphantom{000}</m></cell></row>
         </tabular></li>
     <li><p>Plot the points from the table, and connect them with a smooth curve. Extend your curve to the edges of the grid.</p></li></ol></p>
-        <image source="act5-5-1-1.png" width="70%"><description>grid</description></image></li></ol></p>
+        <image source="act5-5-1-2.png" width="65%"><description>grid 0 to 6 by 0 to 30</description></image></li></ol></p>
 </activity>
 
-<note><p>Look back at the graphs in Activity 5.5.1, and notice the scales on the axes. We should choose scales to fit the values of the variables.<ul>
+<note><p>Look back at the graphs in Activity 5.5.7, and notice the scales on the axes. We should choose scales to fit the values of the variables.<ul>
   <li><p>In Problem 1, the total number of calories was 1200, so we scaled each axis by 100's from 0 to 1200.</p></li>
   <li><p>In Problem 2, the values of <m>s</m> went for 0 to 5, while the values of <m>A</m> went from 0 to 25.  We scaled each axis to include those values.</p></li>
 </ul></p></note>
@@ -260,12 +260,12 @@
         </tabular></li>
   <li><p>Write an equation for the length of the rectangle in terms of its width.</p></li>
 </ol></p>
-    <image source="exm5-5-4-1.png"><description>graph</description></image></sidebyside>
+    <image source="exm5-5-4-1.png"><description>graph of l=24/w</description></image></sidebyside>
 </statement>
 
 <solution><p> <ol marker="a.">
     <li><p>We find the point on the graph whose <m>w</m>-value is 12. The <m>l</m>-value of that point is 2, so the length of the rectangle is 2 inches.</p>
-          <image source="exm5-5-4-2.png" width="55%"><description>graph</description></image></li>  
+          <image source="exm5-5-4-2.png" width="50%"><description>graph of l=24/w with point (12,2)</description></image></li>  
     <li><p>Just as we did in part (a), we find points on the graph with the given <m>w</m>-values, then read the <m>l</m>-value of each point on the vertical scale. Here is the completed table.</p>
         <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
         <row bottom="minor">
@@ -286,7 +286,7 @@
         </ol></p>
 </solution></example>
 
-<exercise><statement><p>Refer to your graph of <m>A=s^2</m> in Problem 2 of Activity 5.5.1.</p><p><ol marker="a.">
+<exercise><statement><p>Refer to your graph of <m>A=s^2</m> in Problem 2 of Activity 5.5.7.</p><p><ol marker="a.">
   <li><p>Use the graph to answer the question:  You would like a square skylight to have an area of 20 square feet.  How long should the sides be?</p>
     <p>(Hint:  Find the point on the graph with <m>A=20</m>.  What is the value of <m>s</m> at that point? You will have to estimate your answer.)</p></li>
   <li><p>Now verify your answer by solving an equation.  (Hint:  What is the opposite operation for squaring?)</p></li>
@@ -304,7 +304,7 @@
 where <m>d</m> is the length of the skid marks, in feet.</p>
 <ol>
 <li><p>Complete the table of values.</p>  
-    <p>Hint:   Follow theorder of operations:  take the square root of <m>d</m>, then multiply the result by 4.9.  Round your answers to the nearest whole number.</p>
+    <p>Hint:   Follow the order of operations:  take the square root of <m>d</m>, then multiply the result by 4.9.  Round your answers to the nearest whole number.</p>
         <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
         <row bottom="minor">
             <cell><m>d</m></cell>
@@ -326,7 +326,7 @@ where <m>d</m> is the length of the skid marks, in feet.</p>
             <cell><m>\hphantom{000}</m></cell></row>
         </tabular></li>
 <li><p>Plot the points from your table, and connect them with a smooth curve.</p>
-      <image source="act5-5-2.png" width="65%"><description>grid</description></image></li>
+      <image source="act5-5-2.png" width="65%"><description>grid 0 to 900 by 0 to 150</description></image></li>
 
 <li><p>If a car leaves skid marks 800 feet long, how fast was it going when it braked?</p>  
 

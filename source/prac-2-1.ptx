@@ -3,7 +3,7 @@
 <exercises xml:id="prac-2-1" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 2.1</title>
 
-<exercisegroup cols="4">
+<exercisegroup cols="4"><title>Decimal Fraction to Common Fraction</title>
 <introduction><p>  For Problems 1-8,<ol marker="a.">
   <li><p>Write the decimal fraction as a common fraction.</p></li> 
   <li><p>Write the name of the fraction in words.</p></li></ol></p></introduction>
@@ -41,7 +41,7 @@
 <exercise number="8"><statement><p><m>0.0006</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4">
+<exercisegroup cols="4"><title>More Decimal Fractions</title>
 <introduction><p>  For Problems 9-16,<ol marker="a.">
   <li><p>Write the decimal fraction as a common fraction.</p></li> 
   <li><p>Write the name of the fraction in words.</p></li></ol></p></introduction>
@@ -79,7 +79,7 @@
 <exercise number="16"><statement><p><m>0.800</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4">
+<exercisegroup cols="4"><title>Flats and Sticks</title>
 <introduction><p>For Problems 17-24,<ol marker="a.">
   <li><p>Represent the fraction with flats, sticks, and cubes.</p></li> 
   <li><p>Write the fraction as a sum of tenths, hundredths, and thousandths.</p></li></ol></p></introduction>
@@ -117,7 +117,7 @@
 <exercise number="24"><statement><p><m>0.020</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2">
+<exercisegroup cols="2"><title>Fractions on Grids</title>
 <introduction><p>In Problems 25-28,  each 10 by 10 grid represents one whole. Shade the fraction of the grid.</p></introduction>
 
 <exercise number="25"><statement><p><ol marker="a.">
@@ -167,7 +167,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4">
+<exercisegroup cols="4"><title>Rounding</title>
 <introduction><p>For Problems 29-36, round the fraction to hundredths and plot the result on the number line.</p>
     <image source="zerotoone.png" width="80%"><description>number line</description></image>
 </introduction>
@@ -195,7 +195,7 @@
 <exercise number="36"><statement><p><m>0.0097</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup>
+<exercisegroup><title>Smallest to Largest</title>
 <introduction><p>For Problems 37-40,<ol marker="a.">
   <li><p>Write the fractions in order from smallest to largest.</p></li> 
   <li><p>Label the number line with appropriate values and plot the fractions.</p></li></ol></p></introduction>
@@ -219,7 +219,7 @@
     <image source="nonumbline.png" width="80%"><description>number line</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup>
+<exercisegroup><title>Tenths, Hundredths, Thousandths</title>
 <introduction><p>For Problems 41-42, complete the table with equivalent expressions, as shown in the example below.</p>
 
 <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -319,7 +319,7 @@
     </tabular></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4">
+<exercisegroup cols="4"><title>Decimal Form</title>
 <introduction><p>For Problems 43-50, write the decimal form of each fraction, rounded to hundredths if necessary. Is this decimal form exactly equal to the fraction, or an approximation?</p></introduction> 
 
 <exercise number="43"><statement><p><m>\dfrac{13}{20}</m></p></statement>
@@ -343,7 +343,7 @@
 <exercise number="50"><statement><p><m>\dfrac{3}{11}</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="4">
+<exercisegroup cols="4"><title>Common Fractions</title>
 <introduction><p>For Problems 51-58, replace the decimal fraction with one of the familiar common fractions from <xref ref="actdecequiv"/>, so that you can say: "This number is approximately equal to <m><fillin></fillin></m>."</p></introduction> 
 
 <exercise number="51"><statement><p><m>2.8025</m></p></statement>
@@ -367,7 +367,7 @@
 <exercise number="58"><statement><p><m>5.498</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup>
+<exercisegroup><title>Place Value</title>
 <introduction><p>For Problems 59-62, use only your knowledge of place value and the result of the calculation shown to find the products.</p></introduction>
 
 <exercise number="59"><statement><p><m>24 \times 65 = 1560</m></p>

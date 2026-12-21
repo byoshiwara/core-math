@@ -70,7 +70,7 @@ We might naturally read this expression as "8 subtract <m>2x</m>," but we can al
     <md><mrow>\dfrac{-2x}{\blert{-2}} \amp = \dfrac{-14}{\blert{-2}} ~~~~~~~~\blert{\text{Divide both sides by}~-2.}</mrow>
         <mrow>x \amp = 7</mrow></md></p>
 <p>The solution is 7.
-    <md><mrow> \text{Check:} ~~~~ 8-2(\alert{7}) \amp = -6 ?</mrow>
+    <md><mrow> \text{Check:} ~~~~ 8-2(\blert{7}) \amp = -6 ?</mrow>
           <mrow> 8 - 14 \amp = -6 ~~~~\blert{\text{True}}</mrow></md>
 The solution checks.</p></solution></example>
 
@@ -233,7 +233,7 @@ The solution checks.</p></solution></example>
 <p>We used a number line to keep track of operations on signed numbers. To display the values of two variables we need two number lines. We draw a second number line perpendicular to the first one, as shown below. The values on this second number line increase from bottom to top, and the two lines intersect at the zero points of each.</p> 
 
 <sidebyside widths="51% 40%" valigns="middle middle"><p>The horizontal number line is called the <term><m>x</m>-axis</term>, and the vertical number line is the <term><m>y</m>-axis</term>. The point where the two axes intersect is called the <term>origin</term>. The two axes divide the plane into four regions called <term>quadrants</term>, which are numbered 1 through 4 counter-clockwise around the origin. </p>
-    <image source="cartesian.png"></image></sidebyside>
+    <image source="cartesian.png"><description>Cartesian coordinate system</description></image></sidebyside>
 
 <p>This system for locating points in the plane was inspired by the French philosopher and mathematician Rene Descartes, who lived in the seventeenth century. It is called a <term>Cartesian coordinate system</term> in his honor.</p>
 </subsection>
@@ -271,7 +271,7 @@ The solution checks.</p></solution></example>
 
 <sidebyside widths="51% 40%" valigns="middle middle"><stack><p>The first pair of values is <m>x=2</m> and <m>y=6</m>,  which we write as <m>(2, 6)</m>.  We call the numbers 2 and 6 the <term>coordinates</term> of the point;  2 is the <term><m>x</m>-coordinate</term> and 6 is the <term><m>y</m>-coordinate</term>. The coordinates of a point describe its location in the plane.</p>
 
-<p>To plot the point <m>(2, 6)</m> we first find 2 on the <m>x</m>-axis (to the right of the origin), and from there move 6 units directly up, as shown at right.</p></stack><image source="coords1.png"></image></sidebyside>  
+<p>To plot the point <m>(2, 6)</m> we first find 2 on the <m>x</m>-axis (to the right of the origin), and from there move 6 units directly up, as shown at right.</p></stack><image source="coords1.png"><description>coordinate system with point (2,6)</description></image></sidebyside>  
 
 <p>The expression (2, 6) is called an <term>ordered pair</term>, because the order of the numbers is important. The first number in the pair is always the value of the input variable, and the second number is the value of the output variable.</p>    
 
@@ -286,19 +286,19 @@ The solution checks.</p></solution></example>
 <example><statement><p>Plot the points <m>(-3,4)</m> and <m>(-5,-1)</m>.</p></statement>
 
 <solution><p>To plot <m>(-3, 4)</m>, we move 3 units to the left of the origin, then 4 units up. This point lies in the second quadrant. To plot <m>(-5, -1)</m>, we move 5 units to the left, then 1 unit down into the third quadrant.  Both points are shown below.</p>
-        <image source="coords2.png" width="85%"></image></solution></example>
+        <image source="coords2.png" width="85%"><description>coordinate system with points (-3,4) and (-5,-1)</description></image></solution></example>
 
 <exercise><statement><sidebyside widths="40% 35%" valigns="middle middle" margins="15% 10%"><p>Plot the point <m>(4,-3).</m></p>
-    <image source="coords3.png" ></image></sidebyside></statement>
+    <image source="coords3.png" ><description>6x6 grid</description></image></sidebyside></statement>
 
-<answer><image source="exer-7-4-3.png" width="40%"></image></answer></exercise>
+<answer><image source="exer-7-4-3.png" width="40%"><description>coordinate system with point (4,-3)</description></image></answer></exercise>
 
 <note><p>The signs of the coordinates determine in which of the four quadrants the point will appear.  If one (or both) of its coordinates is zero, the point lies on one of the two axes.</p></note> 
 
 <example><statement><p>Plot the points <m>(0,-2)</m> and <m>(-3,0)</m>.</p></statement>
 
 <solution><sidebyside widths="40% 40%" valigns="middle middle"><p>If the <m>x</m>-coordinate is 0, the point lies on the <m>y</m>-axis, like the point <m>(0,-2)</m> shown at right. If the <m>y</m>-coordinate is 0, the point lies on the <m>x</m>-axis, like the point <m>(-3,0)</m>.</p> 
-    <image source="coords4.png"></image></sidebyside></solution></example>
+    <image source="coords4.png"><description>coordinate system with points (0,-2) and (-3,0)</description></image></sidebyside></solution></example>
 
 <exercise><statement><sidebyside widths="50% 45%"><p>Plot the following points on the grid.<ol marker="a." cols="2">
   <li><m>(-6,2)</m></li>
@@ -310,7 +310,7 @@ The solution checks.</p></solution></example>
 </ol></p>
     <image source="grid10by10.png"></image></sidebyside></statement>
 
-<answer><image source="exer-7-4-4.png" width="60%"></image></answer></exercise>
+<answer><image source="exer-7-4-4.png" width="60%"><description>10x10 grid with six points</description></image></answer></exercise>
 </subsection>
 
 <subsection><title>Graphing Lines</title>
@@ -376,42 +376,42 @@ where <m>a</m> and <m>b</m> are constants, is a <term>linear equation</term>. It
             <cell>Ordered Pair</cell></row>
         <row bottom="minor">
             <cell><m>-3</m></cell>
-            <cell><m>y = -2(\alert{-3}) + 6 = 12</m></cell>
+            <cell><m>y = -2(\blert{-3}) + 6 = 12</m></cell>
             <cell><m>12</m></cell>
             <cell><m>(-3,12)</m></cell></row>
         <row bottom="minor">
             <cell><m>-2</m></cell>
-            <cell><m>y = -2(\alert{-2}) + 6 = 10</m></cell>
+            <cell><m>y = -2(\blert{-2}) + 6 = 10</m></cell>
             <cell><m>10</m></cell>
             <cell><m>(-2,10)</m></cell></row>
         <row bottom="minor">
             <cell><m>-1</m></cell>
-            <cell><m>y = -2(\alert{-1}) + 6 = 8</m></cell>
+            <cell><m>y = -2(\blert{-1}) + 6 = 8</m></cell>
             <cell><m>8</m></cell>
             <cell><m>(-1,8)</m></cell></row>
         <row bottom="minor">
             <cell><m>0</m></cell>
-            <cell><m>y = -2(\alert{0}) + 6 = 6</m></cell>
+            <cell><m>y = -2(\blert{0}) + 6 = 6</m></cell>
             <cell><m>6</m></cell>
             <cell><m>(0,6)</m></cell></row>
         <row bottom="minor">
             <cell><m>1</m></cell>
-            <cell><m>y = -2(\alert{1}) + 6 = 4</m></cell>
+            <cell><m>y = -2(\blert{1}) + 6 = 4</m></cell>
             <cell><m>4</m></cell>
             <cell><m>(1,4)</m></cell></row>
         <row bottom="minor">
             <cell><m>2</m></cell>
-            <cell><m>y = -2(\alert{2}) + 6 = 2</m></cell>
+            <cell><m>y = -2(\blert{2}) + 6 = 2</m></cell>
             <cell><m>12</m></cell>
             <cell><m>(2,2)</m></cell></row>
         <row bottom="minor">
             <cell><m>3</m></cell>
-            <cell><m>y = -2(\alert{3}) + 6 = 0</m></cell>
+            <cell><m>y = -2(\blert{3}) + 6 = 0</m></cell>
             <cell><m>0</m></cell>
             <cell><m>(3,0)</m></cell></row>
         <row bottom="minor">
             <cell><m>4</m></cell>
-            <cell><m>y = -2(\alert{4}) + 6 = -2</m></cell>
+            <cell><m>y = -2(\blert{4}) + 6 = -2</m></cell>
             <cell><m>-2</m></cell>
             <cell><m>(4,-2)</m></cell></row>
         <row bottom="minor">
@@ -430,7 +430,7 @@ where <m>a</m> and <m>b</m> are constants, is a <term>linear equation</term>. It
 
   <p><m>\blert{\text{Step 3} ~~}</m>Then we plot each of the points in the table and connect them with a smooth curve.</p>  
   <p>You should find that all of the points lie on a straight line, as shown in the figure.</p></stack>
-    <image source="exmgraphline.png"></image></sidebyside>
+    <image source="exmgraphline.png"><description> graph of y=-2x+6</description></image></sidebyside>
 </solution></example>
 
 <note><p>If we choose more <m>x</m>-values and plot more points, we will find that the line extends forever in either direction. To indicate this we draw an arrow head at each end of the line, as shown in the figure.</p></note>
@@ -462,9 +462,9 @@ where <m>a</m> and <m>b</m> are constants, is a <term>linear equation</term>. It
 
   <p><m>\blert{\text{Step 3} ~~}</m> Plot the points from the table and connect them with a straight line.</p></stack>
 
-    <image source="exergrid.png"></image></sidebyside></statement>
+    <image source="exergrid.png"><description>grid -12 to 4 by -2 to 6</description> </image></sidebyside></statement>
 
-    <answer><image source="exer-7-4-5.png" width="30%"></image></answer></exercise>
+    <answer><image source="exer-7-4-5.png" width="30%"><description>graph of y=3x-9</description></image></answer></exercise>
 
 <activity><title>Graphing Lines</title>
 
@@ -492,7 +492,7 @@ where <m>a</m> and <m>b</m> are constants, is a <term>linear equation</term>. It
 
   <p><m>\blert{\text{Step 3} ~~}</m> Plot the points from the table and connect them with a straight line. Extend your line to the edges of the grid.</p></stack>
 
-    <image source="act-7-4-1grid.png"></image></sidebyside>  
+    <image source="act-7-4-1grid.png"><description>grid -4 to 2 by -4 to 8</description></image></sidebyside>  
 
     <p>If the coefficient of <m>x</m> is a fraction, we can simplify the calculations by choosing <m>x</m>-values with the fraction in mind.</p></li>
 
@@ -516,7 +516,7 @@ where <m>a</m> and <m>b</m> are constants, is a <term>linear equation</term>. It
 
   <p><m>\blert{\text{Step 3} ~~}</m> Plot the points from the table and connect them with a straight line. Extend your line to the edges of the grid.</p></stack>
 
-    <image source="act-7-4-2grid.png"></image></sidebyside></li>
+    <image source="act-7-4-2grid.png"><description>grid -5 to 5 by -6 to 4</description></image></sidebyside></li>
   </ol></p></activity>   
 </subsection>
 
@@ -546,7 +546,7 @@ where <m>a</m> and <m>b</m> are constants, is a <term>linear equation</term>. It
         <row><cell><m>20</m></cell>
             <cell><m>4000</m></cell></row>
         </tabular>
-            <image source="applin.png"></image></sidebyside></li>
+            <image source="applin.png"><description>graph of y=6000-100x</description></image></sidebyside></li>
 
   <li><p>Byron has paid off his debt when the amount he still owes his uncle is $0, or when <m>y=0</m>. On the graph, the point with <m>y</m>-coordinate 0 has <m>x</m>-coordinate 60. Thus, it will take Byron 60 months, or 5 years, to repay his uncle.</p></li>
 </ol></p></solution></example>
@@ -570,7 +570,7 @@ where <m>a</m> and <m>b</m> are constants, is a <term>linear equation</term>. It
         <row><cell><m>\hphantom{000}</m></cell>
             <cell><m>\hphantom{000}</m></cell></row>
         </tabular>
-            <image source="Chloe.png"></image></sidebyside></li>
+            <image source="Chloe.png"><description>grid 0 to 30 by 0 to 60</description></image></sidebyside></li>
   <li><p>Chloe's orders more coffee when they have 8 pounds left in the container. Use your graph to find out how long that will take.</p></li>
   <li><p>Write and solve an equation to verify your answer to part (c).</p></li>
 </ol></p></statement>

@@ -1,7 +1,7 @@
 <exercises xml:id="prac-5-3" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 5.3</title>
 
-<exercisegroup><introduction><p>For Problems 1-12,<ol marker="a.">
+<exercisegroup><title>Equations</title><introduction><p>For Problems 1-12,<ol marker="a.">
   <li><p>Choose the appropriate formula and write an equation.</p></li>
   <li><p>Solve the equation and answer the question.</p></li>
 </ol></p></introduction>
@@ -57,7 +57,7 @@
     <image source="falcon.png" width="40%"><description>falcon</description></image></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 13-20, write an equation. Let <m>n</m> stand for the unknown number.</p></introduction>
+<exercisegroup><title>Writing Equations</title><introduction><p>For Problems 13-20, write an equation. Let <m>n</m> stand for the unknown number.</p></introduction>
 
 <exercise number="13"><statement><p>The product of a number and 6 is 162. What is the number?</p></statement>
 <answer><m>6n = 162</m></answer></exercise>
@@ -80,7 +80,7 @@
 <exercise number="20"><statement><p>Eighteen is the difference of a number and 7.1. What is the number?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 21-26, follow the steps to write an equation and solve the problem. (Remember:  writing the equation is the important part!)</p></introduction>
+<exercisegroup><title>Problem Solving</title><introduction><p>For Problems 21-26, follow the steps to write an equation and solve the problem. (Remember:  writing the equation is the important part!)</p></introduction>
 
 <exercise number="21"><statement><p>Lupe spent $24.50 at the Craft Fair. She now has $39.75 left.  How much did she have before the Craft Fair?<ol marker="a.">
   <li><p>What are we asked to find?  Choose a variable to represent it.</p></li>
@@ -93,7 +93,6 @@
     <li><m>m-24.50 = 39.75</m></li>
     <li><p>$64.75</p></li>
   </ol></p></answer></exercise>
-
 
 <exercise number="22"><statement><p>The sale price on a washing machine is $29.80 less than the regular price. The sale price is $258.35  What is the regular price?<ol marker="a.">
   <li><p>What are we asked to find?  Choose a variable to represent it.</p></li>
@@ -137,7 +136,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 27-36,<ol marker="a.">
+<exercisegroup><title>Equations for Problems</title><introduction><p>For Problems 27-36,<ol marker="a.">
   <li><p>Identify the unknown quantity and choose a variable to represent it.</p></li>
   <li><p>Write an eqution to model the problem. </p></li>
 </ol></p></introduction>
@@ -183,7 +182,7 @@
 <exercise number="36"><statement><p>Latrisha invested $6500 in a certificate of deposit for one year, and earned $308.75 interest.  What rate of interest did the certificate earn?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 37-46, use the appropriate formula to write an equation relating two variables.</p></introduction>
+<exercisegroup><title>Formulas</title><introduction><p>For Problems 37-46, use the appropriate formula to write an equation relating two variables.</p></introduction>
 
 <exercise number="37"><statement><p>The distance traveled in <m>t</m> hours by a small plane flying at 150 miles per hour.</p>
     <image source="plane.png" width="50%"><description>plane</description></image></statement>
@@ -212,7 +211,7 @@
 <exercise number="46"><statement><p>Errol has saved $1200 for his vacation.  If he goes on vacation for <m>d</m> days, write an equation for the average amount he can spend each day.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 47-54,<ol marker="a.">
+<exercisegroup><title>Two Variables</title><introduction><p>For Problems 47-54,<ol marker="a.">
   <li><p>Identify two unknown quantities and choose variables to represent them. Specify precisely what your variables represent.</p></li>
   <li><p>Write an eqution relating the variables.</p></li>
 </ol></p></introduction>
@@ -250,7 +249,7 @@
 <exercise number="54"><statement><p>Many birds eat half their body weight every day.</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 55-58,<ol marker="a.">
+<exercisegroup cols="2"><title>Find the Pattern</title><introduction><p>For Problems 55-58,<ol marker="a.">
   <li><p>Look for a pattern relating the numbers in the second column of the table to the numbers in the first column. </p></li>
   <li><p>Write an equation relating the variables, and fill in the rest of the table.</p></li>
 </ol></p></introduction>

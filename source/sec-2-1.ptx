@@ -143,10 +143,10 @@
 In the same way, 4 and 40 and 400 are very different numbers.</p></note>
 
 <p>Here is a way to think of decimal fractions. Imagine that the 10 by 10 by 10 block shown below represents one whole.
-    <image source="block.png" width="60%"><description>cube</description></image></p>
+    <image source="block.png" width="60%"><description>cube 10x10x10</description></image></p>
 
 <p>Then one horizontal slice of the block (a "flat") represents one tenth of one whole. One row of the flat (a "stick") represents one hundredth, and one small cube represents one thousandth.</p>
-    <image source="flatsandsticks.png" width="80%"><description>flats and sticks</description></image>
+    <image source="flatsandsticks.png" width="80%"><description>flats and sticks in 10s</description></image>
 
 <p>There are ten flats in a whole, ten sticks in a flat, and ten cubes in a stick. Or, in other words, a flat is one tenth of a whole, a stick is one tenth of a flat, and a cube is one tenth of a stick.</p>  
 
@@ -162,12 +162,12 @@ In the same way, 4 and 40 and 400 are very different numbers.</p></note>
       <mrow>\text{two-tenths} \amp + \text{five-hundredths + three-thousandths}</mrow></md>
 
 Here is the picture of the fraction.</p>
-    <image source="dec-253.png" width="70%"><description>0.253</description></image>
+    <image source="dec-253.png" width="70%"><description>0.253 in flats and sticks</description></image>
 
 <p>You can check that there are 253 small cubes (thousandths) total.</p></solution></example>
 
 <exercise><statement><p>What decimal fraction does this picture represent?
-    <image source="dec-636.png" width="70%"><description>0.636</description></image></p></statement>
+    <image source="dec-636.png" width="70%"><description>0.636 in flats and sticks</description></image></p></statement>
 
 <answer><p>0.636</p></answer></exercise>
 
@@ -177,7 +177,7 @@ Here is the picture of the fraction.</p>
 
 <sidebyside widths="65% 25%"><p><stack><p>A study published in the "Journal of the American Medical Association" found that "calculation and decimal point errors accounted for approximately 15% of all prescribing errors in a tertiary care teaching hospital" and "for almost 70% of all detected medication prescribing errors among children."</p>
 <p>Everyone should understand how decimal fractions represent portions of a whole.</p></stack></p>
-    <image source="pills.png"><description>pills</description></image></sidebyside>
+    <image source="pills.png"><description>pills and medicine</description></image></sidebyside>
 
 <example><statement><p>Write these decimal fractions in order of size, from smallest to largest.
 
@@ -196,7 +196,7 @@ It might be helpful to picture each fraction using blocks, as demonstrated in Ex
 
   <md><mrow>~~~~0.058,~~~~~~0.325,~~~~~~0.36,~~~~~~0.04</mrow></md>
 Here are the four fractions shown on a number line.</p>
-    <image source="decorder.png" width="90%"><description>ruler</description></image>
+    <image source="decorder.png" width="90%"><description>number line with 0.4, 0.36, 0.325, and 0.058 marked</description></image>
 </solution></example>
 
 <note><p> Do not make the <m>\alert{\text{ERROR}}</m> of thinking that 0.325 is larger than 0.36 because 325 is larger than 36! Remember to compare decimal fractions one decimal place at a time:  tenths, then hundredths, etc.</p></note>
@@ -224,7 +224,7 @@ Here are the four fractions shown on a number line.</p>
   \end{tikzpicture}]]>
   </latex-image></image>
   <answer>
-  <image xml:id="zerotoone-with-decimals" width="80%" margins="0% 20%"><description>From 0 to 1 by hundredths</description><latex-image>
+  <image xml:id="zerotoone-with-decimals" width="80%" margins="0% 20%"><description>From 0 to 1 by hundredths with 0.68, 0.8, 0.92, and 0.608 marked</description><latex-image>
     <![CDATA[
     \begin{tikzpicture} [scale=1]
     \draw[black,thick] (0,0)--(10,0);
@@ -248,10 +248,10 @@ Here are the four fractions shown on a number line.</p>
   </latex-image></image>
   </answer></statement></exercise>
 
-<note><p> Another common <m>\alert{\text{ERROR}}</m> is to think that 0.058 is larger than 0.4, because "zero doesn't count." But in this case the zero tells us that
-  <md><mrow>0.\alert{0}58~~~~~~\text{has}~~~~~~\alert{0}~\text{tenths}</mrow></md>
+<note><p> Another common <m>\blert{\text{ERROR}}</m> is to think that 0.058 is larger than 0.4, because "zero doesn't count." But in this case the zero tells us that
+    <md><mrow>0.\blert{0}58~~~~~~\text{has}~~~~~~\blert{0}~\text{tenths}</mrow></md>
   while
-  <md><mrow>0.\alert{4}~~~~~~\text{has}~~~~~~\alert{4}~\text{tenths}</mrow></md>
+    <md><mrow>0.\blert{4}~~~~~~\text{has}~~~~~~\blert{4}~\text{tenths}</mrow></md>
 Once again, we compare decimal fractions by comparing each place value in order.</p></note>
 
 <assemblage><title>A Quick Fractions Refresher</title>
@@ -264,7 +264,7 @@ because each reduces to <m>\dfrac{1}{2}</m>.</p>
 <p><m>\blert{\text{Exercise:}}</m>   Write three fractions equivalent to <m>\dfrac{2}{3}</m>.</p></assemblage>
 
 <p>Similarly, there is more than one way to write any particular decimal fraction. The following decimal fractions are equivalent:
-    <image source="seventenths.png" width="70%"><description>0.7</description></image>
+    <image source="seventenths.png" width="70%"><description>ways to write 0.7</description></image>
 
 and so on. Each of these fractions reduces to <m>\dfrac{7}{10}</m>, or 0.7. Note that the denominator of each decimal fraction is given by the place value of the last digit after the decimal point.</p>
 
@@ -376,7 +376,7 @@ We denote these <term>repeating decimals</term> with a bar over the digits that 
     </tabular></p></li>
 
 <li><p>Plot each decimal fraction on the number line below.</p>
-    <image source="zerotoone.png" width="90%"><description>ruler</description></image></li>
+    <image source="zerotoone.png" width="90%"><description>number line in 0.01's</description></image></li>
 
 <li><p>Which of the fractions above are repeating decimals?</p></li>
 </ol></p>
@@ -389,14 +389,14 @@ We denote these <term>repeating decimals</term> with a bar over the digits that 
 <subsection xml:id="rounding"><title>Rounding and Estimating</title>
 
 <p>My town has a population of 8300 people. Is that closer to 8000 people or 9000 people? If we count by 100's, 8300 is closer to 8000.</p>
-    <image source="roundpop.png" width="80%"><description>scale 8000 to 9000</description></image>
+    <image source="roundpop.png" width="80%"><description>scale 8000 to 9000 with 8300 marked</description></image>
 
 <p>So if I <term>round</term> the population to 1000's of people, my town's population is about 8000. In fact, we can say that any population less than 8500 is about 8000, and a population 8500 or above is about 9000.</p>
 
 <example><statement><p>Is 0.837 closer to 0.8 or to 0.9?</p></statement>
 
 <solution><p>In this Example, we are <term>rounding</term> to the nearest tenth. We use the same reasoning as above:  because 3 is less than 5, 0.8<m>\blert{3}</m>7 is closer to 0.8.</p>
-    <image source="roundtenth.png" width="90%"><description>scale 0.8 to 0.9</description></image></solution></example>
+    <image source="roundtenth.png" width="90%"><description>scale 0.8 to 0.9 with 0.837 marked</description></image></solution></example>
 
 <note><p> In the last Example, we <term>rounded down</term> to the nearest tenth. To decide which way to round, we looked at the next digit, in the hundredths place, to see if it was greater than or less than 5. We did not have to consider the 7 in the thousandths place -- it is too small to make a difference in this case.</p></note>
 
@@ -404,7 +404,7 @@ We denote these <term>repeating decimals</term> with a bar over the digits that 
 
 <exercise><statement><p>Round 0.258 to hundredths. (Is 0.258 closer to 0.25 or to 0.26?) Illustrate on the number line.</p>
   <!-- <image source="roundhund.png" width="90%"></image> -->
-  <image xml:id="roundhund" width="85%"><description>From 0.25 to 0.26</description><latex-image>
+  <image xml:id="roundhund" width="85%"><description>number line 0.25 to 0.26</description><latex-image>
     <![CDATA[
     \begin{tikzpicture} [scale=1]
     \draw[black,thick] (0,0)--(10,0);
@@ -472,7 +472,7 @@ We denote these <term>repeating decimals</term> with a bar over the digits that 
   <p>To understand rounding, we need to think about place value. In Example 2.1.16(a), the number  <m>0.4\blert{28}</m>  is between  <m>0.4\blert{20}</m>  and  <m>0.4\blert{30}</m>, but it is closer to 0.430, just as 28 is closer to 30 than it is to 20. So we round up to 0.430, or just 0.43.</p>
   <p>In part (b), the number <m>0.7\blert{14}</m> is between <m>0.7\blert{10}</m> and <m>0.7\blert{20}</m>, but it is closer to  0.710, just as 14 is closer to 10 than it is to 20.  So we round down to 0.710, or just 0.71.</p>
 
-  <note><p>In Example 2.1.16, it is important to realize that <m>\dfrac{3}{7}</m> is <m>\alert{\text{not equal}}</m> to 0.43;  it is only <m>\alert{\text{approximately equal}}</m> to 0.43. Whenever we round off a decimal fraction, the result is always an approximation.</p></note>
+  <note><p>In Example 2.1.16, it is important to realize that <m>\dfrac{3}{7}</m> is <m>\blert{\text{not equal}}</m> to 0.43;  it is only <m>\blert{\text{approximately equal}}</m> to 0.43. Whenever we round off a decimal fraction, the result is always an approximation.</p></note>
 
   <exercise><statement><p>Write the decimal form of each fraction. Round to hundredths if the decimal does not terminate. Is this decimal form exactly equal to the fraction, or an approximation?</p>
 
@@ -550,7 +550,7 @@ We denote these <term>repeating decimals</term> with a bar over the digits that 
 <example><statement><p>How big is one centimeter? A centimeter is 0.393701 of one inch. Round this fraction to the nearest tenth, and compare it to the decimal equivalents of common fractions in Activity 2.</p></statement>
 
 <solution><p>To round to tenths we look at the digit in the hundredths place. Because 9 is greater than 5, we round up to 0.4.</p>
-   <image source="roundup.png" width="35%"><description>round up</description></image>
+   <image source="roundup.png" width="35%"><description>round up 0.393701 to 0.4</description></image>
 
 <p>A centimeter is approximately 0.4 of one inch. By consulting Activity 2, we see that 0.4 is equal to <m>\dfrac{2}{5}</m>. (Or 
 we can reduce <m>\dfrac{4}{10}</m> to <m>\dfrac{2}{5}</m>.) So one centimeter is a little smaller than <m>\dfrac{2}{5}</m> of an inch.</p>  

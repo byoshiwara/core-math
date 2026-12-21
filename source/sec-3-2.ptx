@@ -35,13 +35,13 @@
 
 <p>For example, we can write 32 as <m>2^5</m>.</p>
 
-    <image source="exponent.png" width="45%"><description>exponent</description></image>
+    <image source="exponent.png" width="45%"><description>exponent: 2^5=32</description></image>
 
 <note><p>Recall that the dot, <m>\large{\cdot}</m>, between the 2's is another symbol for multiplication, so <m>2 \cdot 2</m> means <m>2 \times 2</m>.</p></note>
 
 <p>Similarly, we can write 
-    <md><mrow>16 = \alert{2^4} = 2 \cdot 2 \cdot 2 \cdot 2</mrow>
-        <mrow>64 = \alert{2^6} = 2 \cdot 2 \cdot 2 \cdot 2 \cdot 2 \cdot 2</mrow></md>
+    <md><mrow>16 = \blert{2^4} = 2 \cdot 2 \cdot 2 \cdot 2</mrow>
+        <mrow>64 = \blert{2^6} = 2 \cdot 2 \cdot 2 \cdot 2 \cdot 2 \cdot 2</mrow></md>
   We say that 16 is "the fourth power of 2" or "2 raised to the fourth power" or just "2 to the fourth."</p>
 
   <example><statement><p>Use an exponent to write "3 to the fifth power," then evaluate the power.</p></statement>
@@ -132,16 +132,16 @@
       <cell><m>9^2</m></cell>
       <cell><m>10^2</m></cell></row>
     <row>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell></row>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell></row>
     </tabular></p></li>
   <li><p>Compute the cubes of the whole numbers from 1 to 10.</p>
     <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -160,16 +160,16 @@
       <cell><m>9^3</m></cell>
       <cell><m>10^3</m></cell></row>
     <row>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell></row>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell></row>
     </tabular></p></li>
   <li><p>Compute all powers of 2 up to <m>2^{10}</m>.</p>
     <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -188,16 +188,16 @@
       <cell><m>2^9</m></cell>
       <cell><m>2^{10}</m></cell></row>
     <row>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell></row>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell></row>
     </tabular></p></li>
   <li><p>Compute all powers of 3 up to <m>3^{10}</m>.</p>
     <p><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -216,16 +216,16 @@
       <cell><m>3^9</m></cell>
       <cell><m>3^{10}</m></cell></row>
     <row>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell>
-      <cell><m>\hphantom{00000}</m></cell></row>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell>
+      <cell><m>\hphantom{0000}</m></cell></row>
     </tabular></p></li>
 </ol></p></activity>
 </subsection>
@@ -413,8 +413,8 @@ Should we multiply 3 times 5 and then square the result, or should we square 5 f
 <p>The Activity revealed a relationship among the sides of a right triangle. If we know the lengths of any two sides of a right triangle, we can find the third side by using a formula called the <term>Pythagorean Theorem</term>.</p>
 
 <assemblage><title>Pythagorean Theorem</title>
-<p><sidebyside widths="60% 30%"><p>If the letter <m>\alert{c}</m> stands for the length of the hypotenuse, and the lengths of the two legs are denoted by <m>\alert{a}</m> and <m>\alert{b}</m>, then
-  <md><mrow>\alert{a^2 + b^2 = c^2}</mrow></md>></p>
+<p><sidebyside widths="60% 30%"><p>If the letter <m>\blert{c}</m> stands for the length of the hypotenuse, and the lengths of the two legs are denoted by <m>\blert{a}</m> and <m>\blert{b}</m>, then
+  <md><mrow>\blert{a^2 + b^2 = c^2}</mrow></md>></p>
 <image source="Pythtri.png"><description>right triangle</description></image></sidebyside></p></assemblage>
 
 <p>In words, the Pythagorean theorem says:</p>
@@ -428,11 +428,11 @@ Should we multiply 3 times 5 and then square the result, or should we square 5 f
 
 <p>Because the square of its side length gives the area of a square, we can visualize the Pythagorean theorem with areas of squares, like this:</p>
 
-<image source="Pythsquares.png" width="50%"><description>squares</description></image>
+<image source="Pythsquares.png" width="50%"><description>squares on the sides of a right triangle</description></image>
 
 <p>You can check that if we add the areas of the two squares on the legs, we get the area of the square on the hypotenuse!</p>
 
-<note><p>The Pythagorean Theorem holds <m>\alert{\text{only for right triangles}}</m>; it is not true for any other kind of triangle.</p>
+<note><p>The Pythagorean Theorem holds <m>\blert{\text{only for right triangles}}</m>; it is not true for any other kind of triangle.</p>
 <p>Several ancient civilizations, including the Egyptians and Chinese, discovered this formula, but it is named in honor of the Greek mathematician Pythagoras, who gave a proof of the formula.</p></note> 
 
 <activity><title>Pythagorean Triples</title>

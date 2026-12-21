@@ -1,7 +1,7 @@
 <exercises xml:id="prac-7-1" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 7-1</title>
 
-<exercisegroup><introduction><p>For Problems 1-10, use number lines to illustrate the sums.</p></introduction> 
+<exercisegroup><title>Number Lines</title><introduction><p>For Problems 1-10, use number lines to illustrate the sums.</p></introduction> 
 
 <exercise number="1"><statement><p><m>(+4) + (+5)</m></p>
     <image source="signednumberline.png" width="95%"><description>number line</description></image></statement>
@@ -49,7 +49,7 @@
 
 <exercise number="14"><statement><p>Make up an example about money that shows how to add two negative numbers.</p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 15-16, without calculating, say whether the sum will be positive or negative.
+<exercisegroup><title>Positive or Negative</title><introduction><p>For Problems 15-16, without calculating, say whether the sum will be positive or negative.
 </p></introduction>
 
 <exercise number="15"><statement><p><ol marker="a." cols="3">
@@ -83,7 +83,7 @@
 
 <exercise number="18"><statement><p>Repeat Problem 17 for the sums in Problem 16.</p></statement></exercise>
 
-<exercisegroup  cols="2"><introduction><p>For Problems 19-28,<ol marker="a." >
+<exercisegroup  cols="2"><title>Addition</title><introduction><p>For Problems 19-28,<ol marker="a." >
   <li><p>Rewrite each sum with as few parentheses as possible.</p></li>
   <li><p>Use the Rules for Addition to compute the sums.</p></li>
 </ol></p></introduction>
@@ -114,7 +114,7 @@
 <exercise number="28"><statement><p><m>(-2) + (+2)</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>Use the Rules for Addition to compute the sums in Problems 29-40.</p></introduction>
+<exercisegroup cols="2"><title>More Addition</title><introduction><p>Use the Rules for Addition to compute the sums in Problems 29-40.</p></introduction>
 
 <exercise number="29"><statement><p><m>-8+2</m></p></statement>
   <answer><m>-6</m></answer></exercise>
@@ -147,7 +147,7 @@
 <exercise number="40"><statement><p><m>-32 + (-4)</m></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>Use a calculator to compute the sums in Problems 41-50.</p></introduction>
+<exercisegroup cols="2"><title>Using a Calculator</title><introduction><p>Use a calculator to compute the sums in Problems 41-50.</p></introduction>
 
 <exercise number="41"><statement><p><m>-38 + (-76)</m></p></statement>
   <answer><m>-114</m></answer></exercise>
@@ -183,7 +183,7 @@
   <li><p>What number can you add to <m>-12</m> to produce a sum of 0?</p></li>
 </ol></p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 53-58,<ol marker="a." >
+<exercisegroup><title>Applications</title><introduction><p>For Problems 53-58,<ol marker="a." >
   <li><p>Write a sum of signed numbers to describe the problem.</p></li>
   <li><p>Compute the sum and answer the question in the problem.</p></li>
 </ol></p></introduction>
@@ -204,7 +204,7 @@
 
 <exercise number="56"><statement><p>Bruno is trying to bake potatoes. He increased the oven's temperature by 125° when he grew impatient, but then decreased the temperature by 75° when the skins started to burn. What was the net change in the oven temperature?</p></statement></exercise>
 
-<exercise number="57"><statement><p>he captain of Flight 386 descended 5000 feet to avoid turbulence in the upper atmosphere, and then descended another 1800 feet on the approach to a small airport. What was the plane's net change in altitude?</p></statement>
+<exercise number="57"><statement><p>The captain of Flight 386 descended 5000 feet to avoid turbulence in the upper atmosphere, and then descended another 1800 feet on the approach to a small airport. What was the plane's net change in altitude?</p></statement>
   <answer><p><ol marker="a.">
     <li><m>-5000 + -1800</m></li>
     <li><p>The net change is <m>-6800</m> feet.</p></li>
@@ -213,8 +213,10 @@
 <exercise number="58"><statement><p>The temperature is expected to drop 15° by this afternoon, and then drop another 18° overnight. What will be the net temperature change by tomorrow morning?</p></statement></exercise>
 </exercisegroup>
 
+<exercisegroup><title>Graphs</title><introduction><p>For Problems 59-62, use the bar graph to answer the questions.</p></introduction>
+
 <exercise number="59"><statement><p>The bar graph shows the quarterly profits earned by Orinoco.com in one year. (A negative "profit" is a loss.)</p>
-  <image source="hp-7-1-59.png" width="70%"><description>bar graph</description></image>
+  <image source="hp-7-1-59.png" width="70%"><description>bar graph of quarterly profits</description></image>
 <p><ol marker="a.">
     <li><p>What are the profits for the four quarters shown?</p></li>
     <li><p>What was Orinoco.com's total annual profit for that year?</p></li>
@@ -224,14 +226,14 @@
     <li><p>$2.4 million</p></li>
   </ol></p></answer></exercise>
 
-<exercise number="60"><statement><p>The bar graph shows how much Kayla won in each of the six games of poker she played.</p>  <image source="hp-7-1-60.png" width="70%"><description>bar graph</description></image>
+<exercise number="60"><statement><p>The bar graph shows how much Kayla won in each of the six games of poker she played.</p>  <image source="hp-7-1-60.png" width="70%"><description>bar graph of Kayla's points</description></image>
 <p><ol marker="a.">
     <li><p>Write Kayla's poker record as a sum of signed numbers.</p></li>
     <li><p>What was the financial outcome of Kayla's poker session? </p></li>
 </ol></p></statement></exercise>
 
 <exercise number="61"><statement><p>The bar graph shows the water level in the reservoir, relative to its normal depth of 34 feet.  For example, in January, when the level was 3 feet above normal, the water depth was <m>34 + 3 = 37</m> feet.</p>
-    <image source="hp-7-1-61a.png" width="70%"><description>bar graph</description></image>
+    <image source="hp-7-1-61a.png" width="70%"><description>bar graph of water level</description></image>
 <p><ol marker="a.">
     <li><p>Using values from the bar graph, fill in the table.</p>
       <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -279,7 +281,7 @@
             <cell><m>\hphantom{00}</m></cell></row>
         </tabular></li>
     <li><p>Use the grid below to make a bar graph showing the actual depth of the water in the reservoir.</p>
-        <image source="hp-7-1-61b.png" width="75%"><description>grid</description></image></li>
+        <image source="hp-7-1-61b.png" width="75%"><description>grid months by 0 to 45</description></image></li>
 </ol></p></statement>
   <answer><p><ol marker="a.">
     <li><tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -329,7 +331,7 @@
     <li><image source="ans-7-1-61.png" width="80%"><description>bar graph</description></image></li>
   </ol></p></answer></exercise>
 
-<exercise number="62"><statement><p>The bar graph shows the annual rainfall in Los Angeles, relative to the average value of 15 inches over the previous century.  For example, in 1987 rainfall was 6 inches below normal, or <m>15-6=9</m> inches.</p> <image source="hp-7-1-62a.png" width="70%"><description>bar graph</description></image>
+<exercise number="62"><statement><p>The bar graph shows the annual rainfall in Los Angeles, relative to the average value of 15 inches over the previous century.  For example, in 1987 rainfall was 6 inches below normal, or <m>15-6=9</m> inches.</p> <image source="hp-7-1-62a.png" width="70%"><description>bar graph of annual rainfall</description></image>
 <p><ol marker="a.">
     <li><p>Using values from the bar graph, fill in the table.</p>
       <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -371,9 +373,9 @@
             <cell><m>\hphantom{00}</m></cell></row>
         </tabular></li>
   <li><p>Use the grid below to make a bar graph showing the annual rainfall in Los Angeles over the decade from 1987 to 1996.</p>
-        <image source="hp-7-1-62b.png" width="80%"><description>grid</description></image></li>
+        <image source="hp-7-1-62b.png" width="80%"><description>grid 87 to 96 by 0 to 30</description></image></li>
 </ol></p></statement></exercise>
-
+</exercisegroup>
 
 </exercises>
 

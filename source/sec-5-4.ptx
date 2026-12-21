@@ -38,8 +38,8 @@
   <p>Here is the second step.
         <md><mrow>\dfrac{5n}{\blert{5}} \amp = \dfrac{30}{\blert{5}}~~~~~~~~~~~~~~~\blert{\text{Next, divide both sides by 5.}}</mrow>
             <mrow>n \amp = 6</mrow></md></p>
-  <p>To check the solution, we substitute <m>n= \alert{6}</m> into the original equation.
-      <md><mrow> \text{Check:} ~~~~ 5(\alert{6}) + 4 \amp =34 ?</mrow>
+  <p>To check the solution, we substitute <m>n= \blert{6}</m> into the original equation.
+      <md><mrow> \text{Check:} ~~~~ 5(\blert{6}) + 4 \amp =34 ?</mrow>
           <mrow> 30 + 4 \amp = 34 ~~~~\blert{\text{True}}</mrow></md>
   The solution checks.  Emma can order 6 T-shirts with $34.</p></solution></example>
 
@@ -96,8 +96,8 @@ To open the gift, your friend will first unwrap the large box, and then unwrap t
 <p>Step 2
     <md><mrow>\dfrac{2x}{\blert{2}} \amp = \dfrac{18}{\blert{2}} ~~~~~~~~\blert{\text{Divide both sides of the equation by 2.}}</mrow>
         <mrow>x \amp = 9</mrow></md></p>
-<p>To check the solution, we substitute <m>\alert{9}</m> for <m>x</m> in the original equation.
-    <md><mrow> \text{Check:} ~~~~ 2(\alert{9}) - 5 \amp = 13 ?</mrow>
+<p>To check the solution, we substitute <m>\blert{9}</m> for <m>x</m> in the original equation.
+    <md><mrow> \text{Check:} ~~~~ 2(\blert{9}) - 5 \amp = 13 ?</mrow>
           <mrow> 18 - 5 \amp = 13 ~~~~\blert{\text{True}}</mrow></md>
 The solution checks.</p>
 
@@ -135,7 +135,7 @@ The solution checks.</p>
     <md><mrow>\blert{3}\left(\dfrac{a}{3}\right) \amp = \blert{3}(5) ~~~~~~~~\blert{\text{Multiply both sides of the equation by 3.}}</mrow>
         <mrow>a \amp = 15</mrow></md></p>
 <p>The solution is 15.
-    <md><mrow> \text{Check:} ~~~~ 4 +\dfrac{\alert{15}}{3}\amp = 9 ?</mrow>
+    <md><mrow> \text{Check:} ~~~~ 4 +\dfrac{\blert{15}}{3}\amp = 9 ?</mrow>
           <mrow> 4 + 5 \amp = 9 ~~~~\blert{\text{True}}</mrow></md></p>
 </solution></example>
 
@@ -202,7 +202,7 @@ The solution checks.</p>
         <mrow>t \amp = 21</mrow></md></p>
 
 <p>The solution is 21.
-    <md><mrow> \text{Check:} ~~~~ \dfrac{5(\alert{21}) - 3}{6}\amp = 17 ?</mrow>
+    <md><mrow> \text{Check:} ~~~~ \dfrac{5(\blert{21}) - 3}{6}\amp = 17 ?</mrow>
           <mrow>\dfrac{205-3}{6} \amp = 17 ?</mrow>
           <mrow>\dfrac{102}{6} \amp = 17 ~~~~\blert{\text{True}}</mrow></md></p>
 </solution></example>
@@ -250,8 +250,8 @@ to convert temperatures in degrees Celsius to degrees Fahrenheit. By solving an 
 
 <example><statement><p>Normal body temperature for people is 98.6<m>\degree</m> F. Use the formula to convert normal temperature to degrees Celsius.</p></statement>
 
-<solution><p>To start, we substitute  <m>\alert{98.6}</m> for <m>F</m> in the formula.
-        <md><mrow>\alert{98.6} = \dfrac{9}{5}C + 32</mrow></md>
+<solution><p>To start, we substitute  <m>\blert{98.6}</m> for <m>F</m> in the formula.
+        <md><mrow>\blert{98.6} = \dfrac{9}{5}C + 32</mrow></md>
 Next, we solve the equation for <m>C</m>.  We undo the operations in three steps.</p>
 
   <tabular top="minor" halign="left" right="minor" left="minor" bottom="minor">
@@ -273,14 +273,14 @@ Next, we solve the equation for <m>C</m>.  We undo the operations in three steps
         <mrow>\underline{\blert{-32}} \amp = \underline{\hphantom{0000}\blert{-32}}</mrow>
         <mrow>66.6 \amp = \dfrac{9}{5}C ~~~~~~~~~~~~~~~~\blert{\text{Multiply both sides by 5.}}</mrow>
         <mrow></mrow>
-        <mrow>\alert{5}(66.6) \amp = \alert{5}\left(\dfrac{9}{5}C\right) </mrow>
+        <mrow>\blert{5}(66.6) \amp = \blert{5}\left(\dfrac{9}{5}C\right) </mrow>
         <mrow>333 \amp = 9C~~~~~~~~~~~~~~~~~~~ \blert{\text{Divide both sides by 9.}}</mrow>
         <mrow></mrow>
         <mrow>\dfrac{333}{\blert{9}} \amp = \dfrac{9C}{\blert{9}}</mrow>
         <mrow>37 \amp = C</mrow></md></p>
 
-<p>Normal body temperature is 37<m>\degree</m>C.  You can check the solution by substituting <m>\alert{37}</m> for <m>C</m> in the equation.
-    <md><mrow>\text{Does} ~~98.6 = \dfrac{9}{5}(\alert{37}) + 32 ?</mrow></md></p>
+<p>Normal body temperature is 37<m>\degree</m>C.  You can check the solution by substituting <m>\blert{37}</m> for <m>C</m> in the equation.
+    <md><mrow>\text{Does} ~~98.6 = \dfrac{9}{5}(\blert{37}) + 32 ?</mrow></md></p>
 </solution></example>
 
 <exercise><statement><p>The boiling temperature of water is 212<m>\degree</m>F. Use the formula in the previous Example to find the boiling temperature of water in degrees Celsius.</p></statement>
@@ -328,9 +328,9 @@ We would continue in this way, adjusting our guesses, until we closed in on the 
 <p>Which monthly payments capture the correct total price? We could make another table with smaller increments between those monthly payments. However, this is still a tedious method for solving the problem.</p>
 
 <p><m>\blert{\text{Method 3: Use arithmetic skills.}}</m> Since Myron paid $500 down on the system, we can subtract 500 from the total price to find out how much he has left to pay in monthly installments.
-    <md><mrow>6350 - 500 = \alert{??}</mrow></md>
+    <md><mrow>6350 - 500 = \blert{??}</mrow></md>
 The balance will be paid in 18 equal installments, so we can divide the balance by 18 to find the amount of each installment:
-    <md><mrow>\dfrac{\alert{??}}{18} = </mrow></md>
+    <md><mrow>\dfrac{\blert{??}}{18} = </mrow></md>
 Each monthly payment will be $ <fillin characters="4"/> .</p>
 </activity>
 

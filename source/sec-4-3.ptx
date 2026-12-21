@@ -271,7 +271,7 @@ This is because squaring and taking square roots are <term>opposite operations</
 We can check our result by squaring.
     <md><mrow>B^2 = 28^2 = 784</mrow></md></p></solution></example>
 
-<note><p>In Example 4.3.10, we can also say that we solved the equation <m>B^2 = 784</m>. Earlier we learned that we solve equations by applying opposite operations, and the same is true here:  to solve an equation where the variable is squared, we take the square root.</p></note>
+<note><p>In Example 4.3.12, we can also say that we solved the equation <m>B^2 = 784</m>. Earlier we learned that we solve equations by applying opposite operations, and the same is true here:  to solve an equation where the variable is squared, we take the square root.</p></note>
 
 <exercise><statement><p>If <m>p</m> is a positive number, solve the equation  <m>p^2 = 0.0225</m>.</p></statement>
 
@@ -283,8 +283,8 @@ We can check our result by squaring.
 <p>You probably remember the Pythagorean Theorem about the sides of a right triangle. Recall that a <term>right triangle</term> is one with a right, or ninety degree, angle. The side opposite the right angle is called the <term>hypotenuse</term>, and the other two sides are the <term>legs</term>.</p>
 
 <assemblage><title>Pythagorean Theorem</title>
-<p><sidebyside widths="60% 30%"><p>If the letter <m>\alert{c}</m> stands for the length of the hypotenuse, and the lengths of the two legs are denoted by <m>\alert{a}</m> and <m>\alert{b}</m>, then
-    <md><mrow>\alert{a^2 + b^2 = c^2}</mrow></md></p>
+<p><sidebyside widths="60% 30%"><p>If the letter <m>\blert{c}</m> stands for the length of the hypotenuse, and the lengths of the two legs are denoted by <m>\blert{a}</m> and <m>\blert{b}</m>, then
+    <md><mrow>\blert{a^2 + b^2 = c^2}</mrow></md></p>
 <image source="Pythtri.png"><description>right triangle</description></image></sidebyside></p></assemblage>
  
 <p>We first studied the Pythagorean Theorem in <xref ref="pythagoras" text="custom">Section 3.2</xref>. And now that we can take square roots, we can use the theorem to solve problems.</p>

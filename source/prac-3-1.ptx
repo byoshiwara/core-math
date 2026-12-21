@@ -3,7 +3,7 @@
 <exercises xml:id="prac-3-1" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 3.1</title>
 
-<exercisegroup><introduction><p>Answer the questions in Problems 1-10 with complete sentences.</p></introduction>
+<exercisegroup><title>Surface Area and Volume</title><introduction><p>Answer the questions in Problems 1-10 with complete sentences.</p></introduction>
 
 <exercise number="1"><statement><p>What is the surface area of a three-dimensional object? What units do we use to measure surface area?</p></statement>
 <answer><p>The surface area is the sum of the areas of the faces. We measure surface area in square units.</p></answer></exercise>
@@ -32,7 +32,7 @@
 </statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>To answer the questions in Problems 11-20, should you find a perimeter, an area, a surface area, or a volume?</p></introduction>
+<exercisegroup><introduction><title>Which Measurement?</title><p>To answer the questions in Problems 11-20, should you find a perimeter, an area, a surface area, or a volume?</p></introduction>
 
 <exercise number="11"><statement><p>How much water is in the community swimming pool?</p></statement>
 <answer><p>Volume</p></answer></exercise>
@@ -61,7 +61,7 @@
 <exercise number="20"><statement><p>How many truckloads of fill dirt does the landscaper need?</p></statement></exercise>
 </exercisegroup> 
 
-<exercisegroup><introduction><p>For Problems 21-22,</p>
+<exercisegroup><title>Make a Box</title><introduction><p>For Problems 21-22,</p>
 <p><ol marker="a."> 
   <li><p>Sketch the box that can be made from each diagram, and label its dimensions. The grids represent inches.</p></li>
   <li><p>Find the surface area of the box.</p></li>
@@ -94,7 +94,7 @@
 <exercise number="22"><statement><p><image source="hp-3-1-22.png" width="40%"><description>unfolded box</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 23-26, decide whether the figure can be folded into a cube.</p></introduction>
+<exercisegroup cols="2"><title>Is It a Cube?</title><introduction><p>For Problems 23-26, decide whether the figure can be folded into a cube.</p></introduction>
 
 <exercise number="23"><statement><p><image source="hp-3-1-23.png" width="55%"><description>polygon</description></image></p></statement>
 <answer><p>No</p></answer></exercise>
@@ -107,7 +107,7 @@
 <exercise number="26"><statement><p><image source="hp-3-1-26.png" width="55%"><description>polygon</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 27-28, the grid lines represent feet.</p>
+<exercisegroup cols="2"><title>Boxes</title><introduction><p>For Problems 27-28, the grid lines represent feet.</p>
 <p><ol marker="a."> 
   <li><p>Find the volume of the box.</p></li>
   <li><p>Find the surface area of the box.</p></li>
@@ -122,7 +122,7 @@
 <exercise number="28"><statement><p><image source="hp-3-1-28.png" width="60%"><description>box</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 29-30,</p>
+<exercisegroup cols="2"><title>Cubes</title><introduction><p>For Problems 29-30,</p>
 <p><ol marker="a."> 
   <li><p>Find the volume of the cube.</p></li>
   <li><p>Find the surface area of the cube.</p></li>
@@ -137,7 +137,7 @@
 <exercise number="30"><statement><p><image source="hp-3-1-30.png" width="60%"><description>cube</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 31-32,</p>
+<exercisegroup cols="2"><title>Volume and Surface Area</title><introduction><p>For Problems 31-32,</p>
 <p><ol marker="a."> 
   <li><p>Find the volume of the box.</p></li>
   <li><p>Find the surface area of the box.</p></li>
@@ -152,7 +152,7 @@
 <exercise number="32"><statement><p><image source="hp-3-1-32.png" width="70%"><description>box</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 33-34, the grid lines represent meters.</p>
+<exercisegroup cols="2"><title>More Volume and Surface Area</title><introduction><p>For Problems 33-34, the grid lines represent meters.</p>
 <p><ol marker="a."> 
   <li><p>Find the volume of the object.</p></li>
   <li><p>Find the surface area of the object.</p></li>
@@ -167,7 +167,7 @@
 <exercise number="34"><statement><p><image source="hp-3-1-34.png" width="60%"><description>boxes</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup cols="2"><introduction><p>For Problems 35-38,</p>
+<exercisegroup cols="2"><title>Even More Volume and Surface Area</title><introduction><p>For Problems 35-38,</p>
 <p><ol marker="a."> 
   <li><p>Find the volume of the object.</p></li>
   <li><p>Find the surface area of the object.</p></li>
@@ -190,7 +190,7 @@
 <exercise number="38"><statement><p><image source="hp-3-1-38.png" width="80%"><description>boxes</description></image></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 39-42, show your work.</p></introduction>
+<exercisegroup><title>Some Applications</title><introduction><p>For Problems 39-42, show your work.</p></introduction>
 
 <exercise number="39"><statement><p>A rectangular wooden tray measures 12 inches by 18 inches, and the sides are 3 inches high.  How much wood is used to make the tray?</p></statement>
 <answer><p>396 sq in</p></answer></exercise>
@@ -203,7 +203,7 @@
 <exercise number="42"><statement><p>Brandi's owner keeps her dog food in a rectangular plastic bin that measures 15 inches by 15 inches by 2 feet tall. Is the bin large enough to hold two 30-pound bags of dog food that measure 18 inches by 27 inches by 6 inches?</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 43-46,</p>
+<exercisegroup><title>Find the Dimension</title><introduction><p>For Problems 43-46,</p>
 <p><ol marker="a.">
   <li><p>Find the unknown dimension.</p></li>
   <li><p>Sketch the object, and label its dimensions.</p></li>
@@ -220,7 +220,7 @@
 <exercise number="46"><statement><p>Keesha has mixed cake batter in a 2.5 quart bowl. She estimates that the bowl is <m>\dfrac{3}{4}</m> full of batter. If her cake pan is 8 inches square, how tall must it be to hold the batter? You will need to know that there are 32 ounces in a quart, and 1 fluid ounce fills 1.8 cubic inches</p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 47-50, make a sketch and show your work.</p></introduction>
+<exercisegroup><title>Some More Applications</title><introduction><p>For Problems 47-50, make a sketch and show your work.</p></introduction>
 
 <exercise number="47"><statement><p>Shawn is building a block wall in his garden. It will be 2 feet high, 1 foot thick, and 16 feet long. The blocks measure 8 inches by 8 inches by are 6 inches thick. How many blocks will he need? (There are 12 inches in a foot.)</p></statement>
 <answer><p>192</p></answer></exercise>
@@ -368,7 +368,7 @@
   <li><p>Why can't the size of the square cut-out be more than <m>4\dfrac{1}{4}</m> inches?</p></li>
 </ol></p></statement></exercise>
 
-<exercisegroup><introduction><p>For Problems 55-56, it will be helpful to have a set of small cubes to experiment with.
+<exercisegroup><title>Arranging Cubes</title><introduction><p>For Problems 55-56, it will be helpful to have a set of small cubes to experiment with.
 </p></introduction>
 
 <exercise number="55"><statement><p>Here is a picture of four 1-inch cubes arranged face-to-face.</p>

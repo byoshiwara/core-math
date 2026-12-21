@@ -17,7 +17,7 @@
 
     <p>The most familiar fraction is <m>\large{\blert{\text{one-half}}}~~~</m>, or <m>\large{\blert{\dfrac{1}{2}}}.</m></p>
 
-    <image source="half.png" width="55%"><description>half</description></image>
+    <image source="half.png" width="55%"><description>halves</description></image>
 
     <p>To find one-half of something, we divide it into <m>\large{\blert{2}}~\blert{\text{equal}}~~</m> pieces and take <m>\large{\blert{1}}</m> of them.
 
@@ -30,14 +30,14 @@
     <example><statement><p><ol marker="a.">
         <li><p><m>{\dfrac{1}{2}}</m> of a dozen eggs (12 eggs) <m>=</m> 6 eggs</p>
       
-      <image source="eggs.png" width="75%"><description>eggs</description></image>
+      <image source="eggs.png" width="75%"><description>dozen eggs, six eggs</description></image>
       
       <m>~~~~~~~~~~~~~~~~~~\blert{\text{A whole dozen is 12 eggs.}~~~~~~~~~~~~\text{Our part is 6 eggs:} ~~\dfrac{6}{12}}</m>
           <md><mrow>\frac{\text{part}}{\text{whole}} = \large{\dfrac{6}{12}} = \large{\dfrac{1}{2}}~~~~~~~~~~~~~~~</mrow></md></li>
 
         <li><p><m>{\dfrac{1}{2}}</m> of an hour (60 minutes) <m>=</m> 30 minutes</p> 
       
-      <image source="clocks.png" width="65%"><description>clocks</description></image>
+      <image source="clocks.png" width="65%"><description>clocks: 1 hour, 30 minutes</description></image>
       
       <m>~~~~~~~~~~~~~~~~~~\blert{\text{A whole hour is 60 minutes.}~~~~~~~~~~\text{Our part is 30 minutes:} ~~\dfrac{30}{60}}</m>
           <md><mrow>\frac{\text{part}}{\text{whole}} = \large{\dfrac{30}{60}} = \large{\dfrac{1}{2}}~~~~~~~~~~~~~~~</mrow></md></li>
@@ -47,7 +47,7 @@
   <subsection><title>Other Ways to Write One-Half</title>
     
     <p>From the Example above, we see that <m>{\dfrac{6}{12}}</m> and <m>{\dfrac{30}{60}}</m> are different ways to write <m>{\dfrac{1}{2}}</m>.  Here are some more ways:
-      <image source="halves.png" width="60%"><description>eggs</description></image></p>
+      <image source="halves.png" width="60%"><description>2/4, 3/6, 4/8</description></image></p>
 <m>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\blert{\dfrac{2}{4}~~~~~~~~~~~~~~~~~~~~~~~~~~~~\dfrac{3}{6}~~~~~~~~~~~~~~~~~~~~~~~~~~~~\dfrac{4}{8}}</m>
 
   <exercise><statement><p><ol marker="a.">
@@ -140,14 +140,14 @@
 
 <example><statement><p>If you take one-half of half a pizza, what fraction of the pizza do you have?
 
-<image source="fourth.png" width="55%"><description>fourths</description></image></p></statement>
+<image source="fourth.png" width="55%"><description>half, fourths</description></image></p></statement>
 
 <solution><p>You have one-fourth of the pizza, or <m>\dfrac{1}{4}</m>, because your piece is <m>1</m> of <m>4</m> equal pieces that make up the whole pizza.  Because there are <m>4</m> fourths in a whole pizza, after you take your piece, there are <m>3</m> fourths, or <m>\dfrac{3}{4}</m> of a pizza left.</p></solution></example>
 
 <exercise><statement><p><ol marker="a.">
   <li><p>Explain how you know that one-fourth of the grid is shaded.
 
-    <image source="gridfourth.png" width="35%"></image></p></li>
+    <image source="gridfourth.png" width="35%"><description>8x8 grid, upper left fourth shaded</description></image></p></li>
 
   <li><p>How many squares are in the whole grid?</p>  
       <p>How many squares are in one-fourth of the grid?</p>  
@@ -158,7 +158,7 @@
   </ol></p></answer></exercise>
 
   <note><p>One-fourth is also called <m>\large{\blert{\text{one quarter}}}~~</m>.  (How many quarters are there in one dollar?)
-      <image source="dollar.png" width="35%"></image></p></note>
+      <image source="dollar.png" width="35%"><description>dollar bill and 4 quarters</description></image></p></note>
 
 <activity><title>Fourths</title>
     <p>Show your work for each calculation.<ol marker="a.">
@@ -202,7 +202,7 @@
   <example><statement><p><ol marker="a.">
     <li><p><m>\dfrac{1}{2}</m> of a dozen eggs (12 eggs) <m>=</m> 3 eggs</p>
           
-        <image source="three-eggs.png" width="60%"><description>3 eggs</description></image>
+        <image source="three-eggs.png" width="60%"><description>dozen eggs, 3 eggs</description></image>
           
         <m>~~~~~~~~~~~~~~~~~~~~\blert{\text{A whole dozen is 12 eggs.}~~~~~~~~\text{Our part is 3 eggs:} ~~\dfrac{3}{12}}</m>
 
@@ -210,7 +210,7 @@
     
     <li><p><m>{\dfrac{3}{4}}</m> of an hour (60 minutes) <m>=</m> 45 minutes</p>
           
-          <image source="clocks2.png" width="60%"><description>clocks</description></image>  
+          <image source="clocks2.png" width="60%"><description>clocks: 1 hour, 3/4 hour</description></image>  
       
       <m>~~~~~~~~~~~~~~~~~~~~\blert{\text{A whole hour is 60 minutes.}~~~~~~~~\text{Our part is 45 minutes:} ~~\dfrac{45}{60}}</m>
           
@@ -219,14 +219,14 @@
 
   <p>When we write a fraction, the number that gives the "part" (the top) is called the <term>numerator</term>, and the number that gives the "whole" (the bottom) is called the <term>denominator</term>. For example, in the fraction <m>\dfrac{15}{60}</m>, the numerator is 15 and the denominator is 60.
 
-    <md><mrow>\frac{\text{part}}{\text{whole}} = \large{\dfrac{15}{60}} = \large{\alert{\dfrac{\text{numerator}}{\text{denominator}}}}</mrow></md></p>
+    <md><mrow>\frac{\text{part}}{\text{whole}} = \large{\dfrac{15}{60}} = \large{\blert{\dfrac{\text{numerator}}{\text{denominator}}}}</mrow></md></p>
 
     <assemblage><title>Definition</title>
     <p>The <term>denominator</term> of a fraction (the bottom) tells us how many pieces are in one whole. The <term>numerator</term> (the top) tells us how many pieces are in the part.</p></assemblage>
 
     <note><p>Although it has a different numerator and denominator, the fraction <m>\dfrac{15}{60}</m> is the same as <m>\dfrac{1}{4}</m>,  because 15 pieces are one-fourth of 60 pieces. Both fractions give the same portion of one whole.
 
-      <image source="gridsixty.png" width="40%"><description>grid-fourth</description></image></p></note>
+      <image source="gridsixty.png" width="40%"><description>6x10 grid,1/4 shaded</description></image></p></note>
 
     <exercise><p>Shade one-fourth of the grid. Then write <m>\dfrac{1}{4}</m> and <m>\dfrac{3}{4}</m> with the denominator for the whole grid.</p>
     <p><ol marker="a." cols="2">
@@ -276,20 +276,20 @@
 
 <example><statement><p>Mark the fractions <m>\dfrac{1}{2}</m>, <m>\dfrac{1}{4}</m>, and <m>\dfrac{3}{4}</m> of <m>\blert{12}</m> on the number line below.
 
-  <image source="numberline12.png" width="70%"><description>number line</description></image></p></statement>
+  <image source="numberline12.png" width="70%"><description>number line 1 to 12</description></image></p></statement>
 
 <solution><p>To find <m>\dfrac{1}{2}</m> of 12, we divide by 2:
-              <md><mrow>\dfrac{1}{2}~ \text{of}~ 12 = 12 \div 2 = \alert{6}</mrow></md></p>
+              <md><mrow>\dfrac{1}{2}~ \text{of}~ 12 = 12 \div 2 = \blert{6}</mrow></md></p>
     
     <p>To find <m>\dfrac{1}{4}</m> of 12, we divide by 4:
-              <md><mrow>\dfrac{1}{4}~ \text{of}~ 12 = 12 \div 4 = \alert{3}</mrow></md></p>
+              <md><mrow>\dfrac{1}{4}~ \text{of}~ 12 = 12 \div 4 = \blert{3}</mrow></md></p>
     
     <p>To find <m>\dfrac{3}{4}</m> of 12, we multiply <m>\dfrac{1}{4}</m> of 12 by 3:
-              <md><mrow>\dfrac{3}{4}~ \text{of}~ 12 = 3 \times 3 = \alert{9}</mrow></md></p>
+              <md><mrow>\dfrac{3}{4}~ \text{of}~ 12 = 3 \times 3 = \blert{9}</mrow></md></p>
 
 <p>Here is a number line showing the results:
   
-  <image source="fourthsnumberline.png" width="75%"><description>number line</description></image></p>
+  <image source="fourthsnumberline.png" width="75%"><description>number line 1 to 12; 3, 6, and 9 highlighted</description></image></p>
 </solution></example>
 
 <note><p>From the previous Example, we see that 
@@ -297,13 +297,13 @@
   <md><mrow>\dfrac{1}{4}=\dfrac{3}{12},~~~~  \dfrac{1}{2}=\dfrac{6}{12},~~~~ \text{and} ~~~~  \dfrac{3}{4}=\dfrac{9}{12}</mrow></md>
 
 A number line can help us visualize familiar fractions written with different denominators.  Here is the number line from that Example, showing the fractions written with denominator 12.
-  <image source="twelfthsnumberline.png" width="75%"><description>number line</description></image></p></note>
+  <image source="twelfthsnumberline.png" width="75%"><description>number line labeled in fourths and twelfths</description></image></p></note>
 
 <exercise><p>Mark the fractions <m>\dfrac{1}{2}</m>, <m>\dfrac{1}{4}</m>, and <m>\dfrac{3}{4}</m> of the distance on each number line, and write the fractions with the new denominator. <ol marker="a.">
-  <li><image source="numberline8.png" width="70%"><description>number line</description></image></li>
-  <li><image source="numberline16.png" width="70%"><description>number line</description></image></li>
-  <li><image source="numberline20.png" width="70%"><description>number line</description></image></li>
-  <li><image source="numberline24.png" width="70%"><description>number line</description></image></li>
+  <li><image source="numberline8.png" width="70%"><description>number line 1 to 8</description></image></li>
+  <li><image source="numberline16.png" width="70%"><description>number line 1 to 16</description></image></li>
+  <li><image source="numberline20.png" width="70%"><description>number line 1 to 20</description></image></li>
+  <li><image source="numberline24.png" width="70%"><description>number line1 to 24</description></image></li>
 </ol></p>
 <answer><p><ol marker="a." cols="1">
   <li><image xml:id="numberline8-frac" width="70%" margins="0% 30%"><description>fractions of 8</description><latex-image>
@@ -396,7 +396,7 @@ A number line can help us visualize familiar fractions written with different de
       <md><mrow>\dfrac{3}{4}~~\text{of}~~~~~32 = 3 \times 8 ?</mrow></md></p></note>
 
   <p> We can use a number line to compare fractions. Here are the fractions from the previous Example shown on a number line.
-    <image source="comparenumberline.png" width="70%"><description>number line</description></image></p>
+    <image source="comparenumberline.png" width="70%"><description>number line, 9/32 marked</description></image></p>
 
   <exercise><p>One yard is equal to 36 inches. <ol marker="a.">
       <li><p>Compute the benchmark fractions with denominator 36.
@@ -405,7 +405,7 @@ A number line can help us visualize familiar fractions written with different de
       
       <li><p>Draw a number line showing the benchmark fractions from part (a).
         
-        <image source="emptyfourths.png" width="70%"><description>number line</description></image></p></li>
+        <image source="emptyfourths.png" width="70%"><description>number line, fourths marked</description></image></p></li>
     
       <li><p>Connie needs ribbons of length 10 inches and 25 inches. What fractions 
         of a yard are those lengths? Plot the fractions on your number line.</p></li>
@@ -470,7 +470,7 @@ A number line can help us visualize familiar fractions written with different de
       
       <li><p><ol marker="a.">
         <li><p>When it is eight o'clock in the evening, what fraction of the distance around the clock has the hour hand traveled since noon?
-          <image source="eightoclock.png" width="25%"><description>clock</description></image></p></li>
+          <image source="eightoclock.png" width="25%"><description>clock, 8 o'clock</description></image></p></li>
         
         <li><p>Locate that fraction on the number line below.
             <image source="emptyfourths.png" width="70%"><description>number line</description></image></p></li>
@@ -478,7 +478,7 @@ A number line can help us visualize familiar fractions written with different de
       
       <li><p><ol marker="a.">
         <li><p>When it is 10 minutes before one o'clock in the afternoon, what fraction of the distance around the clock has the hour hand traveled since noon?
-          <image source="ten-before-one.png" width="25%"><description>clock</description></image></p></li>
+          <image source="ten-before-one.png" width="25%"><description>clock; 10 to 1</description></image></p></li>
         <li><p>Locate that fraction on the number line below.
             <image source="emptyfourths.png" width="70%"><description>number line</description></image></p></li>
           </ol></p></li>

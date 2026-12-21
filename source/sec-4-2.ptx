@@ -205,7 +205,7 @@
 
 <p>There are 28 eighths in <m>3\dfrac{1}{2}</m> wholes.</p></solution></example>
 
-<p>From the examples above, perhaps you see a method for dividing by a fraction. Try your method in the Checkpoint 4.2.11.</p>
+<p>From the examples above, perhaps you see a method for dividing by a fraction. Try your method in the Checkpoint 4.2.12.</p>
 
 <exercise><statement><p>Compute the division, and draw a picture to illustrate. Then state in words what the division tells you.</p>
   <p><ol marker="a." cols="2">
@@ -376,7 +376,7 @@
 <example><statement><p>Compute <m>~3\dfrac{3}{4} \div \dfrac{3}{8}</m></p></statement>
 
 <solution><p>First we'll write <m>3\dfrac{3}{4}</m> as an improper fraction. Remember that <m>3\dfrac{3}{4}</m> means <m>\dfrac{3}{1} + \dfrac{3}{4}</m>.
-  <md><mrow>\dfrac{3}{1} + \dfrac{3}{4} = \left(\dfrac{3}{1} \times \dfrac{\alert{4}}{\alert{4}} \right) + \dfrac{3}{4} = \dfrac{12}{4} + \dfrac{3}{4} = \dfrac{15}{4} ~~~~~~ \blert{\text{Build, then add.}}</mrow></md></p>
+  <md><mrow>\dfrac{3}{1} + \dfrac{3}{4} = \left(\dfrac{3}{1} \times \dfrac{\blert{4}}{\blert{4}} \right) + \dfrac{3}{4} = \dfrac{12}{4} + \dfrac{3}{4} = \dfrac{15}{4} ~~~~~~ \blert{\text{Build, then add.}}</mrow></md></p>
 
 <p>To divide <m>\dfrac{15}{4}</m> by <m>\dfrac{3}{8}</m>, we multiply <m>\dfrac{15}{4}</m> by <m>\dfrac{8}{3}</m>.
     <md><mrow>\dfrac{15}{4} \div \dfrac{3}{8} \amp = \dfrac{15}{4} \times \dfrac{8}{3} = \dfrac{15 \times 8}{4 \times 3} ~~~~~~ \blert{\dfrac{\text{Multiply numerators together.}}{\text{Multiply denominators together.}}}</mrow>
@@ -416,11 +416,11 @@
 
 <solution><p>We want to know how many pieces of length <m>\dfrac{3}{4}</m> of a yard can be cut from <m>2\dfrac{1}{2}</m> yards, so we will divide <m>2\dfrac{1}{2}</m> by <m>\dfrac{3}{4}</m>.  First, we'll write <m>2\dfrac{1}{2}</m> as a fraction.
 
-  <md><mrow>\dfrac{2}{1} + \dfrac{1}{2} = \left(\dfrac{2}{1} \times \dfrac{\alert{2}}{\alert{2}} \right) + \dfrac{1}{2} = \dfrac{4}{2} + \dfrac{1}{2} = \dfrac{5}{2} ~~~~~~ \blert{\text{Build, then add.}}</mrow></md></p>
+  <md><mrow>\dfrac{2}{1} + \dfrac{1}{2} = \left(\dfrac{2}{1} \times \dfrac{\blert{2}}{\blert{2}} \right) + \dfrac{1}{2} = \dfrac{4}{2} + \dfrac{1}{2} = \dfrac{5}{2} ~~~~~~ \blert{\text{Build, then add.}}</mrow></md></p>
 
 <p>Next, we'll divide by <m>\dfrac{3}{4}</m>.
 
-  <md><mrow>\dfrac{5}{2} \alert{\div \dfrac{3}{4}} \amp = \dfrac{5}{2} \alert{\times \dfrac{4}{3}} ~~~~~~ \blert{\text{Multiply by the reciprocal.}}</mrow>
+  <md><mrow>\dfrac{5}{2} \blert{\div \dfrac{3}{4}} \amp = \dfrac{5}{2} \blert{\times \dfrac{4}{3}} ~~~~~~ \blert{\text{Multiply by the reciprocal.}}</mrow>
       <mrow> \amp = \dfrac{5 \times 4}{2 \times 3} = \dfrac{20}{6} = \dfrac{10}{3} ~~~~~~ \blert{\dfrac{\text{Multiply numerators.}}{\text{Multiply denominators.}}}</mrow></md></p>
 
 <p>Finally, <m>\dfrac{10}{3}</m> is equal to <m>3\dfrac{1}{3}</m>, so Carrie can make <m>3\dfrac{1}{3}</m> bouquets. Well, actually, she can make 3 bouquets, and has left <m>\dfrac{1}{3}</m> of the amount for another bouquet. That is <m>\dfrac{1}{3}</m> of <m>\dfrac{3}{4}</m> of a yard, or
@@ -428,7 +428,7 @@
 
 <p>After making 3 bouquets, she has <m>\dfrac{1}{4}</m> yard left over.</p></solution></example>
 
-<note><p>Look carefully at the last part of Example 4.2.15.  Remember that the division asks how many pieces of <m>\dfrac{3}{4}</m> yard can be cut from <m>2\dfrac{1}{2}</m> yards.  We got 3 whole pieces and <m>\dfrac{1}{3}</m> of another piece: not <m>\dfrac{1}{3}</m> of a yard, but <m>\dfrac{1}{3}</m> of a piece!  Here is a picture:</p>
+<note><p>Look carefully at the last part of Example 4.2.17.  Remember that the division asks how many pieces of <m>\dfrac{3}{4}</m> yard can be cut from <m>2\dfrac{1}{2}</m> yards.  We got 3 whole pieces and <m>\dfrac{1}{3}</m> of another piece: not <m>\dfrac{1}{3}</m> of a yard, but <m>\dfrac{1}{3}</m> of a piece!  Here is a picture:</p>
     <image source="thirdofgroup.png" width="70%"><description>5/2/ divided by 3/4</description></image>
 
 <p>One-third of a piece of length <m>\dfrac{3}{4}</m> yard is <m>\dfrac{1}{4}</m> yard.</p></note>

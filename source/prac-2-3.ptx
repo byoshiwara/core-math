@@ -3,7 +3,7 @@
 <exercises xml:id="prac-2-3" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Practice 2.3</title>
 
-<exercisegroup cols="2">
+<exercisegroup cols="2"><title>Mathematical Sentences</title>
 <introduction><p>For Problems 1-8, write mathematical sentences relating the variables.</p></introduction>
 
 <exercise number="1"><statement><p>Write a mathematical sentence thatexpresses the number of laps Shirleyhas swum in terms of the number oflaps Janet has swum.</p>
@@ -179,8 +179,11 @@
     <p>Number of study hours = </p></statement></exercise>
 </exercisegroup>
 
+<exercisegroup cols="2"><title>Bar Graphs</title>
+<introduction><p>For Problems 9-16, answer the questions abou the bar graph.</p></introduction>
+
 <exercise number="9"><statement><p>The bar graph shows the percent of children born outside of marriage in various European countries. </p>  
-      <image source="hp-2-3-9.png" width="70%"><description>bar graph</description></image>                
+      <image source="hp-2-3-9.png" width="70%"><description>bar graph of children born outside marriage in various countries</description></image>                
 <p><ol marker="a.">
   <li><p>What variable is displayed in this graph?</p></li>
   <li><p>What percent of children are born outside of marriage in Germany?</p></li>
@@ -197,7 +200,7 @@
 </ol></p></answer></exercise> 
 
 <exercise number="10"><statement><p>The bar graph shows the percent of the original rain forest that remains in several areas that are undergoing heavy deforestation.</p>
-      <image source="hp-2-3-10.png" width="70%"><description>bar graph</description></image>                
+      <image source="hp-2-3-10.png" width="70%"><description>bar graph of rain forest that remains in several areas</description></image>                
 <p><ol marker="a.">
   <li><p>What variable is displayed in this graph?</p></li>
   <li><p>What percent of the Central American rain forest remains?</p></li>
@@ -209,7 +212,7 @@
 </statement></exercise>
 
 <exercise number="11"><statement><p>The bar graph shows the average temperature in Chicago during each month of the year.</p>
-      <image source="hp-2-3-11.png" width="70%"><description>bar graph</description></image>                
+      <image source="hp-2-3-11.png" width="70%"><description>bar graph of temperature in Chicago during each month</description></image>                
 <p><ol marker="a.">
   <li><p>What variable is displayed in this graph?</p></li>
   <li><p>What is the average temperature during October?</p></li>
@@ -226,7 +229,7 @@
 </ol></p></answer></exercise>
 
 <exercise number="12"><statement><p>The bar graph shows the average precipitation (in inches) each month in Tampa, Florida.</p>
-      <image source="hp-2-3-12.png" width="70%"><description>bar graph</description></image>                
+      <image source="hp-2-3-12.png" width="70%"><description>bar graph of average precipitation in Tampa</description></image>                
 <p><ol marker="a.">
    <li><p>What variable is displayed in this graph?</p></li>
   <li><p>In which month does Tampa receive the most precipitation?</p></li>
@@ -236,7 +239,7 @@
 </ol></p></statement></exercise>
 
 <exercise number="13"><statement><p>The bar graph shows the leading causes of accidental deaths for children under five years of age. (Note that in this bar graph, the bars are horizontal instead of vertical.)</p>
-      <image source="hp-2-3-13.png" width="70%"><description>bar graph</description></image>                
+      <image source="hp-2-3-13.png" width="70%"><description>bar graph of causes of accidental deaths</description></image>                
 <p><ol marker="a.">
   <li><p>Make a table showing the number of deaths for each cause.</p></li>
   <li><p>What caused the most deaths for children under age 5?</p></li>
@@ -251,7 +254,7 @@
 </ol></p></answer></exercise>
 
 <exercise number="14"><statement><p>The bar graph shows the number of annual paid vacation days received by workers in ten industrial nations.</p>
-      <image source="hp-2-3-14.png" width="70%"><description>bar graph</description></image>                
+      <image source="hp-2-3-14.png" width="70%"><description>bar graph of annual paid vacation days</description></image>                
 <p><ol marker="a.">
    <li><p>In which nation do workers receive the most vacation days? In which nation do they receive the fewest?</p></li>
   <li><p>Make a table showing the number of vacation days in each country. List the countries in order from most vacation days to fewest.</p></li>
@@ -260,7 +263,7 @@
 </ol></p></statement></exercise>
 
 <exercise number="15"><statement><p>The bar graph shows the average life expectancy in various countries in 1900 and now. (Life expectancy is the average age to which people can expect to live.)</p>
-      <image source="hp-2-3-15.png" width="70%"><description>bar graph</description></image>                
+      <image source="hp-2-3-15.png" width="70%"><description>bar graph of life expectancy</description></image>                
 <p><ol marker="a.">
   <li><p>Which country had the highest life expectancy in 1900? Which had the lowest?</p></li>
   <li><p>Which country has the highest life expectancy now? Which has the lowest?</p></li>
@@ -277,20 +280,21 @@
 </ol></p></answer></exercise>
 
 <exercise number="16"><statement><p>The bar graph shows the average weekly working hours in various countries in 1900 and now.</p>
-      <image source="hp-2-3-16.png" width="70%"><description>bar graph</description></image>                
+      <image source="hp-2-3-16.png" width="70%"><description>bar graph of weekly working hours</description></image>                
 <p><ol marker="a.">
     <li><p>Which country had the longest average work week in 1900? Which had the shortest?</p></li>
   <li><p>Which country has the longest average work week now? Which has the shortest?</p></li>
   <li><p>In which country did the number of working hours decrease the most over the last century? By how many hours?</p></li>
   <li><p>How much has the gap in working hours among the countries listed increased over the last century?</p></li>
 </ol></p></statement></exercise>
+</exercisegroup>
 
 <exercise number="17"><statement><p>What is the difference between a variable and a constant?</p></statement>
 <answer><p>A variable can have different values; a constant always has the same value.</p></answer></exercise>
 
 <exercise number="18"><statement><p>How does a bar graph display the values of a variable?</p></statement></exercise>
 
-<exercisegroup>
+<exercisegroup><title>Letters for Variables</title>
 <introduction><p>For Problems 19-24, use letters to represent the variable quantities.</p></introduction>
 
 <exercise number="19"><statement><p>Yasmin needs <m>9 \dfrac{1}{2}</m> hours per week to study for her math class.</p>
@@ -506,7 +510,7 @@
 </ol></p></statement></exercise>
 </exercisegroup>
 
-<exercisegroup><introduction><p>For Problems 25-30, you may skip parts (b) and (c) if you can answer part (d) without them!</p></introduction>
+<exercisegroup><title>Variable Expressions</title><introduction><p>For Problems 25-30, you may skip parts (b) and (c) if you can answer part (d) without them!</p></introduction>
 
 <exercise number="25"><statement><p>Mariel is driving 400 miles to her sister's house.</p>
 <p><ol marker="a.">  
@@ -739,6 +743,8 @@
   </ol></p></statement></exercise>
 </exercisegroup>
 
+<exercisegroup><title>Using Variables</title><introduction><p>For Problems 31-36, write an expression, then answer the question.</p></introduction>
+
 <exercise number="31"><statement><p>Francine is saving up to buy a car, and deposits <m>\dfrac{1}{5}</m> of her spending money each month into a savings account.</p>
  <p><ol marker="a.">  
   <li><p>If <m>m</m> stands for Francine's spending money, write an expression for the amount she saves.</p>
@@ -796,6 +802,7 @@
       <p>Length of shelf space = </p></li>
   <li><p>If you own 32 disks, how much shelf space will you need?</p></li>
 </ol></p></statement></exercise>
+</exercisegroup>
 
 </exercises>
 

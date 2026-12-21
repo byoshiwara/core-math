@@ -105,7 +105,7 @@
   <p>We use <term>degrees</term> to measure how open an angle is. The symbol for a degree is <m>\degree</m>.  A right angle is 90<m>\degree</m>, and a straight angle is 180<m>\degree</m>. </p>
         <!-- <image source="rightstraight.png" width="70%"></image>   -->     
 
-<image xml:id="rightstraight" width="70%"><description>Acute, obtuse, and straight angles</description><latex-image>
+<image xml:id="rightstraight" width="70%"><description>right angle and straight angle</description><latex-image>
   <![CDATA[
   \begin{tikzpicture} [scale=.7]
   \def\r{4};
@@ -453,7 +453,7 @@
 
   <li><p>Use your protractor to find the degree measure of each angle.</p>
       <!-- <image source="activityangles.png" width="70%"></image>-->
-      <image xml:id="activityangles" width="70%"><description>Acute  and obtuse angles</description><latex-image>
+      <image xml:id="activityangles" width="70%"><description>Acute angle and obtuse angle</description><latex-image>
         <![CDATA[
         \begin{tikzpicture} [scale=.65]
         \def\r{4};
@@ -953,7 +953,7 @@
 <exercise><statement><p><ol marker="a.">
   <li><p>The vertex angle of the isosceles triangle below is 120<m>\degree</m>. What is the measure of each base angle?</p>
         <!-- <image source="tri120deg.png" width="40%"></image>-->
-        <image xml:id="tri120deg" width="40%"><description>Triangle with two sides of length 12 and base angle 38 deg</description><latex-image>
+        <image xml:id="tri120deg" width="40%"><description>Isosceles triangle with vertex angle 120 deg</description><latex-image>
           <![CDATA[
           \begin{tikzpicture}[scale=.75]
           \coordinate (A) at (0,0);
